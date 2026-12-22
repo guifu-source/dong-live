@@ -1,0 +1,1018 @@
+港澳频道,#genre#
+翡翠台(多音轨),vstc://channel/6000?native_id=6000&source=tvbus%3A%2F%2F4iBBBYHoXYz6oCpwfULTGMFHkrrhtqPchMStHLGRamZ4BNU344
+明珠台,vstc://channel/6001?native_id=6001&source=tvbus%3A%2F%2F3VV4pi6QZDjQ31wZFiXhbinsDvpeJ9ThyFqrH4sNJ4ji2VPDd7
+VIU TV(多音轨),vstc://channel/6002?native_id=6002&source=tvbus%3A%2F%2F3D6Bfhpt8DyvE2Zo4ekPAgZsM3Cxv58LQZxHN84CFE4Gtx2P29
+RHK 31,vstc://channel/6003?native_id=6003&source=tvbus%3A%2F%2F32FAUxRmi7kTtCntHeGotEZPS3gmTMPz68rU1x8fENCgn558dc
+RHK 32,vstc://channel/6004?native_id=6004&source=tvbus%3A%2F%2F37G1rrzy6T3Vw6jj4dbB2DLJc9otqxnBfN4PhK5XC7iExBzZHE
+ViuTV six(多音轨),vstc://channel/6005?native_id=6005&source=tvbus%3A%2F%2F2xmQFnk9JWTW87dSyrNiFkgebzz2p1x6BrBJfQLU7LcZMQm5tW
+TVB PLUS(多音轨),vstc://channel/6006?native_id=6006&source=tvbus%3A%2F%2F3s57toMZqAVW1tKvVfoCFc6iwGegapGr3ebG1SM5ziQqWmJzw7
+HOY TV76,vstc://channel/6007?native_id=6007&source=tvbus%3A%2F%2F2xt3ZT67aqDa9UAf19Y4qWVxhm1QWAA8VGx3bd8C2CCPLzh32W
+HOY TV77(多音轨),vstc://channel/6008?native_id=6008&source=tvbus%3A%2F%2F3X1GCapittcAuc4wBDcVdbFBGroRYNWVNsQAEmPUe34EvYGSoJ
+HOY TV78(多音轨),vstc://channel/6009?native_id=6009&source=tvbus%3A%2F%2F43zzUsDVbyUAaQtipYzsgBGR3Effa8yFZpWkfCQRTFXUnAqZZJ
+澳门莲花HD,vstc://channel/6530?native_id=6530&source=tvbus%3A%2F%2F3wzHwLkaTX2DfZKx45DKdH1gJKHbDBq92pCBGuE1Dau4Yepg72
+澳视澳门HD,vstc://channel/6743?native_id=6743&source=tvbus%3A%2F%2F3bxzMzevWs5yaV6PqVvDPHP1UBf6kMmUyiwmFgYbgWra3rBMkK
+澳视葡文HD,vstc://channel/6744?native_id=6744&source=tvbus%3A%2F%2F4HhmodvLijAiMS1aVU86gBU4sZBvUzNeemUi9ZS7pb9AaHyf1p
+澳门体育HD,vstc://channel/6326?native_id=6326&source=tvbus%3A%2F%2F4avEDT4QR8D4TNQ23uXp5CZgbqykUBPB1ouuwd84cGXBYtXjcA
+澳门资讯HD,vstc://channel/6745?native_id=6745&source=tvbus%3A%2F%2F3A3TCeCGYopuYX8LurNdsu6jW3MEKMPtaPMMLrhaWriQjzfMQ3
+澳门综艺HD,vstc://channel/6746?native_id=6746&source=tvbus%3A%2F%2F4Q57iwb87NAr8PQjWxfQLP3VHkvDWDfcthUYj1LUZPLfEgMeSj
+澳门-Macau,vstc://channel/6747?native_id=6747&source=tvbus%3A%2F%2F4TTsk7uuSJpan66zSmGo98HGDk8qQqzke4VZxEQUtxSM9dozS5
+翡翠台(澳洲时区),vstc://channel/6399?native_id=6399&source=tvbus%3A%2F%2F4BTb1HBydhvvGrgr9qk9JDzFaB9NEJ7F27pTFaK7RQfEsvqKMT
+翡翠台(英国时区),vstc://channel/6400?native_id=6400&source=tvbus%3A%2F%2F4KYtizP64JcPx8SeFSpzUVPCkFGMmADkur9nLW2hRhEiatBg3u
+TVB 生活台(多音轨),vstc://channel/6397?native_id=6397&source=tvbus%3A%2F%2F3udHTa7LP3ZWpEmjf5T9naLtnprsuG3arRWXS1FYhdaPy72abj
+TVB 功夫台(多音轨),vstc://channel/6394?native_id=6394&source=tvbus%3A%2F%2F3XgBkbBq2EopwU5DoDvvnMmqAB9rQiqSLRYLTS8yvjpMmfgb4q
+TVB 星河台(多音轨),vstc://channel/6379?native_id=6379&source=tvbus%3A%2F%2F3NPkXyjt9zKVLvF6zycTRq7qnc1vMTAXDGV48izwG6omza1Mr3
+TVB 18 台,vstc://channel/6378?native_id=6378&source=tvbus%3A%2F%2F4WFN26sCStsn1WReJuboKFoThv52KNSZw82FF1sJhLijbLAvcs
+有线 18 台,vstc://channel/6396?native_id=6396&source=tvbus%3A%2F%2F4epbsZJvm9okpwUSw58E1KTvcUwD7RcnyKtgn3gB4ZKcFP1GGL
+TVB 88 台(多音轨),vstc://channel/6398?native_id=6398&source=tvbus%3A%2F%2F3pDpJ5jNVrWQ53t8NugjNG1Ut6WVKA3gVgstBMKt3GTYs62p5F
+Popc,vstc://channel/6010?native_id=6010&source=tvbus%3A%2F%2F4XVCXr96dP8zY2g1uM8pgE4mNiqMpkCyLE5pjPMxSXEmFb4NKb
+无线新闻台(多音轨),vstc://channel/6011?native_id=6011&source=tvbus%3A%2F%2F3mUkBEhbgwhR6jMQCHo5LRKHfab1fKbSitcRbyCHeXYus3tZzf
+NOW 新闻台(多音轨),vstc://channel/6012?native_id=6012&source=tvbus%3A%2F%2F3kXpx6o4YEDMyQTgVu6hgoeCnQWDjBo1Dh7TYEiRuKgSCyq2sJ
+NOW 直播台(多音轨),vstc://channel/6013?native_id=6013&source=tvbus%3A%2F%2F4tKYrAW6HV53ELU6eCHPEvDKhBw9wUg5sgk1aXUu9W6P3XSMmt
+NOW 财经台(多音轨),vstc://channel/6014?native_id=6014&source=tvbus%3A%2F%2F4HfPfkhXfDojYRpbVKRccyUuhGCgc2jjyAoY4BDiv4Z1aufS3U
+Now 爆谷台(多音轨),vstc://channel/6015?native_id=6015&source=tvbus%3A%2F%2F4CZo6Usc23a8D1oWxg9g8Wz4cADVnfPjt4oAXpp4rETNB4SUiH
+Now 星影台(多音轨),vstc://channel/6016?native_id=6016&source=tvbus%3A%2F%2F47rnZTAqb43E9UHLxBtR1bka2WtaVms8Q9g1zkcLcKKHjTo2MF
+Now 华剧台(多音轨),vstc://channel/6293?native_id=6293&source=tvbus%3A%2F%2F4syWGbg2Xs2TSXFZWnXUT1VrG72JYY3QNfMqdgS1hFdNcQ7QDE
+MOVIE MOVIE(多音轨),vstc://channel/6713?native_id=6713&source=tvbus%3A%2F%2F4NYAt9c4jn54nQERsAbTUaDbkW7L5RMwqC5iNMxFSMBitk4T99
+Now Golf 2(多音轨),vstc://channel/6742?native_id=6742&source=tvbus%3A%2F%2F3qHAAEyAes5SABr8UtWidkyRVv8AFHpkg3Qd6yvHS8Y1h9PaXe
+Now Golf 3(多音轨),vstc://channel/6595?native_id=6595&source=tvbus%3A%2F%2F3UA173su5GcToNFP6oGXGgGj5TXssaiqa68VJYkaPNGAD2Hpes
+NOW  Prime(多音轨),vstc://channel/6017?native_id=6017&source=tvbus%3A%2F%2F4dUud86H7kju2iG7XidkUSQvDU9kHhMC8zD3JN5r8w4DSn5TQ8
+NOW 英超 621(多音轨),vstc://channel/6018?native_id=6018&source=tvbus%3A%2F%2F4snCy7zihSSuLAxLgfKNmQQSX1GvYFYEZ4NcuB8cMk1m1e3KZD
+NOW  NBA 641(test),vstc://channel/6529?native_id=6529&source=tvbus%3A%2F%2F4h5M6phDPsGYfp4QrcnZEFQUM72fFrYU9k8TBaegAyVHgY8a4z
+NOW sports 1(多音轨),vstc://channel/6522?native_id=6522&source=tvbus%3A%2F%2F2xdJaZ8uddQvjFN8dmgeNaBTqxWbpYtHPX5wE6dqnKQg6uUqV5
+NOW sports 2(多音轨),vstc://channel/6523?native_id=6523&source=tvbus%3A%2F%2F3rPsq36R6aFDF77mgXvorNdKE7whDNpZAsXPh3s47LRyEJ7GCT
+NOW sports 3(多音轨),vstc://channel/6524?native_id=6524&source=tvbus%3A%2F%2F45NJth6qzLWvCqHCsgUbgRe7aCtXWCiBj8cGgfXF8mmVMmubuX
+NOW sports 4(多音轨),vstc://channel/6525?native_id=6525&source=tvbus%3A%2F%2F4Ntj4spftizLsmSoRf65DrYZJuPuXjWjTwfkQTeKJmNCyiddAX
+NOW sports 5(多音轨),vstc://channel/6526?native_id=6526&source=tvbus%3A%2F%2F4dejEmqG3KikAVtLGGUud8DQhhzwBd4j1RWVty7HBArdjxJeqV
+NOW sports 6(多音轨),vstc://channel/6527?native_id=6527&source=tvbus%3A%2F%2F42eKq6xuW3mZg1tPNs1HBZdEiBNTJu4aim4Fe3odAuJbRudtsE
+NOW sports 7(多音轨),vstc://channel/6528?native_id=6528&source=tvbus%3A%2F%2F4JQP8hR1xTPfMBBkiRkVbxMnJ13Z2LQaLGLHP4nJgC96QRJdhF
+Now Sports Plus(多音轨),vstc://channel/6418?native_id=6418&source=tvbus%3A%2F%2F4ZDXf4eT5yKkbdsb3LnV546PF8PEmRBYqr7ivUiF3faVsJ4mps
+千禧经典台,vstc://channel/6019?native_id=6019&source=tvbus%3A%2F%2F4tHHX5ho3KqrE6cfgdt6riRYrh2qqWyfReacYhcoSi88FoDBZe
+TVB 儿童台(多音轨),vstc://channel/6020?native_id=6020&source=tvbus%3A%2F%2F4ZM2Hk1Yo2SxX1mibtXGsbo6YoqLdadmroCunKMjzzy3evSUBo
+黄金华语剧(多音轨),vstc://channel/6021?native_id=6021&source=tvbus%3A%2F%2F4i3uwfdiCRwcJY3rDj5ibSK4P36xP7m9ismFgo6xab8hZg1G9t
+TVB 华语剧(多音轨),vstc://channel/6022?native_id=6022&source=tvbus%3A%2F%2F4LEiuw9Un93TbgoDVTJ54HnjxZGP2y6RvNYRndEBaRHVnMKvt2
+TVB 戏曲台(多音轨),vstc://channel/6023?native_id=6023&source=tvbus%3A%2F%2F3dc5pGPoS7niwq4xy2xdHVWabiww49TzzABEHXTCcdy2iuDjaX
+TVB 亚洲剧(多音轨),vstc://channel/6024?native_id=6024&source=tvbus%3A%2F%2F4R9k1piguBAbt3Y8z1DrS8cVJgcRzJhPzyW9bYPwchzvinD8CN
+TVB 粤语台,vstc://channel/6025?native_id=6025&source=tvbus%3A%2F%2F3rXuTHqvMLBwLZJzgssJ9C1tSVTJpH247W4odu9kpDdsMexz5a
+TVB    EYT,vstc://channel/6656?native_id=6656&source=tvbus%3A%2F%2F3rmhqu7twmtKBZB1NHNFP6DcPiJvaAV4ctBnxmED4NXFqoj9rV
+TVB 奖门人,vstc://channel/6655?native_id=6655&source=tvbus%3A%2F%2F3QGTZ9NVr3gmK7HtUZgT7HNgZgjDoxCYy9kXdsc3UBw1fweE2x
+TVB 识食台,vstc://channel/6657?native_id=6657&source=tvbus%3A%2F%2F3KsgRHZzjSdqmSQNDSucrhVFJ7mJoZir34PdoBqJpX7nNcFdTR
+TVB 识叹台,vstc://channel/6658?native_id=6658&source=tvbus%3A%2F%2F47TSs6MMVghMXZgmsx1nQBLLxFg3njTZ5NPC9X5zzDxVW4gNih
+TVB 音乐台,vstc://channel/6659?native_id=6659&source=tvbus%3A%2F%2F3jJgK2XEZk3ux9CBGuqcjG8iNAVWKfz9TrFfFaJVrwY9FY1kps
+TVB 金曲台,vstc://channel/6660?native_id=6660&source=tvbus%3A%2F%2F3rQch4BFT7AftFuN9UjrjGRgXgkoHUtMBCBjEGT4m3MASAYRG7
+TVB 煲剧台,vstc://channel/6661?native_id=6661&source=tvbus%3A%2F%2F4XFu3QRbzvr1LQ8MZBqJ6NNXiNCaRjMASNTAte1stto8o4QiVE
+TVB 剧场台,vstc://channel/6662?native_id=6662&source=tvbus%3A%2F%2F4T2R5om5F24SUPchx3KukzkfNEFTGSD9BNW4w7gnL8rKGXQQRr
+TVB 话当年,vstc://channel/6663?native_id=6663&source=tvbus%3A%2F%2F3UGqGKUQkZvPKZd4QyGY8PqvttQ7Ar2FbnNEqpx62jspuwdhmQ
+TVB 体育台,vstc://channel/6664?native_id=6664&source=tvbus%3A%2F%2F4DAwVA13XgcrDMDS27fKgYgDGPAe9jkLuTxhF3vMMCeZJw2DQU
+黄金翡翠台,vstc://channel/6026?native_id=6026&source=tvbus%3A%2F%2F3pcYFMj78jCcnK3znNLR3ZUndykM4MSxHvHUA65h3Zv7skHm4H
+凤凰中文台,vstc://channel/6027?native_id=6027&source=tvbus%3A%2F%2F3uKTLGhsXgq7rNDKkgLXK7a5Nv49QBvuFoCb6xbWgKAb9zDBDB
+凤凰香港台,vstc://channel/6028?native_id=6028&source=tvbus%3A%2F%2F4YZsiiYPHBN83yxQmQpA4MYyZcRMxnY73fjEzhkq6RQqPwRkcv
+凤凰资讯台,vstc://channel/6029?native_id=6029&source=tvbus%3A%2F%2F3cpj6t2jJg3Ac56AqhFF8BQeRe1TT17rnB7Kvd3UAwvohkciTV
+TVB娱乐新闻,vstc://channel/6030?native_id=6030&source=tvbus%3A%2F%2F4pM22ZxqAytJ5k4SGbBn1YyBRebjdLmtdtCUXVptULvoXLm9uM
+美亚电影台(多音轨),vstc://channel/6031?native_id=6031&source=tvbus%3A%2F%2F4TDPwRjsf4gzHNQtZHzRwAJ7ChhoFmrvedDDCsvMq9LgWYc893
+天映经典频道(多音轨),vstc://channel/6032?native_id=6032&source=tvbus%3A%2F%2F33AdKQy5bEbidxrw4wyXGUqzYgjUD9a2q9WHjtd4VpQd8N2nCk
+
+台湾频道,#genre#
+台视,vstc://channel/6033?native_id=6033&source=tvbus%3A%2F%2F3ZSdG35JRbMbKwGXmFMxLNHWKxRhsf1Sia8zGt53iAX2icxKBV
+中视,vstc://channel/6034?native_id=6034&source=tvbus%3A%2F%2F4299cAY855P3dGt1bF5VHLJyvB6LZx3Y4AB8XNf2hRq49XMp8S
+民视,vstc://channel/6035?native_id=6035&source=tvbus%3A%2F%2F3cWi9mfWG2QUYpUzon3CviUjYNdg3oJ895zoVZkLn3kHj79RU4
+华视,vstc://channel/6036?native_id=6036&source=tvbus%3A%2F%2F3DLBiQLcrtCWMVGoTidRR3esoWobEnkZ7EQpgBFMqXojQecM2R
+公视,vstc://channel/6037?native_id=6037&source=tvbus%3A%2F%2F2xkWfKf9swUxt3vFnCRqoa6QW8dJyLgt9xJ9pSEc5TjRsZaecq
+公视2,vstc://channel/6038?native_id=6038&source=tvbus%3A%2F%2F41YA8n5hZYDi7B6JaaKdiAox5sMWxH6hXAMpFgr2YvUcW9xJdP
+公视戏剧台,vstc://channel/6039?native_id=6039&source=tvbus%3A%2F%2F4r7H6gm2GwqbLw2euukTcudyWXsy9GRchbbserP3iHRuj9J3KC
+民视第壹台,vstc://channel/6040?native_id=6040&source=tvbus%3A%2F%2F39HgktqcpMVqwzofiNb9U4CMxtXZx8AkfgnwnDBQxEiN2RE39F
+民视台湾台,vstc://channel/6041?native_id=6041&source=tvbus%3A%2F%2F4RB3dc9g228MwchdLwnNq61BszqTa6z3D2K8P9UKJFhYcSEeyC
+民视影剧台,vstc://channel/6042?native_id=6042&source=tvbus%3A%2F%2F3V3nvp2NhkQa7KphVWvoKTYix4PrVcbudtXJYBSb8g7FwEqei7
+民视综艺台,vstc://channel/6043?native_id=6043&source=tvbus%3A%2F%2F3BYBYpKQJFUsVsZvu4VnZnjJiu7jN3X1KGnYJfsSsWLhVxmbTr
+龙华戏剧台,vstc://channel/6044?native_id=6044&source=tvbus%3A%2F%2F3x16HraeEryNkE6iQ15PgVbWjPFkZLWhg5jovemFnT58fqSWLc
+龙华影剧台,vstc://channel/6045?native_id=6045&source=tvbus%3A%2F%2F3RfR4tKKwvsUPyyNrkDFFSoFci2CsjdLedbvxiXGRrK1Kv6vdf
+龙华偶像台,vstc://channel/6046?native_id=6046&source=tvbus%3A%2F%2F4eqKcB8ntuUy7HFFvfVgqr4aFokyCSjTfMXucSZYZQM23vDTQH
+龙华日韩台,vstc://channel/6047?native_id=6047&source=tvbus%3A%2F%2F3kVfRxdoNnJkBJuFbkmmfCid4EcFDv511erbLfbYzUHMzfb6vZ
+龙华经典台,vstc://channel/6048?native_id=6048&source=tvbus%3A%2F%2F33k7rXQ6XXi5VaMd81CrtG3smN7QKW5C7sjL8s1Po3umF45NCc
+龙华卡通台,vstc://channel/6049?native_id=6049&source=tvbus%3A%2F%2F4rGAEdCh3144X12wzg9DMxXTKn4CP1MMcxyRJjnANKSPEqD4FA
+MOMO亲子台,vstc://channel/6050?native_id=6050&source=tvbus%3A%2F%2F4nzhAYpSsGqiMByj6onRLE6jAKeoUG3dWoPAmbptzv2Bnt2KLd
+MOMO综合台,vstc://channel/6051?native_id=6051&source=tvbus%3A%2F%2F3DpZY4x3EgYf3Lbk7AFST15hocqdFq2QJCvT84wH2Dk7LGuSVd
+纬来综合台,vstc://channel/6052?native_id=6052&source=tvbus%3A%2F%2F4bSv49UkQqgTKmyyB35DqwkWK49xRZDuLQfpAUYByak8NDRSUC
+纬来戏剧台,vstc://channel/6053?native_id=6053&source=tvbus%3A%2F%2F34txky6iArQeasG8kTgyfxEd2HXniBMDmGbztdG38y4FPSHZ9C
+纬来育乐台,vstc://channel/6054?native_id=6054&source=tvbus%3A%2F%2F4Vb55AxtWzSTTuX7rdcCkYrRsBMJrP4YgYVvJct2DtzrqZ8KHQ
+纬来日本台,vstc://channel/6055?native_id=6055&source=tvbus%3A%2F%2F33uxAernWhEj19yQCAsWa3x4n2cGSPhRjnc7LrTzb8TtXR5gDY
+纬来体育台,vstc://channel/6056?native_id=6056&source=tvbus%3A%2F%2F4V3PbbdKxBhuVrd5AwJUui3XYmXDSAGHeWGvEYDEcvriPW2PBh
+纬来精采台,vstc://channel/6711?native_id=6711&source=tvbus%3A%2F%2F34Vp5RXoZAau7cTLApaN49JPLRTogRg7vJhGD9HQQud7psXA19
+三立台湾台,vstc://channel/6057?native_id=6057&source=tvbus%3A%2F%2F4S66zUpkUanse1QsoAR4LwY4XDnam2WjjcVnzuxBrqQ6ysoyWs
+三立戏剧台,vstc://channel/6058?native_id=6058&source=tvbus%3A%2F%2F32fFNshhVixaQNhmtRocZfTnQAyd4eYE6jFecVJY7FU1NM2L3v
+三立综合台,vstc://channel/6059?native_id=6059&source=tvbus%3A%2F%2F49gANTbTTAiBzYMcWtc1sG6oik1URJLuQ8tFV45fyjPRAvDJkk
+三立都会台,vstc://channel/6060?native_id=6060&source=tvbus%3A%2F%2F4e5hmZyGjPvQ5knAcpgtah4PKkoRh2TjTYmhbhbggkGZPJ8Ybb
+TVBS,vstc://channel/6210?native_id=6210&source=tvbus%3A%2F%2F3KnVUEhLmhnAjwv64QJ5Ujgbf5HCW4iHsrfj51PREHUSvK9hYH
+TVBS-N HD,vstc://channel/6213?native_id=6213&source=tvbus%3A%2F%2F3TJawTAQLqDAj7SRPCnpg5KzxTgpUv7bdgNGPBjavS88KzqRfw
+TVBS asia,vstc://channel/6395?native_id=6395&source=tvbus%3A%2F%2F4K9sxeq1uLW44ggkZrvMaH3EwTZPA3yrwGJbLDAR911kQZdhux
+TVBS精采台,vstc://channel/6061?native_id=6061&source=tvbus%3A%2F%2F4rGQ4MVggg5ds2ZyRf9UDP168LgZ2h3fKt7sF2JQ2AiLPRH4nq
+TVBS-G  HD,vstc://channel/6062?native_id=6062&source=tvbus%3A%2F%2F4bBatHrDfKN2sQy17VwsCiqAgKRPxE5mUkvXiWbjzxUEKJKp7e
+ELTA影居台,vstc://channel/6063?native_id=6063&source=tvbus%3A%2F%2F3RSJ42rWrPoZwwtTgvw5ntAs8SoJs9Uys9rZAgkCB4SGb9sYzi
+ELTA综合台,vstc://channel/6064?native_id=6064&source=tvbus%3A%2F%2F3udi7UCyC9dUkf4vwvhLWWavYVgHWzu2qVbNrvR56C5g7LfTqS
+ELTA日韩台,vstc://channel/6066?native_id=6066&source=tvbus%3A%2F%2F4dnoWtcn3jhGGGh3Nw1jThK6KU55EfpZVR8zf5FRwvVbQVrQ2Y
+EYE 旅游台,vstc://channel/6065?native_id=6065&source=tvbus%3A%2F%2F3RGjR9UxoXtsyDWcLFdPMUij56RhVnmpRmWNtiQySoef6v4Knf
+EYE 戏剧台,vstc://channel/6233?native_id=6233&source=tvbus%3A%2F%2F3mmMGXS94mqZ7NUyRCfp7SiRg49DuNveAXwt5kcpphoujgUY4Z
+八大第壹台,vstc://channel/6067?native_id=6067&source=tvbus%3A%2F%2F3pNbRfBPxL5Bv9LooUKSPAL9aq6XeL6KNcDE7NvY82UoUAZT7P
+八大综合台,vstc://channel/6068?native_id=6068&source=tvbus%3A%2F%2F3Tn7cfCp3Cevt3s1ed97pefjoRpMkY91wVtiTWUHdjcq8ue1km
+八大戏剧台,vstc://channel/6069?native_id=6069&source=tvbus%3A%2F%2F4gmK2sAyna9QHkCixVHS87dXGtQKmQVaKxS4KC2zZPPr7zH1Wk
+八大娱乐台,vstc://channel/6070?native_id=6070&source=tvbus%3A%2F%2F4tKW121JHj71q2sAZ7TS4o65uJTiz2EvBv6mdJkabDywyL1qmN
+八大精彩台,vstc://channel/6071?native_id=6071&source=tvbus%3A%2F%2F3uuyw3mmxt9NkGYDcj7tyEoqsfgTnVE7zzaJyn6ANvJcD9ukkn
+八大综艺台,vstc://channel/6072?native_id=6072&source=tvbus%3A%2F%2F4fLNQorZrZ68rpTg92iUF9gFVc5eskkN2XFUKV9bzCiA64Mej7
+采昌影剧台,vstc://channel/6073?native_id=6073&source=tvbus%3A%2F%2F3iny6kBNngEU46r43NcHbN37tGrK4s2g9UeURZQn5MurX136XT
+华艺综合台,vstc://channel/6074?native_id=6074&source=tvbus%3A%2F%2F3fogfkGuVTXAqqx6xphejWEwYWC3a4jv7CmkLzGXyTFGazJ3hq
+靖天日本台,vstc://channel/6075?native_id=6075&source=tvbus%3A%2F%2F3dmekrXM8kHpG3rzLZ2cPzyoHowTLF7BeYJAoMZqJszY8o9mhD
+靖天戏剧台,vstc://channel/6076?native_id=6076&source=tvbus%3A%2F%2F4X1tYJgefWrjKfhdK5Bp3Fn43f3Mm6ZgDG676r1jgPk7eYVKac
+靖天国际台,vstc://channel/6077?native_id=6077&source=tvbus%3A%2F%2F3mAFCnZN2uGJfnYkbcPUydKaQHbUHGu6V28mXSMPn9YuWq1GXq
+靖天欢乐台,vstc://channel/6078?native_id=6078&source=tvbus%3A%2F%2F2xPBAeTJaoRT8jTHjqoD7RqtrjRTpBFcLzd4z7rRCuB31V7BM8
+靖天综合台,vstc://channel/6079?native_id=6079&source=tvbus%3A%2F%2F3gJc3sUWEhVNB16Vz4joPko3qcYvcLVepcsARuuFpe5Qqg1Gjh
+靖天资讯台,vstc://channel/6080?native_id=6080&source=tvbus%3A%2F%2F4NED1DYK3ooSKJob2db44S65ipB9V4oPErB4QVMYuGkBXgWxVB
+靖天育乐台,vstc://channel/6081?native_id=6081&source=tvbus%3A%2F%2F38fC66J63nJDfpuMyKgFFJmUMHQh85JMUGZDAq6oaNaPhyRsUv
+靖天卡通台,vstc://channel/6082?native_id=6082&source=tvbus%3A%2F%2F41wRpfduGFfBxri4pPuGV7CSEtE1egq2gmqJWs9wLwa556bJnZ
+靖洋戏剧台,vstc://channel/6083?native_id=6083&source=tvbus%3A%2F%2F3jgs4UozHRM7WHZDVtCHpfiwaSR91Gt5FzNhesdjFvfVbMktGt
+靖洋卡通台,vstc://channel/6084?native_id=6084&source=tvbus%3A%2F%2F4DvHcwiRnSNKMmSVmdwz9BRKH5bS847oLTfiAvKckNVswXThQm
+中视菁采台,vstc://channel/6085?native_id=6085&source=tvbus%3A%2F%2F3J3jfZ7ZhaqrdXPmSC539VUTLoEuSvTwfccgqw4a548kPjpemJ
+中视经典台,vstc://channel/6086?native_id=6086&source=tvbus%3A%2F%2F4bAjg7YFChMg5thumU8o5EriTzeH3pYPFvXhrWwdbbQ974JipQ
+台湾戏剧台,vstc://channel/6087?native_id=6087&source=tvbus%3A%2F%2F4hyX5cKrRJRCdjWyiuEkKXYSdBHmSJTrbdfNZuSrsHyxRp17yY
+中天综合台,vstc://channel/6088?native_id=6088&source=tvbus%3A%2F%2F3Kjm3qgbpwc8G6jEuyzb1d57nFvNz7Qvkj4BgRf39XUQLnGEku
+中天娱乐台,vstc://channel/6089?native_id=6089&source=tvbus%3A%2F%2F4s4RrG2Zg9pLf61HwzLyNg7KdXWVLAyzRvz8bgu8i5koty5PgY
+东森戏剧台,vstc://channel/6090?native_id=6090&source=tvbus%3A%2F%2F3ymbuWJwPDBiEt8Cu4U5AiU9sGDCUhzAgTtbDBXiLDwSU2Zexe
+东森综合台,vstc://channel/6091?native_id=6091&source=tvbus%3A%2F%2F4e5VMYx91bRjbFuVRcVE9mvRu3jRrE346VYXaSf7cDtfb95QGf
+东森超视台,vstc://channel/6092?native_id=6092&source=tvbus%3A%2F%2F4bMzUp5ygArnseXqdpHUxGxEATkRrH7PKMacRDqKyWnKogcMRJ
+东森幼幼台,vstc://channel/6093?native_id=6093&source=tvbus%3A%2F%2F4q5JYrGotWSr7w4VpqSAWwRBZQNrpEiWPQPJpkChhbZHVZ3kNz
+美食星球台,vstc://channel/6094?native_id=6094&source=tvbus%3A%2F%2F4d8xAokGAg9DfiKcTCgdKKeTq3MzAJfMJfdfF1ayEQ6w4tJ5S9
+亚洲旅游台,vstc://channel/6095?native_id=6095&source=tvbus%3A%2F%2F3wBjvHa7EzhpguqhrWVmVx5YsQzeKnB8X4fZWjdbGP9iJEVopG
+亚洲美食台,vstc://channel/6096?native_id=6096&source=tvbus%3A%2F%2F4bC8umQjThTe4jMG44u8GKnyzifoA414ydwF4UzQzwcpvrL3UP
+高点综合台,vstc://channel/6097?native_id=6097&source=tvbus%3A%2F%2F4KaaQpfD53nhcwUQUYbG4kuthixPpZUKqXwA5i2u9X89mzCq42
+台视综合台,vstc://channel/6098?native_id=6098&source=tvbus%3A%2F%2F3637MiCbbFns326uKGPrFcxwQy8wexoxw6TCpeRNkpAJSuHQfQ
+韩国娱乐台,vstc://channel/6706?native_id=6706&source=tvbus%3A%2F%2F4aTBBNjBfCvf4b8FYijfP5vke3Zy1Mr7mAHDsfYa44joeWsLjJ
+JET 综合台,vstc://channel/6099?native_id=6099&source=tvbus%3A%2F%2F3yytsskwg7GsVu93S9dsiRrX6JTw6nzJQbDckzN6NZAEeJUq26
+国兴卫视台,vstc://channel/6100?native_id=6100&source=tvbus%3A%2F%2F3eJX7mTZidZ8cvnDiFdzZGLAyZcHz42ym5M7ecdi679dQ3mNtd
+非凡商业台,vstc://channel/6101?native_id=6101&source=tvbus%3A%2F%2F3QVQRECJ57cG6bNHNAHAeqtFy4g9juUmEQy51iqbbHex6ExszM
+第一商业台,vstc://channel/6102?native_id=6102&source=tvbus%3A%2F%2F37tXsaUxFPDZWF17Dx6a6frLs1UuRz7cUrwr7fASJShiFZyuxk
+年代MUCH台,vstc://channel/6103?native_id=6103&source=tvbus%3A%2F%2F4pgA8aE6n5Vik8Nox4B5tA6n8g28wHKX9Ae3gkHuLARQX8UFCa
+东风卫视台,vstc://channel/6104?native_id=6104&source=tvbus%3A%2F%2F4Rtvivncec43YuEvMXK8St9mcCqPxcfPCYVRMWdYrKMgDJ6ssu
+霹雳台湾台,vstc://channel/6105?native_id=6105&source=tvbus%3A%2F%2F3fYAH5d64LSgD8MedeiitGjytpeWUPAqUQvujL7VJV2zUdp3w3
+客家电视台,vstc://channel/6106?native_id=6106&source=tvbus%3A%2F%2F48hB42vzNQujTHAQ1xhfvce1eB1yf5br7v9fJC8vnE22M7iaJy
+金光布袋戏,vstc://channel/6107?native_id=6107&source=tvbus%3A%2F%2F4UcT2a4Fp2ySoYb7dqeRQDq5tMqcMJxRi7s2mA7w1j8Lw8Umkc
+国会频道1台,vstc://channel/6108?native_id=6108&source=tvbus%3A%2F%2F3rMQ7a3HWDAukNU1GAoJ7hPNy4yXzFBA5Exm7Z3yjgNUcC9VB3
+国会频道2台,vstc://channel/6109?native_id=6109&source=tvbus%3A%2F%2F3YmuJp2mM3HxNrDPYDT57gXtmwbsMs6za9fu8J7q9AVGux33qm
+原住民电视台,vstc://channel/6110?native_id=6110&source=tvbus%3A%2F%2F3F2zE9qBgz8eJWgU8mWB37pgEz9LJ94j2o9eHyNq3wYtGQZtWB
+猪哥亮歌厅秀,vstc://channel/6111?native_id=6111&source=tvbus%3A%2F%2F3kysmA2pixGrs4X46rJ4r3o4VqL8JEwkH8e2EVWz74Gnq3dvUa
+空中英语教室,vstc://channel/6112?native_id=6112&source=tvbus%3A%2F%2F36Bux63QvCzipBouxn8tq5nWmVRwYY2RXRzMqZmYEBsqeu4aRm
+麦卡贝综艺台,vstc://channel/6614?native_id=6614&source=tvbus%3A%2F%2F4dWiTBfWRJdApX9HmeM62M6Lpq6EtoE8CfPQVwxaE2rfVB35rH
+ETtoday综合台,vstc://channel/6433?native_id=6433&source=tvbus%3A%2F%2F4iskbyxS8fdr25Y1cEVghUQgo6BqGqH8GfrKM8TzJxzt4QqT39
+ELTV生活英语台,vstc://channel/6113?native_id=6113&source=tvbus%3A%2F%2F3H52BgrAULwaRbGupdp7E7sENSLYXtP3d3MKpnLS2vZBhVgFk3
+LiveABC互动英语频道,vstc://channel/6115?native_id=6115&source=tvbus%3A%2F%2F4idgeN6aVkBj1i9fWtjkcQP54UMg5bBfuDReAWzz39PcP1L88h
+CN卡通,vstc://channel/6116?native_id=6116&source=tvbus%3A%2F%2F48ASsjKjmqPHqtLgwsRHrrwcjkwcQ55xVybEjyK3x1D58fZQ28
+Animax,vstc://channel/6117?native_id=6117&source=tvbus%3A%2F%2F3fEkwDg1CA3GkQTgaFaUXjcpfzE1jYw6bsqdNNw1TFUfrEHdXu
+Nicke Jr(多音轨),vstc://channel/6118?native_id=6118&source=tvbus%3A%2F%2F3T1xCKF4MCfdJapPFnzrzFRY5J3bke36bGticYNneNYTn1TJcF
+曼迪日本台,vstc://channel/6586?native_id=6586&source=tvbus%3A%2F%2F4c8pyYbK7jFt8eEC74thGinZ8gUnrbSKrxv2uvTY13MxSdUCBn
+Nickelodeon(多音轨),vstc://channel/6119?native_id=6119&source=tvbus%3A%2F%2F4XPkZdAEhjJL2KYjMa8zQHUjSFDPAkLaVTN8c9HeHAuLV59URS
+BBCcbeebies(多音轨),vstc://channel/6120?native_id=6120&source=tvbus%3A%2F%2F4D2Ls9S3fPMqGH4XwQX3n5r1zn9qmthnpHiasyc18TKZ6Febdi
+CARTOONITO(多音轨),vstc://channel/6121?native_id=6121&source=tvbus%3A%2F%2F2wn2SCdsFGQrtPLa68f5oWx4oJNJmiHSJFZa5EAGKrq61r43uL
+Dreamworks(多音轨),vstc://channel/6122?native_id=6122&source=tvbus%3A%2F%2F3yrYX3cf43sbCxbcotyUtHNZgwU9rKnnxYYPzH72v4RpeXG93f
+人间卫视,vstc://channel/6123?native_id=6123&source=tvbus%3A%2F%2F3M8J2fxGkTyA7iNUgTrtL4JeHMTNDoenGLz7Yw3WuRGztyfHHF
+大爱一台,vstc://channel/6124?native_id=6124&source=tvbus%3A%2F%2F46TE2zA67xgNxMBd6sejpsnH4n382dpzRLPKNP4KSx3rKffQTp
+大爱二台,vstc://channel/6125?native_id=6125&source=tvbus%3A%2F%2F36ejtkMPD5mBwxrtBxuQU5mAAcPYDNjUGcWEnVxrbrifKr3kgG
+华藏卫视,vstc://channel/6126?native_id=6126&source=tvbus%3A%2F%2F316q7mmpLeYwJpUWZdSUhAKntsk9PW3fQCXyRhkWTHE5bfQRwc
+好消息1台,vstc://channel/6127?native_id=6127&source=tvbus%3A%2F%2F39cri9ebfhDcYFsfn1AqwUYUVPVDXC5FXjNshaqMeTxfpWvBP4
+好消息2台,vstc://channel/6128?native_id=6128&source=tvbus%3A%2F%2F4RQiG1QY3kUY6NaUZmuEfxPG5rpnWsoE8agZYYtXCUBbye97bF
+唯心电视台,vstc://channel/6424?native_id=6424&source=tvbus%3A%2F%2F3cCV2kVsf3K26v77h8iVFqUP7Weujsg7K85iL5nXns6hEjStce
+无上师电视,vstc://channel/6425?native_id=6425&source=tvbus%3A%2F%2F3v9PpgbZnKhJvyP1UAtTdrFKXKshyp1KY4q42mHzEKY9kLUzJ5
+生命电视台,vstc://channel/6129?native_id=6129&source=tvbus%3A%2F%2F4R68g9xowiEE9zg7KixjBzy4CDVdCXVMqAw6FCig8yBqs5byTv
+佛卫慈悲台,vstc://channel/6130?native_id=6130&source=tvbus%3A%2F%2F3abrGBY256WZiaqp8FUxFKh9SBcTwEYtfqCwfSsVkG9ZbWs4aL
+古典音乐台,vstc://channel/6131?native_id=6131&source=tvbus%3A%2F%2F4QCZ8YRXtWevjwwjxvBTcAv115vaUfPHLugLfXeP4nXdbqxwPA
+电影原声台CMusic,vstc://channel/6132?native_id=6132&source=tvbus%3A%2F%2F2xES9QPN3HV2ecXrhHZ1NXws5LrY5dkbmC2EvYZZMjQCQCF6qB
+Mezzo Live HD,vstc://channel/6134?native_id=6134&source=tvbus%3A%2F%2F4UuriMWtzzmwDBUznsRpbk3bjzgLCKm9ybpL5aZ9QU9eBUBZjD
+FashionBox,vstc://channel/6135?native_id=6135&source=tvbus%3A%2F%2F4E4BV8DhV1hSi7LEmVFHoUZgfsFNKBCBooQozF9mm2fgyGWCth
+Z,vstc://channel/6136?native_id=6136&source=tvbus%3A%2F%2F4EFphzmdLBGwsYxqmc8e6WjGuRQGyYPS3znUUyZKNgzegsNuuK
+时尚运动X,vstc://channel/6138?native_id=6138&source=tvbus%3A%2F%2F4sQQFoMZSzeEwK6acFMpFDDAo7LF4ULBas671v8HjKFAqngJAr
+智林体育台,vstc://channel/6139?native_id=6139&source=tvbus%3A%2F%2F3susC7791T5uohdKuRz1SV1T3m5UbfGpXatS4gPqts3kTimZfM
+博斯魅力台,vstc://channel/6140?native_id=6140&source=tvbus%3A%2F%2F3TjGZQpV5FZNkMTUW3UpT53KEgXRvYDZp53xwpwk3YtJcFs6V1
+博斯网球台,vstc://channel/6141?native_id=6141&source=tvbus%3A%2F%2F3wPnxpyb7AHMGC7cYgQE3WYzqSjB3nWrnF11t81WS3XkhPbWpF
+EURO SPORTS,vstc://channel/6144?native_id=6144&source=tvbus%3A%2F%2F3Y2Z27xaTACUQUPV4hj9N38o7DzGuCY1Y5BPCzV62f8hDhxM1b
+TRACE Urban,vstc://channel/6145?native_id=6145&source=tvbus%3A%2F%2F3CLwxe3auhUV1WLqU4DC5xUdYyqTh3gRdVo5RDsytf7n7nmnjy
+Hami体育1台,vstc://channel/6325?native_id=6325&source=tvbus%3A%2F%2F3fcqUp9RAYDJNeUrdGQfBLakdLmzcSmR7QPVqw3aXYjbDZXHHi
+ELTA宠物运动,vstc://channel/6650?native_id=6650&source=tvbus%3A%2F%2F4mu1oEJUSegdKCJNtt2SmXKuqcqs4XPe9fKMhJ5koyTHYeYjK3
+ELTA体育MAX1台,vstc://channel/6634?native_id=6634&source=tvbus%3A%2F%2F34WxgaX9ioMboyRjJMeooywqgdMdWuyEb8DgbpuvWV3FyNUPwx
+ELTA体育MAX2台,vstc://channel/6635?native_id=6635&source=tvbus%3A%2F%2F4cEPVpdKh8wq56aiRsqtxvCSgWdABXT9GJL9PFQvZhuJ39JDqz
+ELTA体育MAX3台,vstc://channel/6636?native_id=6636&source=tvbus%3A%2F%2F3hngZqhJwCh3eUWheNbcXpUuPkBDyob1MGrsK4aLjeXmhXMLTV
+ELTA体育MAX4台,vstc://channel/6638?native_id=6638&source=tvbus%3A%2F%2F47tAgbHByiizkMMiGPRmYk4vGpf6xHJXLgzbVxgb7umoSS5Bn5
+ELTA体育MAX5台,vstc://channel/6639?native_id=6639&source=tvbus%3A%2F%2F4mHEjToE96HTYb2XmZVrQWYttvjszsDddRhpi7QLBwbtcgi866
+ELTA体育MAX6台,vstc://channel/6640?native_id=6640&source=tvbus%3A%2F%2F3ouFBbycyqSx4GcdpVymDBmSBcJ5SzW14PjBbFmRj5J4Q9k9JG
+ELTA体育MAX7台,vstc://channel/6641?native_id=6641&source=tvbus%3A%2F%2F3xRGDP64B6sMHuaVXQiduBttPVyK8zP1RzYBhjV5QExXiKY4MN
+ELTA体育MAX8台,vstc://channel/6649?native_id=6649&source=tvbus%3A%2F%2F4LedJhPTdW2ZTERqj3KMNjQL921sSJi1zHcc2rkqM49T3xtarG
+ELTA体育台1(多音轨),vstc://channel/6146?native_id=6146&source=tvbus%3A%2F%2F3Bker1Z7EYPhXNhXd6vztnbqxfdfiCB455CGm12nSfoZpYafqK
+ELTA体育台2(多音轨),vstc://channel/6147?native_id=6147&source=tvbus%3A%2F%2F4tMWLFV4rC7w1duxoB55qUNxW1aEhdL8DuRRfkfyno9kxjXrsv
+ELTA体育台3(多音轨),vstc://channel/6148?native_id=6148&source=tvbus%3A%2F%2F4sKmgnoQgqHUMir4tVgVZekYP36xeGaG7TfrJeDUJjhRFszbGy
+ELTA体育台4(多音轨),vstc://channel/6149?native_id=6149&source=tvbus%3A%2F%2F3Es7njLkXJfXCbeTjEKzGA6w1QCnQUfDGXN4YnZ4mU36vRr4JY
+博斯高球一台,vstc://channel/6142?native_id=6142&source=tvbus%3A%2F%2F47mo5KuvrnB5VfjA1uDwmaM2fzddQAzyRFPyhGqtqLVMGeEzHU
+博斯高球二台,vstc://channel/6143?native_id=6143&source=tvbus%3A%2F%2F4pB57BayepS7wy1zg3EsaCjDFX7yzRHQSBkN8JvLZY1DCQFyj4
+博斯无限一台,vstc://channel/6150?native_id=6150&source=tvbus%3A%2F%2F3jRzkrFJJNn7GhJjPQSFyuubGpaNDsVuUWmZGwfe6EWzyTxut1
+博斯无限二台,vstc://channel/6151?native_id=6151&source=tvbus%3A%2F%2F4PAUGpLCSWCf2R13YaPnkG1aZYANVEzv3sBwHJ8jG7AAgUFZaj
+博斯运动一台,vstc://channel/6152?native_id=6152&source=tvbus%3A%2F%2F3kL5ktJ2bquCHLKkV2z53dpBTinrxjid5mfof39QkAnRm4mhAT
+博斯运动二台,vstc://channel/6153?native_id=6153&source=tvbus%3A%2F%2F4TetHWd8MSMdupb7DixNZZZk9fbszVHVcC7qUuUBVSyg3GrhqK
+DAZN 1,vstc://channel/6154?native_id=6154&source=tvbus%3A%2F%2F3dHtjn145w97C3DEBme6svdRdpy2R2gYP2NCywbSg8Jxe2MPcD
+DAZN 2,vstc://channel/6155?native_id=6155&source=tvbus%3A%2F%2F36u5768fjwWg8QcRj7CxSMVc5MzNpxus3s1g5DZV2Ts572Kb7k
+DAZN 3,vstc://channel/6710?native_id=6710&source=tvbus%3A%2F%2F4gnh7ksPxGuZ8GhReLCM9QKVTwgx3xykuDqytgKgJ226nF3TUj
+Ginx TV电竞频道(多音轨),vstc://channel/6156?native_id=6156&source=tvbus%3A%2F%2F44idG78Bzo8PX2wBgnHHY64BYutuWthBe1VsHQAmxmnuLM3mM3
+TRACE Sport Stars,vstc://channel/6157?native_id=6157&source=tvbus%3A%2F%2F4E5o5EdrvesiuLuAZFVCN3EhtadMFbdQcWBsKVhcRdyWpGw4tp
+AXN,vstc://channel/6158?native_id=6158&source=tvbus%3A%2F%2F4Binaf5R2hi49WibVivoZHog4ASiXagnZYQFfRFgZNL78LFCnj
+壹电影,vstc://channel/6159?native_id=6159&source=tvbus%3A%2F%2F4gwEdS8Z2Vd3fbxKRdeoWwW4yamGsqTFqzZczotavz3LGHiMTa
+HBO  HD,vstc://channel/6160?native_id=6160&source=tvbus%3A%2F%2F3Gv3cvXLcCfghQQWow1oaBFUTTEpNrYZm5zR3EvG6npRgu7KCw
+HBO原创,vstc://channel/6161?native_id=6161&source=tvbus%3A%2F%2F3kGwCfhtsF3oafjegYNd7okfprii2XDP7FRis9sV38WyBW7xeg
+HBO强档,vstc://channel/6162?native_id=6162&source=tvbus%3A%2F%2F3CkPRfHkoFP6DcHBjJoZqGBPYdu4hJVUvGbMk2ByGkygnPraqu
+HBO家庭,vstc://channel/6163?native_id=6163&source=tvbus%3A%2F%2F3uiVYL45JLBBn5KqJhxDthaHYaVTX4FxyLRXji7QGAY9odkQjy
+CINEMAX,vstc://channel/6164?native_id=6164&source=tvbus%3A%2F%2F3HhFiSKXZxbv65uKZc5hzwL2o1bkVENAQbhLJdJzhYReDeqtEC
+数位电影台,vstc://channel/6165?native_id=6165&source=tvbus%3A%2F%2F2xpZkgNb6p7h4RCjwPM1VFK3fPBBhCr3o7A93G2uWqxqTVSieo
+靖天电影台,vstc://channel/6166?native_id=6166&source=tvbus%3A%2F%2F4m5hXLZkVcWxJtRRNc3UeR3zBUiNrk1yqiHBFQZa7bu5pbdWd8
+靖天映画台,vstc://channel/6167?native_id=6167&source=tvbus%3A%2F%2F4PCus7RLzVYLrz4eNs61MTLLhuxqJofyomU4EeH85JzrgQknWo
+纬来电影台,vstc://channel/6169?native_id=6169&source=tvbus%3A%2F%2F37wY8nsPEw3kR8rZxdAFQ2xjvrx9yjAYk26LG49rytv7b3Nm8R
+东森洋片台,vstc://channel/6170?native_id=6170&source=tvbus%3A%2F%2F3jkXTsBSdmZjL81WKmUAd47bmfFMyDTv1Ld9wnHQW2yoCno4a2
+东森电影台,vstc://channel/6171?native_id=6171&source=tvbus%3A%2F%2F4n4UwnWngwGjjpkVkSfNEM6AFGn3c6317ahU2Msmt2JWvrFtqJ
+龙华洋片台,vstc://channel/6172?native_id=6172&source=tvbus%3A%2F%2F3PyZ6VBwMgLRknZ1HiEa75S4dauZjh9881qwz2pDAdKLFJVptP
+龙华电影台,vstc://channel/6173?native_id=6173&source=tvbus%3A%2F%2F46szjRn3umaHuHmepshdgsqhroFK154swHcofSnAjtQUACjiAC
+龙祥电影台,vstc://channel/6174?native_id=6174&source=tvbus%3A%2F%2F37NWYBKdb7mwvCVNydSNjzf1EJLNtfCSouHDbRoE1A3hyVEJ4E
+美亚电影台,vstc://channel/6175?native_id=6175&source=tvbus%3A%2F%2F3dMgq2mrtyPmEVivpkxDCpD5iKU4uvKxoAVeztCmHyxALjzWTR
+amc最爱电影,vstc://channel/6176?native_id=6176&source=tvbus%3A%2F%2F4G9pogecQ7trXpvGhzTAsjiMxrrFqG39oNMW8spdB8uMdL8Rrv
+KIX动作电影,vstc://channel/6177?native_id=6177&source=tvbus%3A%2F%2F42yWxYH8kCrrp87FkdCnZ7EvznGYNLFC9mKPMt8QbBufLetGqb
+好莱坞电影台,vstc://channel/6178?native_id=6178&source=tvbus%3A%2F%2F4Aq5Vh3kxKamyzhKi1K54T1NmLr2kB1S19gTy5HY4GwHvNKsf9
+华纳电视频道,vstc://channel/6179?native_id=6179&source=tvbus%3A%2F%2F3Fi1h5Q86NrURxJcRtYRqNwwwtq3QFQEueMabfAsDkAjnjRjmw
+CinemaWorld,vstc://channel/6496?native_id=6496&source=tvbus%3A%2F%2F4qJ4Rzxz3rrLDCj7gFiyjTZK4WKz2GJHEaTxskkCPzhxkPiMRC
+CATCHPLAY电影台,vstc://channel/6180?native_id=6180&source=tvbus%3A%2F%2F3dDaw7mxRQp3sEz5vBmRG4cbcB1re4dpaPtBz5kUkv2qduar4j
+Thrill惊栗电影台,vstc://channel/6181?native_id=6181&source=tvbus%3A%2F%2F4eoTeJ3BPgASzAVGkERbtwE2bLassoBhgeEmYdca326ysKRgFz
+Tvn,vstc://channel/6182?native_id=6182&source=tvbus%3A%2F%2F4FEgvSiLmj92xacik4sA32Q4G2q1YDukHMu1D3NdPnS3RNpdpm
+TLC,vstc://channel/6183?native_id=6183&source=tvbus%3A%2F%2F41DqYXoRBcgmj3KrvDf6tTNud4jTKqBGuds9sXkRtpUw1Nd4cU
+HGTV,vstc://channel/6184?native_id=6184&source=tvbus%3A%2F%2F31rpMKjS4V46WrZ1dcMhrzgbmd6xFKgG7nhjzZNzG2p8oz5CFY
+INULTRA,vstc://channel/6185?native_id=6185&source=tvbus%3A%2F%2F4grnf7z12XDWdznCQi5J3UQg6uj8MFBfZwgKAamHfc4gb4rtTX
+探索频道,vstc://channel/6186?native_id=6186&source=tvbus%3A%2F%2F3mXaYuk6YnNxxapePGMgJhUVMRnegrjhSmghx5xh6WZjVgBDeB
+动物星球,vstc://channel/6187?native_id=6187&source=tvbus%3A%2F%2F3cL2YZFuRwHehrEJzGYyPnSJMsUdyboh4rRofFkU7mhhxfZBZ9
+历史频道,vstc://channel/6188?native_id=6188&source=tvbus%3A%2F%2F4GobNp5EtHCZDkHF62kfkgC3jaTbFLh353d9EnU8t8ZRp18gR8
+幸福空间,vstc://channel/6189?native_id=6189&source=tvbus%3A%2F%2F3ouNnGTuZPcCF2piqAu3UDHM4Lr4W2L8xYRhvkz2Toqm4dTKWq
+Ci罪案侦缉,vstc://channel/6190?native_id=6190&source=tvbus%3A%2F%2F3iP4V6fSgntRpiwBbj1qAJo7kvfGUEHMtDofJCBpPZhbc9hrWa
+达芬奇频道,vstc://channel/6191?native_id=6191&source=tvbus%3A%2F%2F3RmKm5UNMzx3c4XLF7fgQnqKNqw3CtobnLj14EcVCXbbiRgkhw
+麦哲伦频道,vstc://channel/6491?native_id=6491&source=tvbus%3A%2F%2F3QaQQxCLWVXJXLqQgsCnM2kK2TsCWC7nXdWWjb79WCK3P1rMt4
+数位纪实台,vstc://channel/6597?native_id=6597&source=tvbus%3A%2F%2F39HxVCSE51G9XpShiCfioQKQV8cgWf8mvFN2PSnAk1AS3t48gM
+Smart知识台,vstc://channel/6192?native_id=6192&source=tvbus%3A%2F%2F4WjLgnyzPKsxPVYZvynWiHWTtCmGyHynNNheXmKBsHwPwCnLZL
+探索频道ASIA,vstc://channel/6193?native_id=6193&source=tvbus%3A%2F%2F4EmuW5iYPEyCuqGgQJPVrhWLerwhEw9SqZSSwCaAZaDdW3fqt2
+探索科学频道,vstc://channel/6194?native_id=6194&source=tvbus%3A%2F%2F4c867pPCg4ZyKPZF8BTKxphWv8ee8RXwJmG4CwEb2N59pWtydt
+探索家庭健康,vstc://channel/6195?native_id=6195&source=tvbus%3A%2F%2F4b9mZS1qXqT4m8smMkcGUk4zMTHHvX1nrodigETYprjzjuF4Ha
+探索动力频道,vstc://channel/6196?native_id=6196&source=tvbus%3A%2F%2F3nFMLvnxKjfZqbMCy53E9SyQwpncmBMNRtqjXXhjxBG8W3XyGo
+CNEX纪实频道,vstc://channel/6197?native_id=6197&source=tvbus%3A%2F%2F3gMnkR7pYP3u2i4NJ1cECZn1JW9wHga8a8UELtEtiCts5x3vjD
+Lifetime,vstc://channel/6198?native_id=6198&source=tvbus%3A%2F%2F4NeeP9oLwWH6xni3Rm4WjSyCqNMNePMM9qn3b5jL5T3RVADJyV
+BBC Earth,vstc://channel/6199?native_id=6199&source=tvbus%3A%2F%2F4Yn16SM6iY1t6UqT4M3jWi7rBPAyD99p9ktfHnteGa7ha7gigm
+ROCK Action,vstc://channel/6200?native_id=6200&source=tvbus%3A%2F%2F4ZPn1RTvjw9KiRq6qi5pmB38hHExEEEomySdSutFnrVrx9KGbB
+LOVE NATURE,vstc://channel/6201?native_id=6201&source=tvbus%3A%2F%2F3wdAxjBq5VJKTruSjFjAFNVd9W4s7ddDMGD4mEzV2KaQRitWqg
+PET CLUB TV,vstc://channel/6202?native_id=6202&source=tvbus%3A%2F%2F4E9Qh5JVZzP7PWQYcyT63ZgDcMszUYdiF8FURqESYvS1xfFXRR
+ROCK X Stream,vstc://channel/6203?native_id=6203&source=tvbus%3A%2F%2F4suomQXk2AsYmoLhsUZYMkBKrNLYFAqcVPiTrPyv3vvhvd9yPQ
+Travel Channel,vstc://channel/6204?native_id=6204&source=tvbus%3A%2F%2F397nABSkH223ts2VSK2XSeoriCCbPR5fAVYQGKsLVbZsPjnH1J
+Global Trekker,vstc://channel/6593?native_id=6593&source=tvbus%3A%2F%2F3MyH3LKKdQUJuTvSTkYGbTPv3tPSyi54hwk4tPTs3Zc66bm2Dw
+BBC Lifestyle HD,vstc://channel/6206?native_id=6206&source=tvbus%3A%2F%2F4cFNkrFjoNvegKEx9dp9fWpktA3troyvCfCashSdkd1rwY5mnG
+ROCK Entertainment,vstc://channel/6207?native_id=6207&source=tvbus%3A%2F%2F4JYXUPobL2Nva5ZCMHqvUsbCWgH1WV4FLXsU5YSPHjA6WRPRfn
+DW,vstc://channel/6321?native_id=6321&source=tvbus%3A%2F%2F4k5DCXdtQT5RjR2pwnJxo8TnBHFgnG7kPTfTx8DYafCJYyCN6q
+CNN,vstc://channel/6208?native_id=6208&source=tvbus%3A%2F%2F4mY7UhiCwhY5KQPmy2EKGwMtacVpbpTBb62oVpLxYRZqeqkCsA
+BBC,vstc://channel/6209?native_id=6209&source=tvbus%3A%2F%2F4CEKN94KsRrd4ySZ1a4CuCLZA4CkQXGb1wryGB6FNnCoXj2Tnb
+FOX news,vstc://channel/6137?native_id=6137&source=tvbus%3A%2F%2F3Sbm8i7g4v6MhfJqdf1ZwdL54tRMWeMY8S6BCysjLLDoavPfdd
+ABC News,vstc://channel/6320?native_id=6320&source=tvbus%3A%2F%2F32LzyipFbM6ZzaYCdFJCibQPTkJB3BDFZ5vkLFUA84xF2Ae7jN
+SKY NEWS,vstc://channel/6211?native_id=6211&source=tvbus%3A%2F%2F4YGTakATxhttay5dEuwXPBkH6G9ABn5Hy1htkMqDPby4ECyCDM
+TV5Monde,vstc://channel/6330?native_id=6330&source=tvbus%3A%2F%2F2ycC4LrjKMrp4UKeDVpAXZVuzQSrXQxwQGk1xs5dcP8RNrfF67
+Euronews,vstc://channel/6318?native_id=6318&source=tvbus%3A%2F%2F35w1YCamjRXshfsMhcRX2PCf3hP8GW9N5CwuQ1m3KL4X7E849j
+FRANCE 24,vstc://channel/6212?native_id=6212&source=tvbus%3A%2F%2F3Nkuuc5zT9NY8V5CT68ewcF4x7PYXX4vRDRZVR59ocLnDJ7wFB
+镜新闻频道,vstc://channel/6331?native_id=6331&source=tvbus%3A%2F%2F3dHnjMgRYcrajtS4dmniRLqHjuuUduCsd4Z1CviV2NQdBdKq3a
+公视新闻台,vstc://channel/6327?native_id=6327&source=tvbus%3A%2F%2F4Si5zzG8QbK3mRV7BDjw4sdAn6qzttrfqVgDV4eNKFbHGdE7bW
+中天新闻台,vstc://channel/6214?native_id=6214&source=tvbus%3A%2F%2F3z7gYKyNbSoqeiaZjuYi8BywHAxVkewaErdzcodwUu2SwEcR74
+中天新闻二,vstc://channel/6317?native_id=6317&source=tvbus%3A%2F%2F4RsmxYLuJWLdBsqRrpZwxpxgL1HzETREAuw4RaxVSGwVY7Zy4s
+非凡新闻台,vstc://channel/6215?native_id=6215&source=tvbus%3A%2F%2F31PseoymncEBuxCxF8RH25Eay4NQtRim8iA2Pc7srfPZVoFqcR
+东森新闻台,vstc://channel/6216?native_id=6216&source=tvbus%3A%2F%2F3aNwQipka3sHaffXdFjCKzxfmhGimP6DkX8jMoX8sSKwcNDrLh
+民视新闻台,vstc://channel/6217?native_id=6217&source=tvbus%3A%2F%2F2x7axaQGb6jRasTePsw3QqV474htLwrPTqHjMVYFuSVqCKYCaX
+年代新闻台,vstc://channel/6218?native_id=6218&source=tvbus%3A%2F%2F333yKD5fx3weKKr5y6zvMWzCkVVhnMedYZAmgWUEyUL2f1hpB9
+三立新闻台,vstc://channel/6219?native_id=6219&source=tvbus%3A%2F%2F3mEAZ265YZsgs9P5VJE3szoNpsKzESr1hZgavshUubeW2uVG3T
+三立 iNEWS,vstc://channel/6220?native_id=6220&source=tvbus%3A%2F%2F3DqC1sREwX1pXMJRC9DM6rRJAahF74RFoMfGpoW6H1LV6cd1fZ
+壹电视新闻,vstc://channel/6221?native_id=6221&source=tvbus%3A%2F%2F3wq5Npz3MdnckVa8MxzEdxe2BmzuqmCLFFLf46hbAq16J7iDxv
+台视新闻台,vstc://channel/6222?native_id=6222&source=tvbus%3A%2F%2F4sMGhrX2CfNtHTq547MkwHjN2hR7Kfw8fTYoBRunbKXfS8s1Xq
+台视财经台,vstc://channel/6223?native_id=6223&source=tvbus%3A%2F%2F4s4bKJ91qhWrbJBidpM1q7zpu55zT8BMfVFfaRAfx5X7SXqw1L
+华视新闻台,vstc://channel/6224?native_id=6224&source=tvbus%3A%2F%2F3JuN6vaDBCoyfwb3caxY7TLKnLFCU83ruapVErz1TuRBduudCS
+中视新闻台,vstc://channel/6225?native_id=6225&source=tvbus%3A%2F%2F3v3Vcxtro3Z9UZ7QGvSstJbm2wVzqRTVZoKu8eKp2qRmfeN7eJ
+中天亚洲台,vstc://channel/6226?native_id=6226&source=tvbus%3A%2F%2F39vsbLX7EWx4ni8bGS1fVsbqepeVCgR7z5f3Te5EtfF21DPvFc
+东森财经台,vstc://channel/6227?native_id=6227&source=tvbus%3A%2F%2F3Drnv6b3H3zJdCsACRQ7ZB2iAfPxUQqV8MnHeSuo3aooew8uix
+寰宇财经台,vstc://channel/6228?native_id=6228&source=tvbus%3A%2F%2F3dysv5EkntXpCDrmtynaWtzRytJSaV4Tt9bkAN57jvu982RxyB
+寰宇新闻台,vstc://channel/6229?native_id=6229&source=tvbus%3A%2F%2F4CSaXtPrMsUmuR9HUqBHDN4S5nHiPSr9qFDz99Xvc8MW7JCcCG
+彭博财经台,vstc://channel/6230?native_id=6230&source=tvbus%3A%2F%2F445gwvP9eoGJxFMWsiwEtn7XiHZXaDNnGUbx5n4j7QPHGbv3S1
+今日俄罗斯,vstc://channel/6231?native_id=6231&source=tvbus%3A%2F%2F49WzDVMyBYQbazjhTabvoH8g5s4kGPYs3qDNJzxHkQ7M5uYDoG
+半岛新闻台,vstc://channel/6232?native_id=6232&source=tvbus%3A%2F%2F4Sy1hJQUhWV6LuSsP1wJxj9xfDpkUMQNaMGMsDVSF6Nshpk9uj
+阿里郎电视台,vstc://channel/6234?native_id=6234&source=tvbus%3A%2F%2F325Wsh8ubLYbtmgmE6GvZhv8T4ufi2mANtmbNX3kBw91uRLwu3
+NHK新闻资讯台,vstc://channel/6235?native_id=6235&source=tvbus%3A%2F%2F3e54h4DGnedNsQSBip8BGNWnVUcH1nztJCACqTKSzjRJLTB4Z1
+寰宇新闻台湾台,vstc://channel/6236?native_id=6236&source=tvbus%3A%2F%2F3cbwNK8egf1597HJDKh2n4oWmmhkKq17GUPf6F9uFWdsDGskNN
+
+大陆频道,#genre#
+CCTV-1 HD,vstc://channel/6237?native_id=6237&source=tvbus%3A%2F%2F4LB9W1Lv8Mn7MbHkMo93HYDwAi2YM3LmhRkySE8DYWaG4VAiiX
+CCTV-2 HD,vstc://channel/6238?native_id=6238&source=tvbus%3A%2F%2F4Mcfmz3iUC1RgCfXbSb1J14baSAnUNuxnmtj9ZjgtEaDvsi7Xg
+CCTV-3 HD,vstc://channel/6239?native_id=6239&source=tvbus%3A%2F%2F3oi2QXTDKPPKrN1AGaC46Ky97y6erHBwbZHqGWQqPAuvVYW66m
+CCTV-4 HD,vstc://channel/6240?native_id=6240&source=tvbus%3A%2F%2F4pAwRzWTRQZpCX8pNyCFXoyPuRN8jyWDBJcNaB9fv6T35KB2BY
+CCTV-5 HD,vstc://channel/6241?native_id=6241&source=tvbus%3A%2F%2F33XNVqG5KREFsr2Y6WNi1LyDd6dVjVX7YLv2m6aHDRCvdswBMa
+CCTV-6 HD,vstc://channel/6242?native_id=6242&source=tvbus%3A%2F%2F48bXEMQvtDzS4Deqp24H5o6qsaCoGA7cHVSvCRzj9cvRAx8hTv
+CCTV-7 HD,vstc://channel/6243?native_id=6243&source=tvbus%3A%2F%2F4XQdUrMferFydZiPDGGPcPLAuoAHePuz3Lr49WPvF1okhmqWkw
+CCTV-8 HD,vstc://channel/6244?native_id=6244&source=tvbus%3A%2F%2F4KWZcydHNN5jdzDJr9kKvyZ9dybidoAAeuaebfnUFBh5FNiyR1
+CCTV-9 HD,vstc://channel/6245?native_id=6245&source=tvbus%3A%2F%2F3HTiZ4MXQkzvipYogxwmRdj4LqZkg2fhF2AjjunPFsZv8W5SUx
+CCTV-10 HD,vstc://channel/6246?native_id=6246&source=tvbus%3A%2F%2F4rQAD9vxuZi3xBAEvRexnFxpZS4Pt647KP2Eikk8jLEbKui3tp
+CCTV-11 HD,vstc://channel/6247?native_id=6247&source=tvbus%3A%2F%2F4AWm6RG9y4Pzt8FoviDm5ERAHGtGA5EN9tSM6niF6YJ8k5uAVu
+CCTV-12 HD,vstc://channel/6248?native_id=6248&source=tvbus%3A%2F%2F4kiPstGZktcEJW3FDmrHQa9RV5GKqEZPmybMVwd2Bmek9RcWtF
+CCTV-13 HD,vstc://channel/6249?native_id=6249&source=tvbus%3A%2F%2F4ARrLCXehAmckDtgERpy2xJ2w6eXq416GX3rQmGJB7eBwLrXpe
+CCTV-14 HD,vstc://channel/6250?native_id=6250&source=tvbus%3A%2F%2F3F2hSShoPJWdBqYR7GeUAu6Vh5uWiXu9jkEcmCkac61P7Us9sQ
+CCTV-15 HD,vstc://channel/6251?native_id=6251&source=tvbus%3A%2F%2F4Mf7BkvXnybVswaPsBC9X49FTFAxdSKAvMVEKDpxXUZ9DakXRC
+CCTV-16 HD,vstc://channel/6252?native_id=6252&source=tvbus%3A%2F%2F4BaJJ2LAQ948uD6wrvUHjhEfMV2LEHrppmnmTogW5cCkhweDSG
+CCTV-17 HD,vstc://channel/6253?native_id=6253&source=tvbus%3A%2F%2F4LCiEttcZJVwtZGmd7t4KP4AZvv8uqSN645PmL4ReEquZRKZae
+CCTV-5+HD,vstc://channel/6254?native_id=6254&source=tvbus%3A%2F%2F3sEaoYTej2WK8zDV8t2X4n9rhPtRvBjUQCpmZvGhaoXhzHbxf8
+CCTV英语台,vstc://channel/6255?native_id=6255&source=tvbus%3A%2F%2F46YjDvyFVM3jvS9U4LXhBCi1c2NcKJzvsUQfiB9UHQU55VzLd2
+CCTV法语台,vstc://channel/6256?native_id=6256&source=tvbus%3A%2F%2F4ngUKunLwZSgXNLpw1M1EFFHAW4C5QKiYGGp2Gf4YaZTLabczG
+CCTV俄语台,vstc://channel/6257?native_id=6257&source=tvbus%3A%2F%2F4MJE1P8n9VuYMwRfpEXAJrdHwEvBFBuRgpDk7bFE54SEeXkQoB
+CCTV记录台,vstc://channel/6258?native_id=6258&source=tvbus%3A%2F%2F4a3MCAn9nULMqDMSfZGUepmUzR9KRZgKhRH6ASQpnFHoL1vpxn
+CCTV阿拉伯,vstc://channel/6259?native_id=6259&source=tvbus%3A%2F%2F3EuoShhBqLx3khVkhCxS7QTuwiGkq7HJwshYmkz4ACc6sSmKUk
+湖北卫视HD,vstc://channel/6260?native_id=6260&source=tvbus%3A%2F%2F3t8AU1gVqYS1zxNmNowFnKZAco3hLuhuJBqGNWzAtRprMxUWxi
+天津卫视HD,vstc://channel/6261?native_id=6261&source=tvbus%3A%2F%2F4GgB7zyzcG2CqSoA9bgD7Y4p4QUHFMBU9bDPyFanoN8mGRg6zS
+湖南卫视HD,vstc://channel/6262?native_id=6262&source=tvbus%3A%2F%2F42iEAc4QcA9xULHCUGiLFxLyAGKdoNZWrhomcUjeMHoAPnCwSE
+浙江卫视HD,vstc://channel/6263?native_id=6263&source=tvbus%3A%2F%2F3DLpoUZzZD2NP9uFcdC6zsEkBZB8XjHTePtPbw9HbAZDxwVMNg
+深圳卫视HD,vstc://channel/6264?native_id=6264&source=tvbus%3A%2F%2F3TTJWhAvZjNDydxr9DGqXRhvdUZXzyTL8m5ibAqgTcYEqgH467
+东方卫视HD,vstc://channel/6265?native_id=6265&source=tvbus%3A%2F%2F3d6rS72zBV3Qfwp88sRkDrFgYuVL4cfNSb1wRfN5eSp2hMAooW
+广东卫视HD,vstc://channel/6266?native_id=6266&source=tvbus%3A%2F%2F3ABshGLPf6FMowGf1onHmKkXHqtxtJYLwSJDsfG2NdJ4trSF6z
+北京卫视HD,vstc://channel/6267?native_id=6267&source=tvbus%3A%2F%2F4ip2HMdH3tMTZMvFGuxJ8FpstQ5bo6jyG8LazcYLDZD7myVWfP
+江苏卫视HD,vstc://channel/6268?native_id=6268&source=tvbus%3A%2F%2F3UxZJZr5u726dZUue6tycAWYRkKxzs4uhMwo7L8eityBPTTS6K
+山东卫视HD,vstc://channel/6269?native_id=6269&source=tvbus%3A%2F%2F49NmEb2ixAEHQMTE5Eb99wYFTaRsM2ADXg4mbtWAmjZfrF9Ho2
+广西卫视HD,vstc://channel/6270?native_id=6270&source=tvbus%3A%2F%2F31sb81EPZaWpFfohnZzxXc8Bv5XANBd6njm3pJhNSCMZq3dNnY
+重庆卫视HD,vstc://channel/6271?native_id=6271&source=tvbus%3A%2F%2F4rxZQVAZGyvGXzMoX9g6vooATsuwJMzVAFCMQZimD1FDVYhfN7
+四川卫视HD,vstc://channel/6272?native_id=6272&source=tvbus%3A%2F%2F3iFiwB5WGnZaqvjkaXK17dzgDxkX8JDKgWK8nNEqFwrehiAx2a
+东南卫视HD,vstc://channel/6273?native_id=6273&source=tvbus%3A%2F%2F4LzrFysdmjpBoZP3hHobtjmY9gWAtdoZjPnHLyqQnMjcWzFHMe
+青海卫视HD,vstc://channel/6274?native_id=6274&source=tvbus%3A%2F%2F3K3q9NANCPxnqsx1eSndLxHwznxMi3iHhjNYvwPJrfv7U6GQfA
+云南卫视HD,vstc://channel/6275?native_id=6275&source=tvbus%3A%2F%2F4PjdGhfKSALbrbt25zfwfwkLPrq5Xjp8MD4JLCaaUbGVZ6wKF1
+贵州卫视HD,vstc://channel/6276?native_id=6276&source=tvbus%3A%2F%2F41kS6QDiyLZGbip82Q9kdAW1FnYMjzNUWMwQbgjfr8dehY7swb
+宁夏卫视HD,vstc://channel/6277?native_id=6277&source=tvbus%3A%2F%2F49Ki5LPrwji22ZXwbXaLHtwwDDLBV89iPeGr3RdMkTue5Vf3TZ
+安徽卫视HD,vstc://channel/6278?native_id=6278&source=tvbus%3A%2F%2F2yumWVrm1UwPSF5tgbiU3Zcj9rx6WxD1FUNb9qKFzYBTzwFYPe
+河南卫视HD,vstc://channel/6279?native_id=6279&source=tvbus%3A%2F%2F4YB7smp2mVRzNMs13QgJFqEMqo4gZbWU3otd8emzeNPvvgSz4z
+陕西卫视HD,vstc://channel/6280?native_id=6280&source=tvbus%3A%2F%2F4SXX71svk2HwbrPNWiwAcXLaLwKx75egfjwDiWE3zax7LCoF2H
+西藏卫视HD,vstc://channel/6281?native_id=6281&source=tvbus%3A%2F%2F3ikJAbeGiLTPQXqj4D7YuTiMZp5L3uZPR1bpfCXEejAZaZjjmG
+山西卫视HD,vstc://channel/6282?native_id=6282&source=tvbus%3A%2F%2F4ifervZUEvCgNppCdXRwfVG31hCALhJJTAn5W1UpddDvfGzBmk
+新疆卫视HD,vstc://channel/6283?native_id=6283&source=tvbus%3A%2F%2F3K5kiCGjaApPFUQhGyLfH5brYYh89bjEB2NtwHPYsm2octjNjL
+海南卫视HD,vstc://channel/6284?native_id=6284&source=tvbus%3A%2F%2F3qddxmfXbbsK65PEpnxa1DyYLJmBvBRLVWZrvyFj6sFfVRmqWv
+江西卫视HD,vstc://channel/6285?native_id=6285&source=tvbus%3A%2F%2F4QHFcHbJ5moqaQgYFyp2LP2xAJuaRxBG4oDvTbqUBK8JGrd4Sj
+甘肃卫视HD,vstc://channel/6286?native_id=6286&source=tvbus%3A%2F%2F3gqFRLh7ZM5eja2V2Z2gHDXLWi4saPoaoLbaLPiTKQeEyp4hbs
+河北卫视HD,vstc://channel/6287?native_id=6287&source=tvbus%3A%2F%2F355cmHudup4ff2d5jS3n3RYxZz1KEQBi1PnX86yCCeHdkgDbkU
+辽宁卫视HD,vstc://channel/6288?native_id=6288&source=tvbus%3A%2F%2F3CmfvPtid6Sih3F823PjZxYLYqRtNpnn3FMdpBGSgc1p9LmEjv
+吉林卫视HD,vstc://channel/6289?native_id=6289&source=tvbus%3A%2F%2F45jMKiYRXLocbeXT3ai9A3DeQx1cyYrAqtaQyPvYArPPx678c5
+黑龙江卫视,vstc://channel/6290?native_id=6290&source=tvbus%3A%2F%2F3hVmusSCU5R9dfARGTzKoo1VcrAk1d2q4ZiC2rTRnEprRPTPTH
+内蒙古卫视,vstc://channel/6291?native_id=6291&source=tvbus%3A%2F%2F3Sap38LoRBdzJ4K91DaEuDAod2C6G5USMnGweZkbNheP2rT5vY
+广东珠江HD,vstc://channel/6292?native_id=6292&source=tvbus%3A%2F%2F3gYYf1xzfa1EQi4t6L7sL4QjuX59iuu5E6UDHTq8xUian3PWQZ
+大湾区卫视,vstc://channel/6294?native_id=6294&source=tvbus%3A%2F%2F3DUHeRSDKyq2jd75UsKUDR9GmUE8QGdNw5evVSuX5F79Sc9JKk
+女性时尚HD,vstc://channel/6295?native_id=6295&source=tvbus%3A%2F%2F3SdevfcocZXoami29Kh4K5hoaX99QWSAL3tAfJ2s1DCmZPiFNz
+央视精品HD,vstc://channel/6296?native_id=6296&source=tvbus%3A%2F%2F4TVkakTtWBX8aRjQe1qCZ1TqX3zc3kwWnpjHijwsHxg2yLN9mH
+央视台球HD,vstc://channel/6297?native_id=6297&source=tvbus%3A%2F%2F3LcaajeumEtZ6n8vnNrRGvzZPdLJsgCpcM6Dyk6iHTaohXV7Lo
+第一剧场HD,vstc://channel/6298?native_id=6298&source=tvbus%3A%2F%2F4B7hYyHXEQJoXZCwdwwxxsD15XPK8DAtGYKDLYXAUD3zHtbJ2a
+怀旧剧场HD,vstc://channel/6299?native_id=6299&source=tvbus%3A%2F%2F4jrp55hs4Q3M3NZP6kBzrCYjNLwANZiQbsHMMb3wtdzfs7dZ1j
+风云音乐HD,vstc://channel/6300?native_id=6300&source=tvbus%3A%2F%2F45Cst9sFBKvkoEBjE4hvCrNconb5fBR8z2C2zw4RxxNDeku7Xk
+风云足球HD,vstc://channel/6301?native_id=6301&source=tvbus%3A%2F%2F4CZAiEZczuzekXXpwvh7n4sGuu2V9hYt4FirkPDEHwnhikkTWK
+世界地理HD,vstc://channel/6302?native_id=6302&source=tvbus%3A%2F%2F42BuPASmPsFUn9upRb2uDTGaU4krPS136nJ3fqHFwfCFiUs5JH
+风云剧场HD,vstc://channel/6303?native_id=6303&source=tvbus%3A%2F%2F4KmVTZ7ifFms78pVHdJ4NVpQ9dJCiPKUjE3XqzHvJmGjp756qZ
+广东体育HD,vstc://channel/6304?native_id=6304&source=tvbus%3A%2F%2F3YTQ5aT3cYd67Fud6t3ocCNcRtUj44gntTTP7KaLbULbUvmPgM
+都市剧场HD,vstc://channel/6305?native_id=6305&source=tvbus%3A%2F%2F3KBHhc8LRedXbwnb64yxvv8CttqV78Ux57VcoXz5SJpoEwepvi
+五星体育HD,vstc://channel/6306?native_id=6306&source=tvbus%3A%2F%2F487WJmKVL42wuSUuRdfxM7rsXfcJZLPukkCJFHmkFkUCSMa7Ad
+北京体育HD,vstc://channel/6308?native_id=6308&source=tvbus%3A%2F%2F3ZrRufgbtJRGBdafYnN2QVzdA2kU7poM5UpFCTR7hywmrcTHQi
+北京影视HD,vstc://channel/6690?native_id=6690&source=tvbus%3A%2F%2F3n6K8D5CDf9XuQqs17tNvwEXTXcMmMA4ytVy2d8gZWTVb9Efdq
+优漫卡通HD,vstc://channel/6588?native_id=6588&source=tvbus%3A%2F%2F3Dxdh2akr2sG3fdLkzLXqDFHSxEkx2tjU759BhMEQjn7s88c3C
+哈哈炫动HD,vstc://channel/6589?native_id=6589&source=tvbus%3A%2F%2F3qcXEZok6mkUk8EajpnA9J3LEaT3JyADQ6EVAxPWBemgHtAdYx
+嘉佳卡通HD,vstc://channel/6309?native_id=6309&source=tvbus%3A%2F%2F47iksv87dMDbWgW9zGA9wjgBdpgSg4gHS5hMzGFFh8LE8pH1y6
+金鹰卡通HD,vstc://channel/6310?native_id=6310&source=tvbus%3A%2F%2F4KyypRnVd79GRoKLJrU2scRPgCYafYusUpjdk2reiB9eniqog5
+卡酷少儿HD,vstc://channel/6311?native_id=6311&source=tvbus%3A%2F%2F3CDyQWxc49uSiJRNwTqCrdV7sb29V8C3WsngybH9bD9aWZ3t9R
+求索纪录HD,vstc://channel/6205?native_id=6205&source=tvbus%3A%2F%2F3PHbUXagcNi7MdHdAkEuNECYuGu2a7WRoSfJZxvxLEurDJqWFS
+四海钓鱼HD,vstc://channel/6587?native_id=6587&source=tvbus%3A%2F%2F4kNuJn2siHKq6BBqTnYYijexGK1EFsANR5nVe4wGhNUANPRSxo
+广东新闻HD,vstc://channel/6712?native_id=6712&source=tvbus%3A%2F%2F48HcZKcttTeTci3urBdCbAAGHZ53QDoZrSNkTyGHdXQUcronYT
+广州综合HD,vstc://channel/6481?native_id=6481&source=tvbus%3A%2F%2F47o38KLrVqDk2cmxxFR7r3PhPpKcooLmXRjvM9dRV8ZL4ZR2S3
+广州新闻HD,vstc://channel/6485?native_id=6485&source=tvbus%3A%2F%2F3zTjJx4edeA1N21cmoH4Mr8tA9gtCkgEu4DxNnEpkb2brSopie
+南国都市HD,vstc://channel/6689?native_id=6689&source=tvbus%3A%2F%2F31yLKbcMXGXANr7YKwszAGKT9mjSrRJjy33aUFqkJw5ByppsrG
+湖南经视HD,vstc://channel/6651?native_id=6651&source=tvbus%3A%2F%2F37NEAWbiomGQ2iJ5EANAmnRr4T351Mbo3gKEdCDGxe4nqAf8Hi
+第一财经HD,vstc://channel/6643?native_id=6643&source=tvbus%3A%2F%2F4Hspv3bSMbyvBCjB4PgHHSvKsQKTq1u9KCQ7MzUfssMKdPYjf9
+湖南电影台,vstc://channel/6642?native_id=6642&source=tvbus%3A%2F%2F3wdhx5YZ8b4tsTLb1Leqwnm4j2wazojJp7RfKwzReAbzHvUTbQ
+金鹰纪实频道,vstc://channel/6645?native_id=6645&source=tvbus%3A%2F%2F3wAidhXoKQgRRChe5Qn75eQD4d83beAYHP6nLhKQU2WybMVr9C
+中国电影频道,vstc://channel/6633?native_id=6633&source=tvbus%3A%2F%2F3c2g2LrDqunrBvRhE9Vm4UHPbcwU64wMqJepgSRQrWtgnNAQXH
+CHC影迷电影,vstc://channel/6312?native_id=6312&source=tvbus%3A%2F%2F3ccsvZeBWXHYPoamVWXYWe5Tx8wLWG2r7PiiEc5qxQjzeMXFHj
+CHC家庭影院,vstc://channel/6313?native_id=6313&source=tvbus%3A%2F%2F4MWWwFqfAUgDiLkWGBzgaXsxeZag5keDGeq6HQVb6VjAZHTNTA
+CHC动作电影,vstc://channel/6314?native_id=6314&source=tvbus%3A%2F%2F3GGXhYhg7qYVpMKfR8VzUsZuEkHjtyGNCuxX4BW3xycguuJrH2
+高尔夫网球HD,vstc://channel/6315?native_id=6315&source=tvbus%3A%2F%2F45G8AmKpu5BZZ5VQWotFSWcxC6T65T2A8sacBnV8UtYs8UV2KK
+中国教育电视台-1,vstc://channel/6316?native_id=6316&source=tvbus%3A%2F%2F2zCVPuu8BrfE2dA4F5GzC7cESnDUZAnK3m5fbkALAt1mjsQNtQ
+
+地方频道,#genre#
+大湾区卫视,vstc://channel/6294?native_id=6294&source=tvbus%3A%2F%2F3DUHeRSDKyq2jd75UsKUDR9GmUE8QGdNw5evVSuX5F79Sc9JKk
+广东新闻HD,vstc://channel/6712?native_id=6712&source=tvbus%3A%2F%2F48HcZKcttTeTci3urBdCbAAGHZ53QDoZrSNkTyGHdXQUcronYT
+广州综合HD,vstc://channel/6481?native_id=6481&source=tvbus%3A%2F%2F47o38KLrVqDk2cmxxFR7r3PhPpKcooLmXRjvM9dRV8ZL4ZR2S3
+广州新闻HD,vstc://channel/6485?native_id=6485&source=tvbus%3A%2F%2F3zTjJx4edeA1N21cmoH4Mr8tA9gtCkgEu4DxNnEpkb2brSopie
+北京影视HD,vstc://channel/6690?native_id=6690&source=tvbus%3A%2F%2F3n6K8D5CDf9XuQqs17tNvwEXTXcMmMA4ytVy2d8gZWTVb9Efdq
+南国都市HD,vstc://channel/6689?native_id=6689&source=tvbus%3A%2F%2F31yLKbcMXGXANr7YKwszAGKT9mjSrRJjy33aUFqkJw5ByppsrG
+湖南经视HD,vstc://channel/6651?native_id=6651&source=tvbus%3A%2F%2F37NEAWbiomGQ2iJ5EANAmnRr4T351Mbo3gKEdCDGxe4nqAf8Hi
+湖南电影台,vstc://channel/6642?native_id=6642&source=tvbus%3A%2F%2F3wdhx5YZ8b4tsTLb1Leqwnm4j2wazojJp7RfKwzReAbzHvUTbQ
+第一财经HD,vstc://channel/6643?native_id=6643&source=tvbus%3A%2F%2F4Hspv3bSMbyvBCjB4PgHHSvKsQKTq1u9KCQ7MzUfssMKdPYjf9
+快乐垂钓HD,vstc://channel/6644?native_id=6644&source=tvbus%3A%2F%2F3DTgmqQzdSgy6fZ6pAi8L7vB6h6h7rHC2GvjvDbDFJWDmrdp2k
+金鹰纪实HD,vstc://channel/6645?native_id=6645&source=tvbus%3A%2F%2F3wAidhXoKQgRRChe5Qn75eQD4d83beAYHP6nLhKQU2WybMVr9C
+四海钓鱼HD,vstc://channel/6587?native_id=6587&source=tvbus%3A%2F%2F4kNuJn2siHKq6BBqTnYYijexGK1EFsANR5nVe4wGhNUANPRSxo
+广东体育HD,vstc://channel/6304?native_id=6304&source=tvbus%3A%2F%2F3YTQ5aT3cYd67Fud6t3ocCNcRtUj44gntTTP7KaLbULbUvmPgM
+都市剧场HD,vstc://channel/6305?native_id=6305&source=tvbus%3A%2F%2F3KBHhc8LRedXbwnb64yxvv8CttqV78Ux57VcoXz5SJpoEwepvi
+五星体育HD,vstc://channel/6306?native_id=6306&source=tvbus%3A%2F%2F487WJmKVL42wuSUuRdfxM7rsXfcJZLPukkCJFHmkFkUCSMa7Ad
+北京体育HD,vstc://channel/6308?native_id=6308&source=tvbus%3A%2F%2F3ZrRufgbtJRGBdafYnN2QVzdA2kU7poM5UpFCTR7hywmrcTHQi
+优漫卡通HD,vstc://channel/6588?native_id=6588&source=tvbus%3A%2F%2F3Dxdh2akr2sG3fdLkzLXqDFHSxEkx2tjU759BhMEQjn7s88c3C
+哈哈炫动HD,vstc://channel/6589?native_id=6589&source=tvbus%3A%2F%2F3qcXEZok6mkUk8EajpnA9J3LEaT3JyADQ6EVAxPWBemgHtAdYx
+嘉佳卡通HD,vstc://channel/6309?native_id=6309&source=tvbus%3A%2F%2F47iksv87dMDbWgW9zGA9wjgBdpgSg4gHS5hMzGFFh8LE8pH1y6
+金鹰卡通HD,vstc://channel/6310?native_id=6310&source=tvbus%3A%2F%2F4KyypRnVd79GRoKLJrU2scRPgCYafYusUpjdk2reiB9eniqog5
+卡酷少儿HD,vstc://channel/6311?native_id=6311&source=tvbus%3A%2F%2F3CDyQWxc49uSiJRNwTqCrdV7sb29V8C3WsngybH9bD9aWZ3t9R
+
+体育频道,#genre#
+Z,vstc://channel/6136?native_id=6136&source=tvbus%3A%2F%2F4EFphzmdLBGwsYxqmc8e6WjGuRQGyYPS3znUUyZKNgzegsNuuK
+NBA,vstc://channel/6457?native_id=6457&source=tvbus%3A%2F%2F4sGAVs6bpQRc4DRmxJ9q8TXurdCWndGrFD366d5ruN3sqLuBf4
+CCTV-5 HD,vstc://channel/6241?native_id=6241&source=tvbus%3A%2F%2F33XNVqG5KREFsr2Y6WNi1LyDd6dVjVX7YLv2m6aHDRCvdswBMa
+CCTV-5+,vstc://channel/6254?native_id=6254&source=tvbus%3A%2F%2F3sEaoYTej2WK8zDV8t2X4n9rhPtRvBjUQCpmZvGhaoXhzHbxf8
+CCTV-16,vstc://channel/6252?native_id=6252&source=tvbus%3A%2F%2F4BaJJ2LAQ948uD6wrvUHjhEfMV2LEHrppmnmTogW5cCkhweDSG
+TVB 18 台,vstc://channel/6378?native_id=6378&source=tvbus%3A%2F%2F4WFN26sCStsn1WReJuboKFoThv52KNSZw82FF1sJhLijbLAvcs
+NOW  Prime(多音轨),vstc://channel/6017?native_id=6017&source=tvbus%3A%2F%2F4dUud86H7kju2iG7XidkUSQvDU9kHhMC8zD3JN5r8w4DSn5TQ8
+澳门体育HD,vstc://channel/6326?native_id=6326&source=tvbus%3A%2F%2F4avEDT4QR8D4TNQ23uXp5CZgbqykUBPB1ouuwd84cGXBYtXjcA
+四海钓鱼HD,vstc://channel/6587?native_id=6587&source=tvbus%3A%2F%2F4kNuJn2siHKq6BBqTnYYijexGK1EFsANR5nVe4wGhNUANPRSxo
+快乐垂钓HD,vstc://channel/6644?native_id=6644&source=tvbus%3A%2F%2F3DTgmqQzdSgy6fZ6pAi8L7vB6h6h7rHC2GvjvDbDFJWDmrdp2k
+央视台球HD,vstc://channel/6297?native_id=6297&source=tvbus%3A%2F%2F3LcaajeumEtZ6n8vnNrRGvzZPdLJsgCpcM6Dyk6iHTaohXV7Lo
+风云足球HD,vstc://channel/6301?native_id=6301&source=tvbus%3A%2F%2F4CZAiEZczuzekXXpwvh7n4sGuu2V9hYt4FirkPDEHwnhikkTWK
+广东体育HD,vstc://channel/6304?native_id=6304&source=tvbus%3A%2F%2F3YTQ5aT3cYd67Fud6t3ocCNcRtUj44gntTTP7KaLbULbUvmPgM
+五星体育HD,vstc://channel/6306?native_id=6306&source=tvbus%3A%2F%2F487WJmKVL42wuSUuRdfxM7rsXfcJZLPukkCJFHmkFkUCSMa7Ad
+北京体育HD,vstc://channel/6308?native_id=6308&source=tvbus%3A%2F%2F3ZrRufgbtJRGBdafYnN2QVzdA2kU7poM5UpFCTR7hywmrcTHQi
+时尚运动X,vstc://channel/6138?native_id=6138&source=tvbus%3A%2F%2F4sQQFoMZSzeEwK6acFMpFDDAo7LF4ULBas671v8HjKFAqngJAr
+纬来体育台,vstc://channel/6056?native_id=6056&source=tvbus%3A%2F%2F4V3PbbdKxBhuVrd5AwJUui3XYmXDSAGHeWGvEYDEcvriPW2PBh
+智林体育台,vstc://channel/6139?native_id=6139&source=tvbus%3A%2F%2F3susC7791T5uohdKuRz1SV1T3m5UbfGpXatS4gPqts3kTimZfM
+博斯魅力台,vstc://channel/6140?native_id=6140&source=tvbus%3A%2F%2F3TjGZQpV5FZNkMTUW3UpT53KEgXRvYDZp53xwpwk3YtJcFs6V1
+博斯网球台,vstc://channel/6141?native_id=6141&source=tvbus%3A%2F%2F3wPnxpyb7AHMGC7cYgQE3WYzqSjB3nWrnF11t81WS3XkhPbWpF
+EURO SPORTS,vstc://channel/6144?native_id=6144&source=tvbus%3A%2F%2F3Y2Z27xaTACUQUPV4hj9N38o7DzGuCY1Y5BPCzV62f8hDhxM1b
+TRACE Urban,vstc://channel/6145?native_id=6145&source=tvbus%3A%2F%2F3CLwxe3auhUV1WLqU4DC5xUdYyqTh3gRdVo5RDsytf7n7nmnjy
+Hami体育1台,vstc://channel/6325?native_id=6325&source=tvbus%3A%2F%2F3fcqUp9RAYDJNeUrdGQfBLakdLmzcSmR7QPVqw3aXYjbDZXHHi
+ELTA宠物运动,vstc://channel/6650?native_id=6650&source=tvbus%3A%2F%2F4mu1oEJUSegdKCJNtt2SmXKuqcqs4XPe9fKMhJ5koyTHYeYjK3
+ELTA体育MAX1台,vstc://channel/6634?native_id=6634&source=tvbus%3A%2F%2F34WxgaX9ioMboyRjJMeooywqgdMdWuyEb8DgbpuvWV3FyNUPwx
+ELTA体育MAX2台,vstc://channel/6635?native_id=6635&source=tvbus%3A%2F%2F4cEPVpdKh8wq56aiRsqtxvCSgWdABXT9GJL9PFQvZhuJ39JDqz
+ELTA体育MAX3台,vstc://channel/6636?native_id=6636&source=tvbus%3A%2F%2F3hngZqhJwCh3eUWheNbcXpUuPkBDyob1MGrsK4aLjeXmhXMLTV
+ELTA体育MAX4台,vstc://channel/6638?native_id=6638&source=tvbus%3A%2F%2F47tAgbHByiizkMMiGPRmYk4vGpf6xHJXLgzbVxgb7umoSS5Bn5
+ELTA体育MAX5台,vstc://channel/6639?native_id=6639&source=tvbus%3A%2F%2F4mHEjToE96HTYb2XmZVrQWYttvjszsDddRhpi7QLBwbtcgi866
+ELTA体育MAX6台,vstc://channel/6640?native_id=6640&source=tvbus%3A%2F%2F3ouFBbycyqSx4GcdpVymDBmSBcJ5SzW14PjBbFmRj5J4Q9k9JG
+ELTA体育MAX7台,vstc://channel/6641?native_id=6641&source=tvbus%3A%2F%2F3xRGDP64B6sMHuaVXQiduBttPVyK8zP1RzYBhjV5QExXiKY4MN
+ELTA体育MAX8台,vstc://channel/6649?native_id=6649&source=tvbus%3A%2F%2F4LedJhPTdW2ZTERqj3KMNjQL921sSJi1zHcc2rkqM49T3xtarG
+ELTA体育台1(多音轨),vstc://channel/6146?native_id=6146&source=tvbus%3A%2F%2F3Bker1Z7EYPhXNhXd6vztnbqxfdfiCB455CGm12nSfoZpYafqK
+ELTA体育台2(多音轨),vstc://channel/6147?native_id=6147&source=tvbus%3A%2F%2F4tMWLFV4rC7w1duxoB55qUNxW1aEhdL8DuRRfkfyno9kxjXrsv
+ELTA体育台3(多音轨),vstc://channel/6148?native_id=6148&source=tvbus%3A%2F%2F4sKmgnoQgqHUMir4tVgVZekYP36xeGaG7TfrJeDUJjhRFszbGy
+ELTA体育台4(多音轨),vstc://channel/6149?native_id=6149&source=tvbus%3A%2F%2F3Es7njLkXJfXCbeTjEKzGA6w1QCnQUfDGXN4YnZ4mU36vRr4JY
+博斯高球一台,vstc://channel/6142?native_id=6142&source=tvbus%3A%2F%2F47mo5KuvrnB5VfjA1uDwmaM2fzddQAzyRFPyhGqtqLVMGeEzHU
+博斯高球二台,vstc://channel/6143?native_id=6143&source=tvbus%3A%2F%2F4pB57BayepS7wy1zg3EsaCjDFX7yzRHQSBkN8JvLZY1DCQFyj4
+博斯无限一台,vstc://channel/6150?native_id=6150&source=tvbus%3A%2F%2F3jRzkrFJJNn7GhJjPQSFyuubGpaNDsVuUWmZGwfe6EWzyTxut1
+博斯无限二台,vstc://channel/6151?native_id=6151&source=tvbus%3A%2F%2F4PAUGpLCSWCf2R13YaPnkG1aZYANVEzv3sBwHJ8jG7AAgUFZaj
+博斯运动一台,vstc://channel/6152?native_id=6152&source=tvbus%3A%2F%2F3kL5ktJ2bquCHLKkV2z53dpBTinrxjid5mfof39QkAnRm4mhAT
+博斯运动二台,vstc://channel/6153?native_id=6153&source=tvbus%3A%2F%2F4TetHWd8MSMdupb7DixNZZZk9fbszVHVcC7qUuUBVSyg3GrhqK
+高尔夫网球HD,vstc://channel/6315?native_id=6315&source=tvbus%3A%2F%2F45G8AmKpu5BZZ5VQWotFSWcxC6T65T2A8sacBnV8UtYs8UV2KK
+Now Golf 2(多音轨),vstc://channel/6742?native_id=6742&source=tvbus%3A%2F%2F3qHAAEyAes5SABr8UtWidkyRVv8AFHpkg3Qd6yvHS8Y1h9PaXe
+Now Golf 3(多音轨),vstc://channel/6595?native_id=6595&source=tvbus%3A%2F%2F3UA173su5GcToNFP6oGXGgGj5TXssaiqa68VJYkaPNGAD2Hpes
+NOW 英超 621(多音轨),vstc://channel/6018?native_id=6018&source=tvbus%3A%2F%2F4snCy7zihSSuLAxLgfKNmQQSX1GvYFYEZ4NcuB8cMk1m1e3KZD
+NOW  NBA 641(test),vstc://channel/6529?native_id=6529&source=tvbus%3A%2F%2F4h5M6phDPsGYfp4QrcnZEFQUM72fFrYU9k8TBaegAyVHgY8a4z
+NOW sports 1(多音轨),vstc://channel/6522?native_id=6522&source=tvbus%3A%2F%2F2xdJaZ8uddQvjFN8dmgeNaBTqxWbpYtHPX5wE6dqnKQg6uUqV5
+NOW sports 2(多音轨),vstc://channel/6523?native_id=6523&source=tvbus%3A%2F%2F3rPsq36R6aFDF77mgXvorNdKE7whDNpZAsXPh3s47LRyEJ7GCT
+NOW sports 3(多音轨),vstc://channel/6524?native_id=6524&source=tvbus%3A%2F%2F45NJth6qzLWvCqHCsgUbgRe7aCtXWCiBj8cGgfXF8mmVMmubuX
+NOW sports 4(多音轨),vstc://channel/6525?native_id=6525&source=tvbus%3A%2F%2F4Ntj4spftizLsmSoRf65DrYZJuPuXjWjTwfkQTeKJmNCyiddAX
+NOW sports 5(多音轨),vstc://channel/6526?native_id=6526&source=tvbus%3A%2F%2F4dejEmqG3KikAVtLGGUud8DQhhzwBd4j1RWVty7HBArdjxJeqV
+NOW sports 6(多音轨),vstc://channel/6527?native_id=6527&source=tvbus%3A%2F%2F42eKq6xuW3mZg1tPNs1HBZdEiBNTJu4aim4Fe3odAuJbRudtsE
+NOW sports 7(多音轨),vstc://channel/6528?native_id=6528&source=tvbus%3A%2F%2F4JQP8hR1xTPfMBBkiRkVbxMnJ13Z2LQaLGLHP4nJgC96QRJdhF
+Now Sports Plus(多音轨),vstc://channel/6418?native_id=6418&source=tvbus%3A%2F%2F4ZDXf4eT5yKkbdsb3LnV546PF8PEmRBYqr7ivUiF3faVsJ4mps
+DAZN 1,vstc://channel/6154?native_id=6154&source=tvbus%3A%2F%2F3dHtjn145w97C3DEBme6svdRdpy2R2gYP2NCywbSg8Jxe2MPcD
+DAZN 2,vstc://channel/6155?native_id=6155&source=tvbus%3A%2F%2F36u5768fjwWg8QcRj7CxSMVc5MzNpxus3s1g5DZV2Ts572Kb7k
+DAZN 3,vstc://channel/6710?native_id=6710&source=tvbus%3A%2F%2F4gnh7ksPxGuZ8GhReLCM9QKVTwgx3xykuDqytgKgJ226nF3TUj
+Ginx TV电竞频道(多音轨),vstc://channel/6156?native_id=6156&source=tvbus%3A%2F%2F44idG78Bzo8PX2wBgnHHY64BYutuWthBe1VsHQAmxmnuLM3mM3
+TRACE Sport Stars,vstc://channel/6157?native_id=6157&source=tvbus%3A%2F%2F4E5o5EdrvesiuLuAZFVCN3EhtadMFbdQcWBsKVhcRdyWpGw4tp
+TSN1,vstc://channel/6719?native_id=6719&source=tvbus%3A%2F%2F2yjkxAAW49r6xd915wL4tHs6XJdDS5KXDwc6wXr2YiNQbPZQFY
+TSN2,vstc://channel/6720?native_id=6720&source=tvbus%3A%2F%2F321jnk1186NzY1GN1R5H2zG9r2kjJ7TTFDZLf5NiWKt5uAEwws
+TSN3,vstc://channel/6721?native_id=6721&source=tvbus%3A%2F%2F4YeNu9aow2YhPTxt4b4TZ34Sy5AvuEbwyFAANVnvdWrYVLLUYD
+TSN4,vstc://channel/6722?native_id=6722&source=tvbus%3A%2F%2F44bHHaRsZX2P7d4fLa4QMQaS1yXjArw1vLXnVbDEKUuiAU2AKM
+TSN5,vstc://channel/6723?native_id=6723&source=tvbus%3A%2F%2F3rxXpuSYX6nFyaBha9TG4w3FfdNDbpM82pGB9CZJYjjWLbjpYz
+SNE,vstc://channel/6724?native_id=6724&source=tvbus%3A%2F%2F3a12NxE3C4nwLw3UUMmfR1dD6wvS7wSKERA76LF9ri2VWyw6q7
+GOLF,vstc://channel/6518?native_id=6518&source=tvbus%3A%2F%2F42UVFW5x9BWyVq5hGj1nE9AQGqxru2DksqshiLrjuLojLZCup7
+SPOTV,vstc://channel/6419?native_id=6419&source=tvbus%3A%2F%2F3WNEkAxNKMMu6vZpz4FDVLqhYBb5w5aKHLSuyGXMRXkq3E3inS
+SPOTV2,vstc://channel/6420?native_id=6420&source=tvbus%3A%2F%2F3n4VUig7S6qHrU21iqVTu6bxS12wasP5BRKBXTHax5UQ4ry7GC
+W-Sport,vstc://channel/6727?native_id=6727&source=tvbus%3A%2F%2F3u2h3LzfSX7ajy4GqGn4iCJc8ZR4kfiRsCKrxRqLfF6rwsSg3M
+HubPremier1,vstc://channel/6411?native_id=6411&source=tvbus%3A%2F%2F4FNahYgGRNE4QR1PCB762duA85PV5XFYZS6GhCtUJCqGagaDuo
+HubPremier2,vstc://channel/6412?native_id=6412&source=tvbus%3A%2F%2F3xfoxx2wuMWYXQTWPip3PdachxH2XkrJQtdhwLA5a6ndv7F49C
+HubSports_1,vstc://channel/6404?native_id=6404&source=tvbus%3A%2F%2F3PxKH1amnQnMC3xGjkrsKU426A3qtuv38ugSwhPxi1qvHwJnyS
+HubSports_2,vstc://channel/6405?native_id=6405&source=tvbus%3A%2F%2F3nC9sw9qgYPz6cjkDeT82i9iKxdMTJ465tj8F1g1vbVpcuavwL
+HubSports_3,vstc://channel/6406?native_id=6406&source=tvbus%3A%2F%2F35aguiXn4Bg8XtRNYHAfyEG6XuBEAqE3GfSQR3mTCAwcofiRfo
+HubSports_4,vstc://channel/6407?native_id=6407&source=tvbus%3A%2F%2F31ZhTxPryyTV3UAi38fti4fvXoRmso1pnccvHLqbw5smqgaFwU
+HubSports_5,vstc://channel/6408?native_id=6408&source=tvbus%3A%2F%2F3CB8532qAugvBDLuQJapbyzFxKto9TxrFBQCNQJcPeDeaT1ug3
+HubSports_6,vstc://channel/6426?native_id=6426&source=tvbus%3A%2F%2F4CYYsJTuPUJGrD6on9M3PEqRJL5NSZFe1f2VLdNwQHTw4wZ3Vw
+HubSports_7,vstc://channel/6427?native_id=6427&source=tvbus%3A%2F%2F31WMpdtVEetoffxHE1tBzHeSXjgzgSd3xbb87W48tYmHW9rkGL
+HubSports_8,vstc://channel/6428?native_id=6428&source=tvbus%3A%2F%2F37x3h1h61UDCo8xecqFJW4qVDrqHv88tMUbxqGCG7kE6HfnS3j
+Fight Sports,vstc://channel/6688?native_id=6688&source=tvbus%3A%2F%2F4GLHcZHdCBo1pRca4kt7pDiaiPA5LnBnSrmDS9py13D6CjeSRu
+Beinsports 1,vstc://channel/6421?native_id=6421&source=tvbus%3A%2F%2F3yUodWaLyUwNLnkmoP9YZoyPxZKdBN8buWgoM3LQDNzsMNtCyK
+Beinsports 2,vstc://channel/6422?native_id=6422&source=tvbus%3A%2F%2F4KNraHNhDcnN74Fc4k47bANMqSkxyyaZccdm6hx7BV19fvvJJD
+Beinsports 3,vstc://channel/6423?native_id=6423&source=tvbus%3A%2F%2F4PrMPMhS4wCxvWpL3RkqsYCncuqXN4FRvSTHu2jgy9TaWB3C5V
+TNTSports 1,vstc://channel/6446?native_id=6446&source=tvbus%3A%2F%2F3tohWVRGtVXWUUAdQifAEy5z7t4fFrffx3DdftxGYT8QdYwVFw
+TNTSports 2,vstc://channel/6447?native_id=6447&source=tvbus%3A%2F%2F4LwGwuGv8AQvBa13PJb31dj4wDtDw7sL7mFWJBm8t47KSTj8jG
+TNTSports 3,vstc://channel/6448?native_id=6448&source=tvbus%3A%2F%2F3ZHfyuqs5eiskXweEJqJ1gvY9fsuks17koZ39hv2vz8ey7bf28
+TNTSports 4,vstc://channel/6449?native_id=6449&source=tvbus%3A%2F%2F3SUQv4HwB2SxgcX5o9ybuX1tNc7EYndqvBiNC7S2rfoDNLo3ZB
+Skysports F1,vstc://channel/6440?native_id=6440&source=tvbus%3A%2F%2F4XVhqDFeNvjv3FPua2QCdnBmVVgNoYhRhGw8Y12jqG7ksYj2Xb
+Skysports Mix,vstc://channel/6444?native_id=6444&source=tvbus%3A%2F%2F3nVGZco3oMSxHsuFdN1GpGZ5aaQFvcNFfbekLJEnX9u4SsD17X
+Skysports Golf,vstc://channel/6439?native_id=6439&source=tvbus%3A%2F%2F3hoBwWecdYDp7p2BRgdoZmjrc4Pm2pg2bcSSaURhua3uVFEqgq
+Skysports News,vstc://channel/6435?native_id=6435&source=tvbus%3A%2F%2F3qeo9MpUqJywP327SLdJJ6e1JrQzvTJf1iX7v8Vsz1zzo7Xe4j
+Skysports Plus,vstc://channel/6741?native_id=6741&source=tvbus%3A%2F%2F4S4uqpXH6wuHKiD81PkBvt62DWQoHLM3v9Yz1XjQqnneDi2GjN
+Skysports Action,vstc://channel/6442?native_id=6442&source=tvbus%3A%2F%2F3ZSM5NeeK1knhSD2BsDymF9V74j6qBDJFqFHExmYGRUBiT5UUw
+Skysports Racing,vstc://channel/6445?native_id=6445&source=tvbus%3A%2F%2F3x42QEwf7BUp7X9mcVdYk4hWfyoXQ7QMkyzCguvvoisgLQZUAW
+Skysports Tennis,vstc://channel/6684?native_id=6684&source=tvbus%3A%2F%2F3LtUWT49TFsZbwnTi5MbLoTgm425QV6fE1A5R1YFvC7r9XGQFZ
+Skysports Cricket,vstc://channel/6438?native_id=6438&source=tvbus%3A%2F%2F3KMuGAQSpw2aD3qh7dmW3WXSqrghYhcFh7niZGDSqL5jpPx7ev
+Skysports Football,vstc://channel/6437?native_id=6437&source=tvbus%3A%2F%2F3nwoUWhLJdqDd6RTvz7XtmvHPgNk7x9zdhuFJBQvmYJoddcw4v
+Skysports Mainevent,vstc://channel/6436?native_id=6436&source=tvbus%3A%2F%2F32eYRS8mGsvB14NB4rmcDmN3Ljtu4F2h8Y1JPyrw51D89ooGzi
+Skysports Premierleague,vstc://channel/6434?native_id=6434&source=tvbus%3A%2F%2F4p7EFkU9iiMVYwp8ZGL4QxCRKMyoEgeJwffunuvvmtdBz9QBVt
+Футбол,vstc://channel/6730?native_id=6730&source=tvbus%3A%2F%2F4Kbf6hEF4bV54w1B4KMVFYpfrYgGtWNT8THbZNTTLXqz9vXEXR
+Матч ТВ,vstc://channel/6307?native_id=6307&source=tvbus%3A%2F%2F38m8YK4BSoBwuJg9oLPm8XvGfe9d4M115tKNE6TkrXLdsVi5ji
+МАТЧ! БОЕЦ,vstc://channel/6734?native_id=6734&source=tvbus%3A%2F%2F3EDayBcKM6Etfyx1MTPxMLmxCK8Et6TvMsK6SLRTDSWhSGnCsq
+МАТЧ! ИГРА,vstc://channel/6735?native_id=6735&source=tvbus%3A%2F%2F4i5mKWGC6Xh2HqNZK8FffhufZJ9G33d6ULT8uqi5us45X8mtyE
+МАТЧ! АРЕНА,vstc://channel/6736?native_id=6736&source=tvbus%3A%2F%2F2ydSCAEfjjNz2VWqHF2B8Afpig69euCRjTNZmAexLtfLPBfMwT
+МАТЧ! СТРАНА,vstc://channel/6737?native_id=6737&source=tvbus%3A%2F%2F4oQLJhk2XcTkQ769eT5mb7wPn6qMy55Gu59fAkYTQ11VJuYvYd
+МАТЧ! ФУТБОЛ 1,vstc://channel/6738?native_id=6738&source=tvbus%3A%2F%2F4coGJXcHTuCRjfVHTbMmz2gb3mJzXwsUi8MWLACbZKs9dWz1S3
+МАТЧ! ФУТБОЛ 2,vstc://channel/6739?native_id=6739&source=tvbus%3A%2F%2F3n31TvAek2zUskzUScUQ6X1bmJC5NZPQ82XGiLvwykQMSw8sh3
+МАТЧ! ФУТБОЛ 3,vstc://channel/6740?native_id=6740&source=tvbus%3A%2F%2F3fwhnWE5dYm6pkkpZTTjYC8N5uK2pqUiT8wCMkL3PtHou7p4sR
+STAR SPORTS1,vstc://channel/6696?native_id=6696&source=tvbus%3A%2F%2F3PQg8fNGnUGTaq3m3bNUHT59drA5nknxFXDgrgoyH6o4SXEVuk
+STAR SPORTS2,vstc://channel/6697?native_id=6697&source=tvbus%3A%2F%2F4KJYJCBoLvwRpYgYskHRFQtGMURfWKorntf9ohG9RywRqsHgDq
+STAR SPORT SELECT1,vstc://channel/6694?native_id=6694&source=tvbus%3A%2F%2F3B953BTXVick4yUPxKimLrpFrRLM5RTuJnuv57d9Ue6d8vhnrf
+STAR SPORT SELECT2,vstc://channel/6695?native_id=6695&source=tvbus%3A%2F%2F4WKPrYS4vn4DVprXAME1TUripLMM7ipXY6V6vCRMs4SBwsrXLv
+Astro_Arena,vstc://channel/6482?native_id=6482&source=tvbus%3A%2F%2F3Tnx9be9HeDg3y8MM8zvinHvLoNgU4DLvucgm34CnuAp6GShAw
+Astro_Arena2,vstc://channel/6483?native_id=6483&source=tvbus%3A%2F%2F3csboJbrsSroUvurumbekguTegVkv4JgLviJwCFmHZLVEa14wA
+Astro_Arenbola,vstc://channel/6520?native_id=6520&source=tvbus%3A%2F%2F36xUUwA7VLHJkDF8GbjChrvLgn2FE2Cx71rEDVjZDasWFCMLmr
+Astro_Arenbola2,vstc://channel/6521?native_id=6521&source=tvbus%3A%2F%2F3oXUpQmfaciqSiFrnJBCtTtjzJh9h39ZfEFz9ys58Ra6L2xLis
+Astro_Football,vstc://channel/6513?native_id=6513&source=tvbus%3A%2F%2F3DN7kefiNPSN4ePLiPQmhzCfzuRrBkqk7JC1tvokPLpfXek5Th
+Astro_Badminton,vstc://channel/6512?native_id=6512&source=tvbus%3A%2F%2F46NB9Zg27zMTRg4F3bNJTDfnbbd245UBxiajm8KZBMQGeVS2Fy
+Astro_Sports puls,vstc://channel/6516?native_id=6516&source=tvbus%3A%2F%2F3P8HrCW6nshYryirdhVsoXKot8nxqjHccuwyCzx3tPRvz5pUMV
+Astro_Premier league1,vstc://channel/6510?native_id=6510&source=tvbus%3A%2F%2F37j2etEGMUF7RcKTE1hp2dyaNPUxBnhTgnihDx1N74RGyPgfhs
+Astro_Premier league2,vstc://channel/6511?native_id=6511&source=tvbus%3A%2F%2F4cevqzv9SqDCXMtn5nCcLL1GgpLi7dGyeUTHU2QakpWyDy6Jzr
+
+电影频道,#genre#
+CM+(多音轨),vstc://channel/6431?native_id=6431&source=tvbus%3A%2F%2F4mMnoGSweQ3hbGznwk72VYzL89ZdEqTBTQyYR9noS4c5HYS2rt
+MCE,vstc://channel/6490?native_id=6490&source=tvbus%3A%2F%2F3PoQHVYBkDskDZ8Pn5ggkLo9amvqRUbYmtfat7JkFnnz743hft
+AXN,vstc://channel/6158?native_id=6158&source=tvbus%3A%2F%2F4Binaf5R2hi49WibVivoZHog4ASiXagnZYQFfRFgZNL78LFCnj
+Popc,vstc://channel/6010?native_id=6010&source=tvbus%3A%2F%2F4XVCXr96dP8zY2g1uM8pgE4mNiqMpkCyLE5pjPMxSXEmFb4NKb
+HITS,vstc://channel/6430?native_id=6430&source=tvbus%3A%2F%2F3UTxu65EgzUoffLGH44XGe1d9WYJUUirbvJs3CNGj1E1wR3GgE
+壹电影,vstc://channel/6159?native_id=6159&source=tvbus%3A%2F%2F4gwEdS8Z2Vd3fbxKRdeoWwW4yamGsqTFqzZczotavz3LGHiMTa
+HBO  HD,vstc://channel/6160?native_id=6160&source=tvbus%3A%2F%2F3Gv3cvXLcCfghQQWow1oaBFUTTEpNrYZm5zR3EvG6npRgu7KCw
+HBO原创,vstc://channel/6161?native_id=6161&source=tvbus%3A%2F%2F3kGwCfhtsF3oafjegYNd7okfprii2XDP7FRis9sV38WyBW7xeg
+HBO强档,vstc://channel/6162?native_id=6162&source=tvbus%3A%2F%2F3CkPRfHkoFP6DcHBjJoZqGBPYdu4hJVUvGbMk2ByGkygnPraqu
+HBO家庭,vstc://channel/6163?native_id=6163&source=tvbus%3A%2F%2F3uiVYL45JLBBn5KqJhxDthaHYaVTX4FxyLRXji7QGAY9odkQjy
+CINEMAX,vstc://channel/6164?native_id=6164&source=tvbus%3A%2F%2F3HhFiSKXZxbv65uKZc5hzwL2o1bkVENAQbhLJdJzhYReDeqtEC
+CCTV-6 HD,vstc://channel/6242?native_id=6242&source=tvbus%3A%2F%2F48bXEMQvtDzS4Deqp24H5o6qsaCoGA7cHVSvCRzj9cvRAx8hTv
+澳门莲花HD,vstc://channel/6530?native_id=6530&source=tvbus%3A%2F%2F3wzHwLkaTX2DfZKx45DKdH1gJKHbDBq92pCBGuE1Dau4Yepg72
+第一剧场HD,vstc://channel/6298?native_id=6298&source=tvbus%3A%2F%2F4B7hYyHXEQJoXZCwdwwxxsD15XPK8DAtGYKDLYXAUD3zHtbJ2a
+怀旧剧场HD,vstc://channel/6299?native_id=6299&source=tvbus%3A%2F%2F4jrp55hs4Q3M3NZP6kBzrCYjNLwANZiQbsHMMb3wtdzfs7dZ1j
+风云剧场HD,vstc://channel/6303?native_id=6303&source=tvbus%3A%2F%2F4KmVTZ7ifFms78pVHdJ4NVpQ9dJCiPKUjE3XqzHvJmGjp756qZ
+都市剧场HD,vstc://channel/6305?native_id=6305&source=tvbus%3A%2F%2F3KBHhc8LRedXbwnb64yxvv8CttqV78Ux57VcoXz5SJpoEwepvi
+湖南经视HD,vstc://channel/6651?native_id=6651&source=tvbus%3A%2F%2F37NEAWbiomGQ2iJ5EANAmnRr4T351Mbo3gKEdCDGxe4nqAf8Hi
+Now 爆谷台(多音轨),vstc://channel/6015?native_id=6015&source=tvbus%3A%2F%2F4CZo6Usc23a8D1oWxg9g8Wz4cADVnfPjt4oAXpp4rETNB4SUiH
+Now 星影台(多音轨),vstc://channel/6016?native_id=6016&source=tvbus%3A%2F%2F47rnZTAqb43E9UHLxBtR1bka2WtaVms8Q9g1zkcLcKKHjTo2MF
+CHC影迷电影,vstc://channel/6312?native_id=6312&source=tvbus%3A%2F%2F3ccsvZeBWXHYPoamVWXYWe5Tx8wLWG2r7PiiEc5qxQjzeMXFHj
+CHC家庭影院,vstc://channel/6313?native_id=6313&source=tvbus%3A%2F%2F4MWWwFqfAUgDiLkWGBzgaXsxeZag5keDGeq6HQVb6VjAZHTNTA
+CHC动作电影,vstc://channel/6314?native_id=6314&source=tvbus%3A%2F%2F3GGXhYhg7qYVpMKfR8VzUsZuEkHjtyGNCuxX4BW3xycguuJrH2
+湖南电影台,vstc://channel/6642?native_id=6642&source=tvbus%3A%2F%2F3wdhx5YZ8b4tsTLb1Leqwnm4j2wazojJp7RfKwzReAbzHvUTbQ
+数位电影台,vstc://channel/6165?native_id=6165&source=tvbus%3A%2F%2F2xpZkgNb6p7h4RCjwPM1VFK3fPBBhCr3o7A93G2uWqxqTVSieo
+靖天电影台,vstc://channel/6166?native_id=6166&source=tvbus%3A%2F%2F4m5hXLZkVcWxJtRRNc3UeR3zBUiNrk1yqiHBFQZa7bu5pbdWd8
+靖天映画台,vstc://channel/6167?native_id=6167&source=tvbus%3A%2F%2F4PCus7RLzVYLrz4eNs61MTLLhuxqJofyomU4EeH85JzrgQknWo
+天映频道(SG),vstc://channel/6410?native_id=6410&source=tvbus%3A%2F%2F3C2fh9YJYhw6vLit3rPuFRvs5UixKZR9eGSaC8sdxyNYkM12bY
+天映频道(ID),vstc://channel/6692?native_id=6692&source=tvbus%3A%2F%2F443ddn7Tvtvew3SnpNW8F6CC63eqFczRiysDoMJMLvrg1ESsPp
+天映频道HD(MYS多音轨),vstc://channel/6168?native_id=6168&source=tvbus%3A%2F%2F4MfKvUTTZWwjqaeZinmqwwkVVc87Yea8WsK1h4X65jBYd74jep
+纬来电影台,vstc://channel/6169?native_id=6169&source=tvbus%3A%2F%2F37wY8nsPEw3kR8rZxdAFQ2xjvrx9yjAYk26LG49rytv7b3Nm8R
+东森洋片台,vstc://channel/6170?native_id=6170&source=tvbus%3A%2F%2F3jkXTsBSdmZjL81WKmUAd47bmfFMyDTv1Ld9wnHQW2yoCno4a2
+东森电影台,vstc://channel/6171?native_id=6171&source=tvbus%3A%2F%2F4n4UwnWngwGjjpkVkSfNEM6AFGn3c6317ahU2Msmt2JWvrFtqJ
+龙华洋片台,vstc://channel/6172?native_id=6172&source=tvbus%3A%2F%2F3PyZ6VBwMgLRknZ1HiEa75S4dauZjh9881qwz2pDAdKLFJVptP
+龙华电影台,vstc://channel/6173?native_id=6173&source=tvbus%3A%2F%2F46szjRn3umaHuHmepshdgsqhroFK154swHcofSnAjtQUACjiAC
+龙祥电影台,vstc://channel/6174?native_id=6174&source=tvbus%3A%2F%2F37NWYBKdb7mwvCVNydSNjzf1EJLNtfCSouHDbRoE1A3hyVEJ4E
+美亚电影台,vstc://channel/6175?native_id=6175&source=tvbus%3A%2F%2F3dMgq2mrtyPmEVivpkxDCpD5iKU4uvKxoAVeztCmHyxALjzWTR
+HITS now,vstc://channel/6648?native_id=6648&source=tvbus%3A%2F%2F2wvVFWtUwRvJvTNdNws77Qzi1GxcRoyE7ZpbkohXDmsE7ok7zv
+HitsMovies,vstc://channel/6429?native_id=6429&source=tvbus%3A%2F%2F4NiVSf6dijdpZin1pLrQuF1A7dW7uyLrcAGi38E4PBjJtvPLpW
+amc最爱电影,vstc://channel/6176?native_id=6176&source=tvbus%3A%2F%2F4G9pogecQ7trXpvGhzTAsjiMxrrFqG39oNMW8spdB8uMdL8Rrv
+KIX动作电影,vstc://channel/6177?native_id=6177&source=tvbus%3A%2F%2F42yWxYH8kCrrp87FkdCnZ7EvznGYNLFC9mKPMt8QbBufLetGqb
+好莱坞电影台,vstc://channel/6178?native_id=6178&source=tvbus%3A%2F%2F4Aq5Vh3kxKamyzhKi1K54T1NmLr2kB1S19gTy5HY4GwHvNKsf9
+中国电影频道,vstc://channel/6633?native_id=6633&source=tvbus%3A%2F%2F3c2g2LrDqunrBvRhE9Vm4UHPbcwU64wMqJepgSRQrWtgnNAQXH
+华纳电视频道,vstc://channel/6179?native_id=6179&source=tvbus%3A%2F%2F3Fi1h5Q86NrURxJcRtYRqNwwwtq3QFQEueMabfAsDkAjnjRjmw
+美亚电影台(多音轨),vstc://channel/6031?native_id=6031&source=tvbus%3A%2F%2F4TDPwRjsf4gzHNQtZHzRwAJ7ChhoFmrvedDDCsvMq9LgWYc893
+天映经典频道(多音轨),vstc://channel/6032?native_id=6032&source=tvbus%3A%2F%2F33AdKQy5bEbidxrw4wyXGUqzYgjUD9a2q9WHjtd4VpQd8N2nCk
+MOVIE MOVIE(多音轨),vstc://channel/6713?native_id=6713&source=tvbus%3A%2F%2F4NYAt9c4jn54nQERsAbTUaDbkW7L5RMwqC5iNMxFSMBitk4T99
+CinemaWorld,vstc://channel/6496?native_id=6496&source=tvbus%3A%2F%2F4qJ4Rzxz3rrLDCj7gFiyjTZK4WKz2GJHEaTxskkCPzhxkPiMRC
+CATCHPLAY电影台,vstc://channel/6180?native_id=6180&source=tvbus%3A%2F%2F3dDaw7mxRQp3sEz5vBmRG4cbcB1re4dpaPtBz5kUkv2qduar4j
+Thrill惊栗电影台,vstc://channel/6181?native_id=6181&source=tvbus%3A%2F%2F4eoTeJ3BPgASzAVGkERbtwE2bLassoBhgeEmYdca326ysKRgFz
+ROCK Action,vstc://channel/6200?native_id=6200&source=tvbus%3A%2F%2F4ZPn1RTvjw9KiRq6qi5pmB38hHExEEEomySdSutFnrVrx9KGbB
+ROCK X Stream,vstc://channel/6203?native_id=6203&source=tvbus%3A%2F%2F4suomQXk2AsYmoLhsUZYMkBKrNLYFAqcVPiTrPyv3vvhvd9yPQ
+ROCK Entertainment,vstc://channel/6207?native_id=6207&source=tvbus%3A%2F%2F4JYXUPobL2Nva5ZCMHqvUsbCWgH1WV4FLXsU5YSPHjA6WRPRfn
+
+纪实频道,#genre#
+Tvn,vstc://channel/6182?native_id=6182&source=tvbus%3A%2F%2F4FEgvSiLmj92xacik4sA32Q4G2q1YDukHMu1D3NdPnS3RNpdpm
+TLC,vstc://channel/6183?native_id=6183&source=tvbus%3A%2F%2F41DqYXoRBcgmj3KrvDf6tTNud4jTKqBGuds9sXkRtpUw1Nd4cU
+HGTV,vstc://channel/6184?native_id=6184&source=tvbus%3A%2F%2F31rpMKjS4V46WrZ1dcMhrzgbmd6xFKgG7nhjzZNzG2p8oz5CFY
+CCTV-9 HD,vstc://channel/6245?native_id=6245&source=tvbus%3A%2F%2F3HTiZ4MXQkzvipYogxwmRdj4LqZkg2fhF2AjjunPFsZv8W5SUx
+INULTRA,vstc://channel/6185?native_id=6185&source=tvbus%3A%2F%2F4grnf7z12XDWdznCQi5J3UQg6uj8MFBfZwgKAamHfc4gb4rtTX
+世界地理,vstc://channel/6302?native_id=6302&source=tvbus%3A%2F%2F42BuPASmPsFUn9upRb2uDTGaU4krPS136nJ3fqHFwfCFiUs5JH
+探索频道,vstc://channel/6186?native_id=6186&source=tvbus%3A%2F%2F3mXaYuk6YnNxxapePGMgJhUVMRnegrjhSmghx5xh6WZjVgBDeB
+动物星球,vstc://channel/6187?native_id=6187&source=tvbus%3A%2F%2F3cL2YZFuRwHehrEJzGYyPnSJMsUdyboh4rRofFkU7mhhxfZBZ9
+历史频道,vstc://channel/6188?native_id=6188&source=tvbus%3A%2F%2F4GobNp5EtHCZDkHF62kfkgC3jaTbFLh353d9EnU8t8ZRp18gR8
+幸福空间,vstc://channel/6189?native_id=6189&source=tvbus%3A%2F%2F3ouNnGTuZPcCF2piqAu3UDHM4Lr4W2L8xYRhvkz2Toqm4dTKWq
+求索纪录HD,vstc://channel/6205?native_id=6205&source=tvbus%3A%2F%2F3PHbUXagcNi7MdHdAkEuNECYuGu2a7WRoSfJZxvxLEurDJqWFS
+亚洲旅游台,vstc://channel/6095?native_id=6095&source=tvbus%3A%2F%2F3wBjvHa7EzhpguqhrWVmVx5YsQzeKnB8X4fZWjdbGP9iJEVopG
+美食星球台,vstc://channel/6094?native_id=6094&source=tvbus%3A%2F%2F4d8xAokGAg9DfiKcTCgdKKeTq3MzAJfMJfdfF1ayEQ6w4tJ5S9
+亚洲美食台,vstc://channel/6096?native_id=6096&source=tvbus%3A%2F%2F4bC8umQjThTe4jMG44u8GKnyzifoA414ydwF4UzQzwcpvrL3UP
+CCTV记录台,vstc://channel/6258?native_id=6258&source=tvbus%3A%2F%2F4a3MCAn9nULMqDMSfZGUepmUzR9KRZgKhRH6ASQpnFHoL1vpxn
+Ci罪案侦缉,vstc://channel/6190?native_id=6190&source=tvbus%3A%2F%2F3iP4V6fSgntRpiwBbj1qAJo7kvfGUEHMtDofJCBpPZhbc9hrWa
+达芬奇频道,vstc://channel/6191?native_id=6191&source=tvbus%3A%2F%2F3RmKm5UNMzx3c4XLF7fgQnqKNqw3CtobnLj14EcVCXbbiRgkhw
+麦哲伦频道,vstc://channel/6491?native_id=6491&source=tvbus%3A%2F%2F3QaQQxCLWVXJXLqQgsCnM2kK2TsCWC7nXdWWjb79WCK3P1rMt4
+数位纪实台,vstc://channel/6597?native_id=6597&source=tvbus%3A%2F%2F39HxVCSE51G9XpShiCfioQKQV8cgWf8mvFN2PSnAk1AS3t48gM
+Smart知识台,vstc://channel/6192?native_id=6192&source=tvbus%3A%2F%2F4WjLgnyzPKsxPVYZvynWiHWTtCmGyHynNNheXmKBsHwPwCnLZL
+金鹰纪实频道,vstc://channel/6645?native_id=6645&source=tvbus%3A%2F%2F3wAidhXoKQgRRChe5Qn75eQD4d83beAYHP6nLhKQU2WybMVr9C
+探索频道ASIA,vstc://channel/6193?native_id=6193&source=tvbus%3A%2F%2F4EmuW5iYPEyCuqGgQJPVrhWLerwhEw9SqZSSwCaAZaDdW3fqt2
+探索科学频道,vstc://channel/6194?native_id=6194&source=tvbus%3A%2F%2F4c867pPCg4ZyKPZF8BTKxphWv8ee8RXwJmG4CwEb2N59pWtydt
+探索家庭健康,vstc://channel/6195?native_id=6195&source=tvbus%3A%2F%2F4b9mZS1qXqT4m8smMkcGUk4zMTHHvX1nrodigETYprjzjuF4Ha
+探索动力频道,vstc://channel/6196?native_id=6196&source=tvbus%3A%2F%2F3nFMLvnxKjfZqbMCy53E9SyQwpncmBMNRtqjXXhjxBG8W3XyGo
+CNEX纪实频道,vstc://channel/6197?native_id=6197&source=tvbus%3A%2F%2F3gMnkR7pYP3u2i4NJ1cECZn1JW9wHga8a8UELtEtiCts5x3vjD
+Lifetime,vstc://channel/6198?native_id=6198&source=tvbus%3A%2F%2F4NeeP9oLwWH6xni3Rm4WjSyCqNMNePMM9qn3b5jL5T3RVADJyV
+BBC Earth,vstc://channel/6199?native_id=6199&source=tvbus%3A%2F%2F4Yn16SM6iY1t6UqT4M3jWi7rBPAyD99p9ktfHnteGa7ha7gigm
+LOVE NATURE,vstc://channel/6201?native_id=6201&source=tvbus%3A%2F%2F3wdAxjBq5VJKTruSjFjAFNVd9W4s7ddDMGD4mEzV2KaQRitWqg
+PET CLUB TV,vstc://channel/6202?native_id=6202&source=tvbus%3A%2F%2F4E9Qh5JVZzP7PWQYcyT63ZgDcMszUYdiF8FURqESYvS1xfFXRR
+Travel Channel,vstc://channel/6204?native_id=6204&source=tvbus%3A%2F%2F397nABSkH223ts2VSK2XSeoriCCbPR5fAVYQGKsLVbZsPjnH1J
+Global Trekker,vstc://channel/6593?native_id=6593&source=tvbus%3A%2F%2F3MyH3LKKdQUJuTvSTkYGbTPv3tPSyi54hwk4tPTs3Zc66bm2Dw
+BBC Lifestyle HD,vstc://channel/6206?native_id=6206&source=tvbus%3A%2F%2F4cFNkrFjoNvegKEx9dp9fWpktA3troyvCfCashSdkd1rwY5mnG
+
+少儿频道,#genre#
+CN卡通,vstc://channel/6116?native_id=6116&source=tvbus%3A%2F%2F48ASsjKjmqPHqtLgwsRHrrwcjkwcQ55xVybEjyK3x1D58fZQ28
+Animax,vstc://channel/6117?native_id=6117&source=tvbus%3A%2F%2F3fEkwDg1CA3GkQTgaFaUXjcpfzE1jYw6bsqdNNw1TFUfrEHdXu
+CCTV-14 HD,vstc://channel/6250?native_id=6250&source=tvbus%3A%2F%2F3F2hSShoPJWdBqYR7GeUAu6Vh5uWiXu9jkEcmCkac61P7Us9sQ
+Nicke Jr(多音轨),vstc://channel/6118?native_id=6118&source=tvbus%3A%2F%2F3T1xCKF4MCfdJapPFnzrzFRY5J3bke36bGticYNneNYTn1TJcF
+BBCcbeebies(多音轨),vstc://channel/6120?native_id=6120&source=tvbus%3A%2F%2F4D2Ls9S3fPMqGH4XwQX3n5r1zn9qmthnpHiasyc18TKZ6Febdi
+Nickelodeon(多音轨),vstc://channel/6119?native_id=6119&source=tvbus%3A%2F%2F4XPkZdAEhjJL2KYjMa8zQHUjSFDPAkLaVTN8c9HeHAuLV59URS
+CARTOONITO(多音轨),vstc://channel/6121?native_id=6121&source=tvbus%3A%2F%2F2wn2SCdsFGQrtPLa68f5oWx4oJNJmiHSJFZa5EAGKrq61r43uL
+Dreamworks(多音轨),vstc://channel/6122?native_id=6122&source=tvbus%3A%2F%2F3yrYX3cf43sbCxbcotyUtHNZgwU9rKnnxYYPzH72v4RpeXG93f
+优漫卡通HD,vstc://channel/6588?native_id=6588&source=tvbus%3A%2F%2F3Dxdh2akr2sG3fdLkzLXqDFHSxEkx2tjU759BhMEQjn7s88c3C
+哈哈炫动HD,vstc://channel/6589?native_id=6589&source=tvbus%3A%2F%2F3qcXEZok6mkUk8EajpnA9J3LEaT3JyADQ6EVAxPWBemgHtAdYx
+嘉佳卡通HD,vstc://channel/6309?native_id=6309&source=tvbus%3A%2F%2F47iksv87dMDbWgW9zGA9wjgBdpgSg4gHS5hMzGFFh8LE8pH1y6
+金鹰卡通HD,vstc://channel/6310?native_id=6310&source=tvbus%3A%2F%2F4KyypRnVd79GRoKLJrU2scRPgCYafYusUpjdk2reiB9eniqog5
+卡酷少儿HD,vstc://channel/6311?native_id=6311&source=tvbus%3A%2F%2F3CDyQWxc49uSiJRNwTqCrdV7sb29V8C3WsngybH9bD9aWZ3t9R
+TVB 儿童台(多音轨),vstc://channel/6020?native_id=6020&source=tvbus%3A%2F%2F4ZM2Hk1Yo2SxX1mibtXGsbo6YoqLdadmroCunKMjzzy3evSUBo
+龙华卡通台,vstc://channel/6049?native_id=6049&source=tvbus%3A%2F%2F4rGAEdCh3144X12wzg9DMxXTKn4CP1MMcxyRJjnANKSPEqD4FA
+东森幼幼台,vstc://channel/6093?native_id=6093&source=tvbus%3A%2F%2F4q5JYrGotWSr7w4VpqSAWwRBZQNrpEiWPQPJpkChhbZHVZ3kNz
+曼迪日本台,vstc://channel/6586?native_id=6586&source=tvbus%3A%2F%2F4c8pyYbK7jFt8eEC74thGinZ8gUnrbSKrxv2uvTY13MxSdUCBn
+MOMO亲子台,vstc://channel/6050?native_id=6050&source=tvbus%3A%2F%2F4nzhAYpSsGqiMByj6onRLE6jAKeoUG3dWoPAmbptzv2Bnt2KLd
+MOMO综合台,vstc://channel/6051?native_id=6051&source=tvbus%3A%2F%2F3DpZY4x3EgYf3Lbk7AFST15hocqdFq2QJCvT84wH2Dk7LGuSVd
+空中英语教室,vstc://channel/6112?native_id=6112&source=tvbus%3A%2F%2F36Bux63QvCzipBouxn8tq5nWmVRwYY2RXRzMqZmYEBsqeu4aRm
+ELTV生活英语台,vstc://channel/6113?native_id=6113&source=tvbus%3A%2F%2F3H52BgrAULwaRbGupdp7E7sENSLYXtP3d3MKpnLS2vZBhVgFk3
+LiveABC互动英语频道,vstc://channel/6115?native_id=6115&source=tvbus%3A%2F%2F4idgeN6aVkBj1i9fWtjkcQP54UMg5bBfuDReAWzz39PcP1L88h
+
+新闻频道,#genre#
+DW,vstc://channel/6321?native_id=6321&source=tvbus%3A%2F%2F4k5DCXdtQT5RjR2pwnJxo8TnBHFgnG7kPTfTx8DYafCJYyCN6q
+CNN,vstc://channel/6208?native_id=6208&source=tvbus%3A%2F%2F4mY7UhiCwhY5KQPmy2EKGwMtacVpbpTBb62oVpLxYRZqeqkCsA
+BBC,vstc://channel/6209?native_id=6209&source=tvbus%3A%2F%2F4CEKN94KsRrd4ySZ1a4CuCLZA4CkQXGb1wryGB6FNnCoXj2Tnb
+CNBC,vstc://channel/6517?native_id=6517&source=tvbus%3A%2F%2F4VxDbunSDprzXbS8mQ9JJFAGGf1y5Q6ghLGkeqJTjqL28cLSad
+TVBS,vstc://channel/6210?native_id=6210&source=tvbus%3A%2F%2F3KnVUEhLmhnAjwv64QJ5Ujgbf5HCW4iHsrfj51PREHUSvK9hYH
+FOX news,vstc://channel/6137?native_id=6137&source=tvbus%3A%2F%2F3Sbm8i7g4v6MhfJqdf1ZwdL54tRMWeMY8S6BCysjLLDoavPfdd
+ABC News,vstc://channel/6320?native_id=6320&source=tvbus%3A%2F%2F32LzyipFbM6ZzaYCdFJCibQPTkJB3BDFZ5vkLFUA84xF2Ae7jN
+SKY NEWS,vstc://channel/6211?native_id=6211&source=tvbus%3A%2F%2F4YGTakATxhttay5dEuwXPBkH6G9ABn5Hy1htkMqDPby4ECyCDM
+TV5Monde,vstc://channel/6330?native_id=6330&source=tvbus%3A%2F%2F2ycC4LrjKMrp4UKeDVpAXZVuzQSrXQxwQGk1xs5dcP8RNrfF67
+Euronews,vstc://channel/6318?native_id=6318&source=tvbus%3A%2F%2F35w1YCamjRXshfsMhcRX2PCf3hP8GW9N5CwuQ1m3KL4X7E849j
+FRANCE 24,vstc://channel/6212?native_id=6212&source=tvbus%3A%2F%2F3Nkuuc5zT9NY8V5CT68ewcF4x7PYXX4vRDRZVR59ocLnDJ7wFB
+TVBS-N HD,vstc://channel/6213?native_id=6213&source=tvbus%3A%2F%2F3TJawTAQLqDAj7SRPCnpg5KzxTgpUv7bdgNGPBjavS88KzqRfw
+CCTV-13 HD,vstc://channel/6249?native_id=6249&source=tvbus%3A%2F%2F4ARrLCXehAmckDtgERpy2xJ2w6eXq416GX3rQmGJB7eBwLrXpe
+연합뉴스TV,vstc://channel/6322?native_id=6322&source=tvbus%3A%2F%2F3E9Dyvve92fzDqLQYGWhk88mCMff2RCBNoj7K4eibyMVnd7moa
+Australia ABC News,vstc://channel/6319?native_id=6319&source=tvbus%3A%2F%2F4AqcCp7hA7V7uF8eWHtUaPsFUWYm77ec15gWj2jCZ5LKZ51Ddi
+Россия-24,vstc://channel/6329?native_id=6329&source=tvbus%3A%2F%2F4f38AuXSFcA3Q7FdJszDiC98dd277gxmMS7v7NhSrbnRBNQThU
+CCTV英语台,vstc://channel/6255?native_id=6255&source=tvbus%3A%2F%2F46YjDvyFVM3jvS9U4LXhBCi1c2NcKJzvsUQfiB9UHQU55VzLd2
+CCTV法语台,vstc://channel/6256?native_id=6256&source=tvbus%3A%2F%2F4ngUKunLwZSgXNLpw1M1EFFHAW4C5QKiYGGp2Gf4YaZTLabczG
+CCTV俄语台,vstc://channel/6257?native_id=6257&source=tvbus%3A%2F%2F4MJE1P8n9VuYMwRfpEXAJrdHwEvBFBuRgpDk7bFE54SEeXkQoB
+CCTV阿拉伯,vstc://channel/6259?native_id=6259&source=tvbus%3A%2F%2F3EuoShhBqLx3khVkhCxS7QTuwiGkq7HJwshYmkz4ACc6sSmKUk
+无线新闻台(多音轨),vstc://channel/6011?native_id=6011&source=tvbus%3A%2F%2F3mUkBEhbgwhR6jMQCHo5LRKHfab1fKbSitcRbyCHeXYus3tZzf
+NOW 新闻台(多音轨),vstc://channel/6012?native_id=6012&source=tvbus%3A%2F%2F3kXpx6o4YEDMyQTgVu6hgoeCnQWDjBo1Dh7TYEiRuKgSCyq2sJ
+NOW 直播台(多音轨),vstc://channel/6013?native_id=6013&source=tvbus%3A%2F%2F4tKYrAW6HV53ELU6eCHPEvDKhBw9wUg5sgk1aXUu9W6P3XSMmt
+NOW 财经台(多音轨),vstc://channel/6014?native_id=6014&source=tvbus%3A%2F%2F4HfPfkhXfDojYRpbVKRccyUuhGCgc2jjyAoY4BDiv4Z1aufS3U
+凤凰中文台,vstc://channel/6027?native_id=6027&source=tvbus%3A%2F%2F3uKTLGhsXgq7rNDKkgLXK7a5Nv49QBvuFoCb6xbWgKAb9zDBDB
+凤凰香港台,vstc://channel/6028?native_id=6028&source=tvbus%3A%2F%2F4YZsiiYPHBN83yxQmQpA4MYyZcRMxnY73fjEzhkq6RQqPwRkcv
+凤凰资讯台,vstc://channel/6029?native_id=6029&source=tvbus%3A%2F%2F3cpj6t2jJg3Ac56AqhFF8BQeRe1TT17rnB7Kvd3UAwvohkciTV
+镜新闻频道,vstc://channel/6331?native_id=6331&source=tvbus%3A%2F%2F3dHnjMgRYcrajtS4dmniRLqHjuuUduCsd4Z1CviV2NQdBdKq3a
+公视新闻台,vstc://channel/6327?native_id=6327&source=tvbus%3A%2F%2F4Si5zzG8QbK3mRV7BDjw4sdAn6qzttrfqVgDV4eNKFbHGdE7bW
+中天新闻台,vstc://channel/6214?native_id=6214&source=tvbus%3A%2F%2F3z7gYKyNbSoqeiaZjuYi8BywHAxVkewaErdzcodwUu2SwEcR74
+中天新闻二,vstc://channel/6317?native_id=6317&source=tvbus%3A%2F%2F4RsmxYLuJWLdBsqRrpZwxpxgL1HzETREAuw4RaxVSGwVY7Zy4s
+非凡新闻台,vstc://channel/6215?native_id=6215&source=tvbus%3A%2F%2F31PseoymncEBuxCxF8RH25Eay4NQtRim8iA2Pc7srfPZVoFqcR
+东森新闻台,vstc://channel/6216?native_id=6216&source=tvbus%3A%2F%2F3aNwQipka3sHaffXdFjCKzxfmhGimP6DkX8jMoX8sSKwcNDrLh
+民视新闻台,vstc://channel/6217?native_id=6217&source=tvbus%3A%2F%2F2x7axaQGb6jRasTePsw3QqV474htLwrPTqHjMVYFuSVqCKYCaX
+年代新闻台,vstc://channel/6218?native_id=6218&source=tvbus%3A%2F%2F333yKD5fx3weKKr5y6zvMWzCkVVhnMedYZAmgWUEyUL2f1hpB9
+三立新闻台,vstc://channel/6219?native_id=6219&source=tvbus%3A%2F%2F3mEAZ265YZsgs9P5VJE3szoNpsKzESr1hZgavshUubeW2uVG3T
+三立 iNEWS,vstc://channel/6220?native_id=6220&source=tvbus%3A%2F%2F3DqC1sREwX1pXMJRC9DM6rRJAahF74RFoMfGpoW6H1LV6cd1fZ
+壹电视新闻,vstc://channel/6221?native_id=6221&source=tvbus%3A%2F%2F3wq5Npz3MdnckVa8MxzEdxe2BmzuqmCLFFLf46hbAq16J7iDxv
+台视新闻台,vstc://channel/6222?native_id=6222&source=tvbus%3A%2F%2F4sMGhrX2CfNtHTq547MkwHjN2hR7Kfw8fTYoBRunbKXfS8s1Xq
+台视财经台,vstc://channel/6223?native_id=6223&source=tvbus%3A%2F%2F4s4bKJ91qhWrbJBidpM1q7zpu55zT8BMfVFfaRAfx5X7SXqw1L
+华视新闻台,vstc://channel/6224?native_id=6224&source=tvbus%3A%2F%2F3JuN6vaDBCoyfwb3caxY7TLKnLFCU83ruapVErz1TuRBduudCS
+中视新闻台,vstc://channel/6225?native_id=6225&source=tvbus%3A%2F%2F3v3Vcxtro3Z9UZ7QGvSstJbm2wVzqRTVZoKu8eKp2qRmfeN7eJ
+中天亚洲台,vstc://channel/6226?native_id=6226&source=tvbus%3A%2F%2F39vsbLX7EWx4ni8bGS1fVsbqepeVCgR7z5f3Te5EtfF21DPvFc
+东森财经台,vstc://channel/6227?native_id=6227&source=tvbus%3A%2F%2F3Drnv6b3H3zJdCsACRQ7ZB2iAfPxUQqV8MnHeSuo3aooew8uix
+寰宇财经台,vstc://channel/6228?native_id=6228&source=tvbus%3A%2F%2F3dysv5EkntXpCDrmtynaWtzRytJSaV4Tt9bkAN57jvu982RxyB
+寰宇新闻台,vstc://channel/6229?native_id=6229&source=tvbus%3A%2F%2F4CSaXtPrMsUmuR9HUqBHDN4S5nHiPSr9qFDz99Xvc8MW7JCcCG
+第一频道台,vstc://channel/6114?native_id=6114&source=tvbus%3A%2F%2F4pbBv1ihSjtV616Wm1yYt5KobtcJ57FGZvpzk1uCHV6Yx8hfbv
+彭博财经台,vstc://channel/6230?native_id=6230&source=tvbus%3A%2F%2F445gwvP9eoGJxFMWsiwEtn7XiHZXaDNnGUbx5n4j7QPHGbv3S1
+亚洲新闻台,vstc://channel/6453?native_id=6453&source=tvbus%3A%2F%2F2zw3Gd7t6su67T75KfKe2mHCS6KDHjPdvfFGpRfzxrCe3jGfuX
+今日俄罗斯,vstc://channel/6231?native_id=6231&source=tvbus%3A%2F%2F49WzDVMyBYQbazjhTabvoH8g5s4kGPYs3qDNJzxHkQ7M5uYDoG
+半岛新闻台,vstc://channel/6232?native_id=6232&source=tvbus%3A%2F%2F4Sy1hJQUhWV6LuSsP1wJxj9xfDpkUMQNaMGMsDVSF6Nshpk9uj
+第一财经HD,vstc://channel/6643?native_id=6643&source=tvbus%3A%2F%2F4Hspv3bSMbyvBCjB4PgHHSvKsQKTq1u9KCQ7MzUfssMKdPYjf9
+阿里郎电视台,vstc://channel/6234?native_id=6234&source=tvbus%3A%2F%2F325Wsh8ubLYbtmgmE6GvZhv8T4ufi2mANtmbNX3kBw91uRLwu3
+NHK新闻资讯台,vstc://channel/6235?native_id=6235&source=tvbus%3A%2F%2F3e54h4DGnedNsQSBip8BGNWnVUcH1nztJCACqTKSzjRJLTB4Z1
+寰宇新闻台湾台,vstc://channel/6236?native_id=6236&source=tvbus%3A%2F%2F3cbwNK8egf1597HJDKh2n4oWmmhkKq17GUPf6F9uFWdsDGskNN
+
+音乐佛教,#genre#
+1_HD,vstc://channel/6583?native_id=6583&source=tvbus%3A%2F%2F31C7GfYVJfPN7H3GWwHjogo6CnyetmTGHZ4Daeba2c9MjRXpRf
+MTV,vstc://channel/6653?native_id=6653&source=tvbus%3A%2F%2F3gdeFoNMUmNwrjgDo9GbW47b5s2CD3CqDRb3hvB1fk16Y9rR7r
+MTV(IN),vstc://channel/6632?native_id=6632&source=tvbus%3A%2F%2F3D5TpZMbiPebJFUKfzji9RvX45a35tNkhpW3FLr2jwM4ccXvP2
+NOW 70s,vstc://channel/6725?native_id=6725&source=tvbus%3A%2F%2F3EbZmw5254gnMKEf1jK2Xqe9TfL8dnQt5h62zp8LBorsAgoxyd
+NOW 80s,vstc://channel/6726?native_id=6726&source=tvbus%3A%2F%2F3JeHWaMv4PEFg1DBYkJHwr75qTV6rqttYZPGU8KPpirg59XDac
+NOW ROCK,vstc://channel/6652?native_id=6652&source=tvbus%3A%2F%2F379p3CLppZaYbGSE2q8JFBht8ukKwah44JFxjvirfydPXuRkYf
+Makkah,vstc://channel/6324?native_id=6324&source=tvbus%3A%2F%2F3KYrLJky8wbGWAxNdxLVujThGsKpQMYS2riVvrWuTZ9TZyd1zD
+Madinah,vstc://channel/6323?native_id=6323&source=tvbus%3A%2F%2F4W6DWEAQahjuhoYSnrBKS5LLq3f3DZo8AHs3AFaqDaBWCba3qB
+CCTV-15 HD,vstc://channel/6251?native_id=6251&source=tvbus%3A%2F%2F4Mf7BkvXnybVswaPsBC9X49FTFAxdSKAvMVEKDpxXUZ9DakXRC
+人间卫视,vstc://channel/6123?native_id=6123&source=tvbus%3A%2F%2F3M8J2fxGkTyA7iNUgTrtL4JeHMTNDoenGLz7Yw3WuRGztyfHHF
+法国时装,vstc://channel/6584?native_id=6584&source=tvbus%3A%2F%2F3A4vjuq7hxayPCZrXn7fmhVjrhDzqsWBTacRWJNbA89qFntN7W
+大爱一台,vstc://channel/6124?native_id=6124&source=tvbus%3A%2F%2F46TE2zA67xgNxMBd6sejpsnH4n382dpzRLPKNP4KSx3rKffQTp
+大爱二台,vstc://channel/6125?native_id=6125&source=tvbus%3A%2F%2F36ejtkMPD5mBwxrtBxuQU5mAAcPYDNjUGcWEnVxrbrifKr3kgG
+华藏卫视,vstc://channel/6126?native_id=6126&source=tvbus%3A%2F%2F316q7mmpLeYwJpUWZdSUhAKntsk9PW3fQCXyRhkWTHE5bfQRwc
+好消息1台,vstc://channel/6127?native_id=6127&source=tvbus%3A%2F%2F39cri9ebfhDcYFsfn1AqwUYUVPVDXC5FXjNshaqMeTxfpWvBP4
+好消息2台,vstc://channel/6128?native_id=6128&source=tvbus%3A%2F%2F4RQiG1QY3kUY6NaUZmuEfxPG5rpnWsoE8agZYYtXCUBbye97bF
+无上师电视,vstc://channel/6425?native_id=6425&source=tvbus%3A%2F%2F3v9PpgbZnKhJvyP1UAtTdrFKXKshyp1KY4q42mHzEKY9kLUzJ5
+生命电视台,vstc://channel/6129?native_id=6129&source=tvbus%3A%2F%2F4R68g9xowiEE9zg7KixjBzy4CDVdCXVMqAw6FCig8yBqs5byTv
+佛卫慈悲台,vstc://channel/6130?native_id=6130&source=tvbus%3A%2F%2F3abrGBY256WZiaqp8FUxFKh9SBcTwEYtfqCwfSsVkG9ZbWs4aL
+古典音乐台,vstc://channel/6131?native_id=6131&source=tvbus%3A%2F%2F4QCZ8YRXtWevjwwjxvBTcAv115vaUfPHLugLfXeP4nXdbqxwPA
+风云音乐HD,vstc://channel/6300?native_id=6300&source=tvbus%3A%2F%2F45Cst9sFBKvkoEBjE4hvCrNconb5fBR8z2C2zw4RxxNDeku7Xk
+电影原声台CMusic,vstc://channel/6132?native_id=6132&source=tvbus%3A%2F%2F2xES9QPN3HV2ecXrhHZ1NXws5LrY5dkbmC2EvYZZMjQCQCF6qB
+THTmusic,vstc://channel/6443?native_id=6443&source=tvbus%3A%2F%2F4rKDyheftcJxofBeaSJSQqmH8Y12daCAP8o6dEoE1Ff3rGvEKx
+Mezzo Live HD,vstc://channel/6134?native_id=6134&source=tvbus%3A%2F%2F4UuriMWtzzmwDBUznsRpbk3bjzgLCKm9ybpL5aZ9QU9eBUBZjD
+FashionBox,vstc://channel/6135?native_id=6135&source=tvbus%3A%2F%2F4E4BV8DhV1hSi7LEmVFHoUZgfsFNKBCBooQozF9mm2fgyGWCth
+World Fashion,vstc://channel/6582?native_id=6582&source=tvbus%3A%2F%2F37jcq3s2BdqG5wyDXcMzL9SLmibyPooL1HaRgxGQMuNSuyVyxZ
+
+韩国频道,#genre#
+KBS 1,vstc://channel/6458?native_id=6458&source=tvbus%3A%2F%2F3zwLfovzuvCTzHRmj2d5BxYAq9hJbM5TwbU56FHatHVtXszuRm
+KBS 2,vstc://channel/6459?native_id=6459&source=tvbus%3A%2F%2F435wZCpv3x7SMxzWDgRRR91KC1tgxssjaJzoBbgQuoXTFK3kVL
+MBC,vstc://channel/6460?native_id=6460&source=tvbus%3A%2F%2F3yEUGp5PFoV47kw4ZtPsLy9xfnqXMtG89c8jnc1HLaLP6JAN5L
+SBS,vstc://channel/6461?native_id=6461&source=tvbus%3A%2F%2F3FbA4zoxgaSjHrNoT9ZoVp42Mykx9aikySs53VCkEKNahxA1d9
+YTN,vstc://channel/6463?native_id=6463&source=tvbus%3A%2F%2F3yyNjQHMaSb869r5R4WMMJiPhNNg5WMEUi1jzQLNGbZLK7JahJ
+MBN,vstc://channel/6675?native_id=6675&source=tvbus%3A%2F%2F4DSfnB4g9worzDxXzFaL1qRJpKnKA1PVUKvyN14iPZciDgUmJF
+OCN,vstc://channel/6687?native_id=6687&source=tvbus%3A%2F%2F4jkVXKiYf9tY8r6TimeaWfBbjMCEMvYdWxiLy88pjNALzJNjSN
+Mnet,vstc://channel/6681?native_id=6681&source=tvbus%3A%2F%2F4GQC9CjBQ8F77oifbkZ58D8FLtSSVvKPQTpehfD5SmPLXqH1WN
+iNet,vstc://channel/6679?native_id=6679&source=tvbus%3A%2F%2F4KBja2KQKvTXAHr77ZMNJb8CTY3yav2hsdCLUA5aizVCotA6et
+JTBC,vstc://channel/6462?native_id=6462&source=tvbus%3A%2F%2F4YVEyzqGhaqXHwJVZyBpZb3qx4KiTkkk2adQGEKGtHqPUiUHEh
+채널A,vstc://channel/6676?native_id=6676&source=tvbus%3A%2F%2F4BHBrEwe6ZPRzNTbYMhkneXXREoKC1F6Wft7K236fSZiUw1MMU
+바둑TV,vstc://channel/6680?native_id=6680&source=tvbus%3A%2F%2F3epY56H7Ysz782KCHEc3uT9tCeBDN5v9EaoZ7Q8FyQpxVpbqmE
+TV조선,vstc://channel/6686?native_id=6686&source=tvbus%3A%2F%2F3mLrF4GageZGYi14eFnFoaMj28pD3WnxFsxRLea1iVhcyfYJVC
+SBS골프,vstc://channel/6678?native_id=6678&source=tvbus%3A%2F%2F3zabidxBBQ592ggUye9Rc96PGRqfacjGH2zd98yTJEriD6UgCk
+JTBC골프,vstc://channel/6464?native_id=6464&source=tvbus%3A%2F%2F3tdGhtJPCXTYgHA2GNmwxkjQH22iYFWAUamJxmkdUmctg9WWof
+KBS스포츠,vstc://channel/6682?native_id=6682&source=tvbus%3A%2F%2F4CFFgGcALuycQTxcmVG5Rt12hRaHVLeB21g68VzejRktBGUTVB
+SBS스포츠,vstc://channel/6683?native_id=6683&source=tvbus%3A%2F%2F4i4m6XjXQfcB6gDr47x3cJ973swQxs6eiZpBNeSrfrwMswvR1X
+MBC스포츠+,vstc://channel/6685?native_id=6685&source=tvbus%3A%2F%2F4f3JF13Za7Ma6rhokNk1j8gWGsXkq1Ry4iAryjue7mDaAnEcaC
+KBS드라마,vstc://channel/6471?native_id=6471&source=tvbus%3A%2F%2F3rUpMCnTVVJUXviwYaf7dpzXC4CNCLvMxTTk82hsDeoB9wpaRt
+KBS JOY,vstc://channel/6469?native_id=6469&source=tvbus%3A%2F%2F3QijoYKEqpxmWQN4oveCZnPmUZHpBLaH8nGvjiUURcnjthKhpZ
+KBS Life,vstc://channel/6468?native_id=6468&source=tvbus%3A%2F%2F4SELagFXKAqChTsy3Diws77KB4ikHd1BHZvZnm1WWwQgQAsamQ
+KBS KIDS,vstc://channel/6466?native_id=6466&source=tvbus%3A%2F%2F3XBjkbLpdcDaWDUsp3eRfUp9Gwx325juSRicQhyEtGANjcvubo
+KBS Story,vstc://channel/6470?native_id=6470&source=tvbus%3A%2F%2F4V72CMTYY4VPrhtHGLdZFvPgEY2sMyETYSwq2vyFKZRpzcehXf
+KBS WORLD,vstc://channel/6467?native_id=6467&source=tvbus%3A%2F%2F4YKpcUnLRkcx6chTMDn66Wge26sBuJYCDPPq7qfnJ6kdXycANP
+KBS NEWSD,vstc://channel/6465?native_id=6465&source=tvbus%3A%2F%2F3qAUDvh2DGPRjoUMqhBrcS45EDYWkvaUubU2kTa9PQ4qb8YfKz
+
+日本频道,#genre#
+时代剧専门チャンネル,vstc://channel/6392?native_id=6392&source=tvbus%3A%2F%2F4TRy6sN7tGafzdcHKN45Pggf8u42Rhui798Z4Bw77W7hKpYQuy
+日本テレビ,vstc://channel/6382?native_id=6382&source=tvbus%3A%2F%2F3DZPvXV1xmAq2bRcyiTqfvWD6NnDq3uGYwhWuZcWxDU3aSqhup
+フジテレビ,vstc://channel/6386?native_id=6386&source=tvbus%3A%2F%2F3WeVLdoR6CpKZj1hp15AeU7Wp6imr2sxjJXZx2FUDnZN8TZxDk
+テレビ东京,vstc://channel/6385?native_id=6385&source=tvbus%3A%2F%2F3Q91TZjFd9KGYA4NRh4qp8Yesgsca4RPCcQv9z8zrAE2yLaCtB
+テレビ朝日,vstc://channel/6383?native_id=6383&source=tvbus%3A%2F%2F3giVFFibFpgiEKY8heLZEPXWbTanwJRhWJhTUSBkERHE3hcY4g
+ゴルフネットワーク,vstc://channel/6393?native_id=6393&source=tvbus%3A%2F%2F3LtRao2grZizHzE3ZWxekC7naMAWYo2xT3v2CjAD4w5ydJbWVx
+WOWOWライブ,vstc://channel/6389?native_id=6389&source=tvbus%3A%2F%2F42QqYhQeSs6tCBqpTeNodoRgogBAPjQMyipVWjN6nrVVjvQ9je
+WOWOWプラス,vstc://channel/6388?native_id=6388&source=tvbus%3A%2F%2F3nW5Q7MX6pgMUGuZbZxjn1xb4HkEVBqTcQFvnvBTi1eucG6fBF
+WOWOWシネマ,vstc://channel/6390?native_id=6390&source=tvbus%3A%2F%2F4drfBvRc21RwNZr13jZqmtJfXmeCa3yH7rvtfUSKog4MA2Qdiu
+TBSテレビ,vstc://channel/6384?native_id=6384&source=tvbus%3A%2F%2F3W3DpCCfbdSND6Sbk8qqTndJ4kqT32PNsrAErnv1VVnvEThqLJ
+NHK総合,vstc://channel/6380?native_id=6380&source=tvbus%3A%2F%2F3V8cg3veFYSmsrZWJzRYdjw4cKeC9kPMqD99cNJSi1aznYCn39
+NHK Eテレ,vstc://channel/6381?native_id=6381&source=tvbus%3A%2F%2F3kGmV2hSC3FzsT7qERdbT37PR5C7F2zz14A1jnGprrWfTDxBQU
+BSプレミアム,vstc://channel/6387?native_id=6387&source=tvbus%3A%2F%2F3W84LDH8cQCvQhwExKWQ1RYKkfhWpH9heGFJBjwC1V8x4NoTwx
+ＢＳアニマックス,vstc://channel/6391?native_id=6391&source=tvbus%3A%2F%2F3KfjRPY6mYA1XyRwEeGUibW2Cw43WTmN4yWoR8xdi9RZB4j8Xf
+チャンネル银河,vstc://channel/6691?native_id=6691&source=tvbus%3A%2F%2F369Y2ejXiyB2gkN6EVtQ9SJXgWg4ip4iSeuJU7oUh5N1GQ5h4h
+
+马来频道,#genre#
+TV1,vstc://channel/6472?native_id=6472&source=tvbus%3A%2F%2F31XJ9KZrSPNt9EDUXrWa58unCh7ZwbgJB8Vrit9qF4C1cfg1uW
+TV2,vstc://channel/6473?native_id=6473&source=tvbus%3A%2F%2F3iZbPQyEk89eSTRsok98XzTVfBiU5jj7qFR7DWNuW7zZdzzwSp
+TV3,vstc://channel/6474?native_id=6474&source=tvbus%3A%2F%2F3oG7bJ6am53tA7qBQmixpTb8P1nmtqvKDkx2PKVidUV79kZesw
+TV9,vstc://channel/6456?native_id=6456&source=tvbus%3A%2F%2F3LkXASFFqTF6RC1PpzJVzYnBfpoboepHo9ZiCg7QCaQPW2V8CJ
+TVS,vstc://channel/6504?native_id=6504&source=tvbus%3A%2F%2F3KiQfeCb1BTTnCDSSryx9NsbWtY3Bt27SFrzgJgK7jNZRHTYUn
+8TV,vstc://channel/6476?native_id=6476&source=tvbus%3A%2F%2F4Y6ofJ6Gt7PEGbtFKnzMj3HhETDudGyKKV7Nf2FDSxwdqCizJD
+RTM,vstc://channel/6478?native_id=6478&source=tvbus%3A%2F%2F4BZFQL3D4m8JWCVWrPdDo4rvfWf8bYgE1k2MNRLsxQdf5xfUnc
+NTV7,vstc://channel/6475?native_id=6475&source=tvbus%3A%2F%2F3T7LxEvTRxtY84j3w4Yb2iu38SoHNfFgmXAKzcKdEJB6bwRmNC
+AFN,vstc://channel/6493?native_id=6493&source=tvbus%3A%2F%2F3wLz2wfFEt78ecCkigak9YoW2ZctQ8vuZDQKgFdo2HpbytfuSQ
+HBO,vstc://channel/6498?native_id=6498&source=tvbus%3A%2F%2F39y36De1tUujSSW1z5jPpuskeUAPGFZ15WbDpNe66V6aPKVdjw
+GOLF,vstc://channel/6518?native_id=6518&source=tvbus%3A%2F%2F42UVFW5x9BWyVq5hGj1nE9AQGqxru2DksqshiLrjuLojLZCup7
+HGTV,vstc://channel/6499?native_id=6499&source=tvbus%3A%2F%2F3haipFymtPDNPvRcYL4QED77vdguGYndokY6WoRnHFNHLBipqJ
+CNBC,vstc://channel/6517?native_id=6517&source=tvbus%3A%2F%2F4VxDbunSDprzXbS8mQ9JJFAGGf1y5Q6ghLGkeqJTjqL28cLSad
+Suntv,vstc://channel/6502?native_id=6502&source=tvbus%3A%2F%2F3DnEybuc7cMecSfh8Sb8AWp9gEprX1GYEBLDf9vmxouQRS5cwE
+爱奇艺,vstc://channel/6495?native_id=6495&source=tvbus%3A%2F%2F3mTn481L7NzRUrG4ykrpx5wS1jtWBBPHw7vWJAM2D1ProJFHUk
+翡翠台,vstc://channel/6503?native_id=6503&source=tvbus%3A%2F%2F3wa51mwYYWc399ypCAfystQqu4AyeoY91kkPsvzHfUUrdGQAnh
+欢喜台,vstc://channel/6505?native_id=6505&source=tvbus%3A%2F%2F3gqrTF7r7Rx9YyLXYvXLbodA8HZFUAJX6K9nwZiugjRTiYwM21
+TVokey,vstc://channel/6479?native_id=6479&source=tvbus%3A%2F%2F42Xpp6m7LYWBZRC84khw8jiMDZYpuLF3ohRSzyu5EWBJf3d1D7
+Starvijay,vstc://channel/6500?native_id=6500&source=tvbus%3A%2F%2F3mBN5sNKR8jwSY33u7hHCxo1PFJf6L7vjvjswp3UcRHUuRxfid
+ZEEcinema,vstc://channel/6497?native_id=6497&source=tvbus%3A%2F%2F3njZZ16obRGLocK9nJfS2Th5NPGsqJwo7CwMqGYv44cWEPGzND
+Discovery,vstc://channel/6488?native_id=6488&source=tvbus%3A%2F%2F33ZLJRDFHB4oaLoowKkpfsTFZDV6JfvT3zDapLaNpV8RZiSrJ9
+Tvalhijrah,vstc://channel/6480?native_id=6480&source=tvbus%3A%2F%2F4SpKMcdrUvYmaWugnkmwGhmRLszvqS5CXvnsERjK3j9jkWLbEL
+Discoveryasia,vstc://channel/6489?native_id=6489&source=tvbus%3A%2F%2F4nKgxpU8cqc4L6uMXZcpCwprq6PqvUdQXARnauNMqJHdGi53zx
+Astro_QJ,vstc://channel/6508?native_id=6508&source=tvbus%3A%2F%2F4bsRh3gnwhPCexq9G61xkrmAPEPFmfmfjP1De1sD4XMFai5BQT
+Astro_Boo,vstc://channel/6501?native_id=6501&source=tvbus%3A%2F%2F4pvESyLacw4s7sA5gLcZFTfwiEggkWga1qoNYDyT2sb3VPXFLq
+Astro_Aod,vstc://channel/6492?native_id=6492&source=tvbus%3A%2F%2F4sNKFAgL2wYhkosHQZ6LLLF9FDszXgJZRLMpSn79Sp3uSrELAK
+Astro_Aec,vstc://channel/6509?native_id=6509&source=tvbus%3A%2F%2F3vxKWWLePckohY7raeNAS846RpLcwVV87DF3SwJJjy46yu5KVw
+Astro_Ria,vstc://channel/6515?native_id=6515&source=tvbus%3A%2F%2F4XzYkQyzcxyLYc8jKUJReoBeHx5KXKMniRRNY9ZfFXdZknT7rv
+Astro_Aura,vstc://channel/6484?native_id=6484&source=tvbus%3A%2F%2F3tvghTGpQwPanugcfZFvB6xyCoQzrtGRxxYc3omYP6KibCAQ5y
+Astro_Rania,vstc://channel/6486?native_id=6486&source=tvbus%3A%2F%2F46sRxT8FovRy1EKQb1xCbgbtXUUCpKhEvVefpB5yMnas2owcL8
+Astro_Awani,vstc://channel/6487?native_id=6487&source=tvbus%3A%2F%2F36LK1pt4vVvagrLni3oRGTcBHXn5iqHyNAVFHS3Zu16ukK5aNy
+Astro_Ceria,vstc://channel/6507?native_id=6507&source=tvbus%3A%2F%2F4CA7mcESQ2YRWzQCUQN3LqGYAwSSn541GxedNPyux6yxa2eRqd
+Astro_Oasis,vstc://channel/6506?native_id=6506&source=tvbus%3A%2F%2F4Y8WgjHTuTUfm8eJb1nCisi1aLxmqGZrXgXeG7BJHbGzPFT31i
+Astro_Citra,vstc://channel/6514?native_id=6514&source=tvbus%3A%2F%2F4AUZFndXGRTaKGKphAE2jCawH5qjWPuCAeWTt1eR9GAYSceb5c
+Astro_Prima,vstc://channel/6519?native_id=6519&source=tvbus%3A%2F%2F4T6rj9fbVuJC4U8tNjqnPGHk56QTHNWVFNWBaMyVn8YwZsNZk6
+Astro_Arena,vstc://channel/6482?native_id=6482&source=tvbus%3A%2F%2F3Tnx9be9HeDg3y8MM8zvinHvLoNgU4DLvucgm34CnuAp6GShAw
+Astro_Arena2,vstc://channel/6483?native_id=6483&source=tvbus%3A%2F%2F3csboJbrsSroUvurumbekguTegVkv4JgLviJwCFmHZLVEa14wA
+Astro_Vellithirai,vstc://channel/6494?native_id=6494&source=tvbus%3A%2F%2F46anxi2ZKGZmu39Tmk3RbtaCnfkoySvTGRZeeWdFkVa95LByd8
+Astro_Arenbola,vstc://channel/6520?native_id=6520&source=tvbus%3A%2F%2F36xUUwA7VLHJkDF8GbjChrvLgn2FE2Cx71rEDVjZDasWFCMLmr
+Astro_Arenbola2,vstc://channel/6521?native_id=6521&source=tvbus%3A%2F%2F3oXUpQmfaciqSiFrnJBCtTtjzJh9h39ZfEFz9ys58Ra6L2xLis
+Astro_Football,vstc://channel/6513?native_id=6513&source=tvbus%3A%2F%2F3DN7kefiNPSN4ePLiPQmhzCfzuRrBkqk7JC1tvokPLpfXek5Th
+Astro_Badminton,vstc://channel/6512?native_id=6512&source=tvbus%3A%2F%2F46NB9Zg27zMTRg4F3bNJTDfnbbd245UBxiajm8KZBMQGeVS2Fy
+Astro_Sports puls,vstc://channel/6516?native_id=6516&source=tvbus%3A%2F%2F3P8HrCW6nshYryirdhVsoXKot8nxqjHccuwyCzx3tPRvz5pUMV
+Astro_Premier league1,vstc://channel/6510?native_id=6510&source=tvbus%3A%2F%2F37j2etEGMUF7RcKTE1hp2dyaNPUxBnhTgnihDx1N74RGyPgfhs
+Astro_Premier league2,vstc://channel/6511?native_id=6511&source=tvbus%3A%2F%2F4cevqzv9SqDCXMtn5nCcLL1GgpLi7dGyeUTHU2QakpWyDy6Jzr
+
+印度频道,#genre#
+ZEETV,vstc://channel/6709?native_id=6709&source=tvbus%3A%2F%2F3XLnd58wLAYEqYrtvjF6ywUbrqEWPNYK9LCMjfrznRVD2W3d8t
+STAR MAA,vstc://channel/6704?native_id=6704&source=tvbus%3A%2F%2F3xUxaGfRQwnQoK2kGXFufB376jzuGrLDBiUZohG3agFhZpb3jE
+MTV India,vstc://channel/6632?native_id=6632&source=tvbus%3A%2F%2F3D5TpZMbiPebJFUKfzji9RvX45a35tNkhpW3FLr2jwM4ccXvP2
+STAR Puls,vstc://channel/6693?native_id=6693&source=tvbus%3A%2F%2F48wFEAUwRNefNJwvVHcvNksGvaq2heneYSkG3v5UbPr26d9mNN
+STAR GOLD,vstc://channel/6700?native_id=6700&source=tvbus%3A%2F%2F4ot8cAGd2UDsYGWe5VTmRm8Dpim8aNLstVVkAigkBY71PhBuY3
+STAR GOLD2,vstc://channel/6701?native_id=6701&source=tvbus%3A%2F%2F3wagjqRwCemJEyR9r3CfPa7S2H1GaKSX5YEy88VmPw9haDcGUM
+STAR MOVIE,vstc://channel/6698?native_id=6698&source=tvbus%3A%2F%2F32JaR57NryxbCSvFcithn4pPyPcPST5w5sgiQqjyLWszjY2bgc
+STAR VIJAY,vstc://channel/6707?native_id=6707&source=tvbus%3A%2F%2F4SrwaY2cs3ga8Dp75hsonBh9FU8ShXFaxKJybHzSLjrp9pyq1c
+STAR BHARAT,vstc://channel/6705?native_id=6705&source=tvbus%3A%2F%2F3zXYhUVKW9HmHviJFnaSHjDtxBFFvH59FZMqNEggVsPbTC2RXX
+STAR SPORTS1,vstc://channel/6696?native_id=6696&source=tvbus%3A%2F%2F3PQg8fNGnUGTaq3m3bNUHT59drA5nknxFXDgrgoyH6o4SXEVuk
+STAR SPORTS2,vstc://channel/6697?native_id=6697&source=tvbus%3A%2F%2F4KJYJCBoLvwRpYgYskHRFQtGMURfWKorntf9ohG9RywRqsHgDq
+STAR MOVIES SLT,vstc://channel/6699?native_id=6699&source=tvbus%3A%2F%2F3EomanwasFWetgdKYcr6rhDTLG9AGwhzmkJtWEtTE3ZfuCQizd
+STAR MAA MOVIES,vstc://channel/6703?native_id=6703&source=tvbus%3A%2F%2F36fzUwgC2wQN3NwdXicAgS2bkQZeJKcuvFU3Xbzb1kvbDGAu6n
+STAR GOLD SELECT,vstc://channel/6702?native_id=6702&source=tvbus%3A%2F%2F4EZSgsCyfRVNFE7D4ZUg8Ss6DKmoQr5MxVpRokDye8abtkbnBo
+STAR VIJAY Super,vstc://channel/6708?native_id=6708&source=tvbus%3A%2F%2F4XQF55TbDEV8p7HkcaPBkSAZFQm56pBz1nk7dhaAdbbYAPJHjZ
+STAR SPORT SELECT1,vstc://channel/6694?native_id=6694&source=tvbus%3A%2F%2F3B953BTXVick4yUPxKimLrpFrRLM5RTuJnuv57d9Ue6d8vhnrf
+STAR SPORT SELECT2,vstc://channel/6695?native_id=6695&source=tvbus%3A%2F%2F4WKPrYS4vn4DVprXAME1TUripLMM7ipXY6V6vCRMs4SBwsrXLv
+
+英国频道,#genre#
+TNTSports 1,vstc://channel/6446?native_id=6446&source=tvbus%3A%2F%2F3tohWVRGtVXWUUAdQifAEy5z7t4fFrffx3DdftxGYT8QdYwVFw
+TNTSports 2,vstc://channel/6447?native_id=6447&source=tvbus%3A%2F%2F4LwGwuGv8AQvBa13PJb31dj4wDtDw7sL7mFWJBm8t47KSTj8jG
+TNTSports 3,vstc://channel/6448?native_id=6448&source=tvbus%3A%2F%2F3ZHfyuqs5eiskXweEJqJ1gvY9fsuks17koZ39hv2vz8ey7bf28
+TNTSports 4,vstc://channel/6449?native_id=6449&source=tvbus%3A%2F%2F3SUQv4HwB2SxgcX5o9ybuX1tNc7EYndqvBiNC7S2rfoDNLo3ZB
+Skysports F1,vstc://channel/6440?native_id=6440&source=tvbus%3A%2F%2F4XVhqDFeNvjv3FPua2QCdnBmVVgNoYhRhGw8Y12jqG7ksYj2Xb
+Skysports Mix,vstc://channel/6444?native_id=6444&source=tvbus%3A%2F%2F3nVGZco3oMSxHsuFdN1GpGZ5aaQFvcNFfbekLJEnX9u4SsD17X
+Skysports Golf,vstc://channel/6439?native_id=6439&source=tvbus%3A%2F%2F3hoBwWecdYDp7p2BRgdoZmjrc4Pm2pg2bcSSaURhua3uVFEqgq
+Skysports News,vstc://channel/6435?native_id=6435&source=tvbus%3A%2F%2F3qeo9MpUqJywP327SLdJJ6e1JrQzvTJf1iX7v8Vsz1zzo7Xe4j
+Skysports Plus,vstc://channel/6741?native_id=6741&source=tvbus%3A%2F%2F4S4uqpXH6wuHKiD81PkBvt62DWQoHLM3v9Yz1XjQqnneDi2GjN
+Skysports Action,vstc://channel/6442?native_id=6442&source=tvbus%3A%2F%2F3ZSM5NeeK1knhSD2BsDymF9V74j6qBDJFqFHExmYGRUBiT5UUw
+Skysports Racing,vstc://channel/6445?native_id=6445&source=tvbus%3A%2F%2F3x42QEwf7BUp7X9mcVdYk4hWfyoXQ7QMkyzCguvvoisgLQZUAW
+Skysports Tennis,vstc://channel/6684?native_id=6684&source=tvbus%3A%2F%2F3LtUWT49TFsZbwnTi5MbLoTgm425QV6fE1A5R1YFvC7r9XGQFZ
+Skysports Cricket,vstc://channel/6438?native_id=6438&source=tvbus%3A%2F%2F3KMuGAQSpw2aD3qh7dmW3WXSqrghYhcFh7niZGDSqL5jpPx7ev
+Skysports Football,vstc://channel/6437?native_id=6437&source=tvbus%3A%2F%2F3nwoUWhLJdqDd6RTvz7XtmvHPgNk7x9zdhuFJBQvmYJoddcw4v
+Skysports Mainevent,vstc://channel/6436?native_id=6436&source=tvbus%3A%2F%2F32eYRS8mGsvB14NB4rmcDmN3Ljtu4F2h8Y1JPyrw51D89ooGzi
+Skysports Premierleague,vstc://channel/6434?native_id=6434&source=tvbus%3A%2F%2F4p7EFkU9iiMVYwp8ZGL4QxCRKMyoEgeJwffunuvvmtdBz9QBVt
+
+泰国频道,#genre#
+3 เอชดี,vstc://channel/6607?native_id=6607&source=tvbus%3A%2F%2F3xBA8cdhhwNvXwVpoGhBYe7SHRR5QNb5ifzkpfNjSD5Su4PdVi
+5 เอชดี,vstc://channel/6594?native_id=6594&source=tvbus%3A%2F%2F4D6kFwqS38ESVt2jmhgZW8ELzfXSRiNH8kqdtP6uW9ip64Vd74
+7 เอชดี,vstc://channel/6609?native_id=6609&source=tvbus%3A%2F%2F42AbyA2KZwhE9pqtwCdZnU1WXJhhZjcbQWtxQ4f11JgKuDKf54
+เจเคเอ็น 18,vstc://channel/6597?native_id=6597&source=tvbus%3A%2F%2F39HxVCSE51G9XpShiCfioQKQV8cgWf8mvFN2PSnAk1AS3t48gM
+เนชั่น ชาแนล,vstc://channel/6598?native_id=6598&source=tvbus%3A%2F%2F4tQ6NodGSn5CrrsHuyvw4aXXfpUY1vhJyAbF9h32UmP5DfdhJA
+เวิร์คพอยท์,vstc://channel/6599?native_id=6599&source=tvbus%3A%2F%2F4XqZ1tyScZLFSVssmBAWrmA6RQ4y1LvJGo6EPB3VvQepiAwKzq
+เอ็นบีที 2 เอชดี,vstc://channel/6591?native_id=6591&source=tvbus%3A%2F%2F3i4u3PJzBBtbr6miovoLUh78oGfQQxL7y8cqEeaTnvpTxdUEgr
+เอ็มคอท เอชดี 30,vstc://channel/6604?native_id=6604&source=tvbus%3A%2F%2F4mMNAtdvDC9br2weMvHu69d8xqwUjHsQpaWrKFgP5RfySThLd4
+ไทไชโย,vstc://channel/6615?native_id=6615&source=tvbus%3A%2F%2F3MPdZvDCwPkTBoQxueoKJE57FdonTYxhiwcscm8FLZGoeWmk6j
+โมโน 29,vstc://channel/6603?native_id=6603&source=tvbus%3A%2F%2F4Yh91NnwZ63vF17if8Ph8kXoaJg8siLomFDhnoLwCcvP7MWy57
+ไทยพีบีเอส เอชดี,vstc://channel/6592?native_id=6592&source=tvbus%3A%2F%2F4LRXUYXP23Dywvaaq16tEXv9pTFS6RZJPEwFiVwsoHwWnApLfr
+ไทยรัฐทีวี เอชดี,vstc://channel/6606?native_id=6606&source=tvbus%3A%2F%2F3YssqatjAEWh7jEtich3Xcrd265UZ5xH6X6sLfZjLEVRZ5MyRM
+ทรู ปลูกปัญญา,vstc://channel/6628?native_id=6628&source=tvbus%3A%2F%2F4WcecVP4HvcWB6L5DA5tg3gP3QzwmMiRLg2G7YYq9gQUECtaqE
+ยาตีมทีวี,vstc://channel/6623?native_id=6623&source=tvbus%3A%2F%2F4Ws3dRmtNbxcjruCb4f1P6QgMgJigu2CzXszFc5EtPkHzA9cME
+จีเอ็มเอ็ม 25,vstc://channel/6601?native_id=6601&source=tvbus%3A%2F%2F2xEr333iwqdKq12YavbrescmyjJyau7nbRBJ72KvMESJJSkhvg
+ช่อง 8,vstc://channel/6602?native_id=6602&source=tvbus%3A%2F%2F3hMhVCMkhsfQN3HMLkMZrFSH9SvGmDuNdsWiXYhEDUVgEQtc97
+ซีเอ็นเอ็น,vstc://channel/6624?native_id=6624&source=tvbus%3A%2F%2F312QvrBYPR9qJgAFPJUxbSFeVBXtWP1vRxTDyrqqRXjZqmPksC
+ทรูโฟร์ยู,vstc://channel/6600?native_id=6600&source=tvbus%3A%2F%2F4mQwUXkwFRprKWAMBs8APHJGLhkUbwEehe6NUEyGKJYkPEApjZ
+ทีพีทีวี,vstc://channel/6619?native_id=6619&source=tvbus%3A%2F%2F3nqqQaRMAnHG3kAkvBKDd3DbbvDb74Zkbj8cbiRjEozzNpEjxm
+ท็อปนิวส์,vstc://channel/6625?native_id=6625&source=tvbus%3A%2F%2F4CncDByGs7cXAkyKtG6gcRsuLn7pMntvGWoYZVNRNL2f8h49PS
+ทีเอ็นเอ็น,vstc://channel/6596?native_id=6596&source=tvbus%3A%2F%2F3bAKtd3dL8XgdPiNb4xpKjZRhF5cgpuoR8CNoqEBF4uaSnxGv2
+ไวท์แชนแนล,vstc://channel/6630?native_id=6630&source=tvbus%3A%2F%2F39JPTM6fj3gudouPwFyCc8X4ba6hRAaKzASJuipTcPb2acDEyy
+การ์ตูนคลับแชนเนล,vstc://channel/6627?native_id=6627&source=tvbus%3A%2F%2F4LAR6mc6jwkawbCyMPR2cwnxmiWSzCC9rn2W3snViaMmic8fWg
+บูมเมอแรง,vstc://channel/6622?native_id=6622&source=tvbus%3A%2F%2F3MqL2ewfVCZ18WhaTEieAuVcAu769pFESRCToJUj4rC2zv1Pyr
+พีพีทีวี เอชดี,vstc://channel/6610?native_id=6610&source=tvbus%3A%2F%2F3fW5cj26spz1EAY6FNMViCoxVKwjtxxQncbcXTYXL1Hc3Z8JTN
+ราม่า แชลเนล,vstc://channel/6617?native_id=6617&source=tvbus%3A%2F%2F4q3kiTJb8wZ52Zoet84PCQVbvTsgjGnXgk2pJwRPQTFUvsFJJu
+วัน เอชดี 31,vstc://channel/6605?native_id=6605&source=tvbus%3A%2F%2F3ugLheZwvnEiKfoiEbsGDktut1spewt3ep3HKenMYBbE8kdiv7
+ธรรมะทีวี,vstc://channel/6611?native_id=6611&source=tvbus%3A%2F%2F4po4J8aJNtzQktHmAbwjmChBTFEQbcsLjhkqciiHhWwscF4CLq
+อมรินทร์ ทีวี เอชดี,vstc://channel/6608?native_id=6608&source=tvbus%3A%2F%2F31d6SNa2Su9hNCzezLr4qpn7U97Dam5tT9r9D9GcCopeZy3TQN
+
+加拿大频道,#genre#
+CBC,vstc://channel/6621?native_id=6621&source=tvbus%3A%2F%2F4GmxnzNRJDMJxNxw5AhQ1XFrBkTQNfGhB7fBL9k8mvTskFkVAC
+CTV,vstc://channel/6616?native_id=6616&source=tvbus%3A%2F%2F4YPc6fLKmfniWqTkQQELTtma413Wuv3W8MhSZcxQC9iQDuHguM
+GLB,vstc://channel/6618?native_id=6618&source=tvbus%3A%2F%2F4EZYn1p4Moao8qzjtb8BGvRZYYmPL37aWtsm7FHQ1nL4rqunei
+SN1,vstc://channel/6629?native_id=6629&source=tvbus%3A%2F%2F3DA2wFRq6nf1vvUVsH6tJsLgeWkDo4tgLKt5C1R9xDGM6Znx7U
+SNE,vstc://channel/6724?native_id=6724&source=tvbus%3A%2F%2F3a12NxE3C4nwLw3UUMmfR1dD6wvS7wSKERA76LF9ri2VWyw6q7
+MLB,vstc://channel/6612?native_id=6612&source=tvbus%3A%2F%2F468C47ac17GhSVzjTmyGaVYchHDHxsNJfWRAA4aaU4nUnAi291
+TSN1,vstc://channel/6719?native_id=6719&source=tvbus%3A%2F%2F2yjkxAAW49r6xd915wL4tHs6XJdDS5KXDwc6wXr2YiNQbPZQFY
+TSN2,vstc://channel/6720?native_id=6720&source=tvbus%3A%2F%2F321jnk1186NzY1GN1R5H2zG9r2kjJ7TTFDZLf5NiWKt5uAEwws
+TSN3,vstc://channel/6721?native_id=6721&source=tvbus%3A%2F%2F4YeNu9aow2YhPTxt4b4TZ34Sy5AvuEbwyFAANVnvdWrYVLLUYD
+TSN4,vstc://channel/6722?native_id=6722&source=tvbus%3A%2F%2F44bHHaRsZX2P7d4fLa4QMQaS1yXjArw1vLXnVbDEKUuiAU2AKM
+TSN5,vstc://channel/6723?native_id=6723&source=tvbus%3A%2F%2F3rxXpuSYX6nFyaBha9TG4w3FfdNDbpM82pGB9CZJYjjWLbjpYz
+SN360,vstc://channel/6620?native_id=6620&source=tvbus%3A%2F%2F39QVzgYxK1Bi4jWggWQh6kCpcTdsBcsBtjfCp6c9EC2C4uFjoE
+
+俄罗斯频道,#genre#
+НТВ,vstc://channel/6728?native_id=6728&source=tvbus%3A%2F%2F4ng2NPGokPWGiDygvdNRy9YoKoHJusCP21arjhTmQQtRiSKtAe
+1_HD,vstc://channel/6583?native_id=6583&source=tvbus%3A%2F%2F31C7GfYVJfPN7H3GWwHjogo6CnyetmTGHZ4Daeba2c9MjRXpRf
+везда,vstc://channel/6729?native_id=6729&source=tvbus%3A%2F%2F4AJdkVQpHgFWXFjBneArsK3Qxq85xiSci4Upcg4NmdiQfRLjDo
+Футбол,vstc://channel/6730?native_id=6730&source=tvbus%3A%2F%2F4Kbf6hEF4bV54w1B4KMVFYpfrYgGtWNT8THbZNTTLXqz9vXEXR
+ULTRA HD,vstc://channel/6731?native_id=6731&source=tvbus%3A%2F%2F42NwjHtzFemFi9GTW3ZrmxEkpoRPg7VMB73LSSgn5fXBJHugkp
+Hollywood,vstc://channel/6733?native_id=6733&source=tvbus%3A%2F%2F3TGZLu8Dv95YSHStZQmhAj59zX5cR5AMqaKNNUMatfnb9sJSDb
+Star Cinema,vstc://channel/6732?native_id=6732&source=tvbus%3A%2F%2F47Q4WHoL91FZfHvkwZxkGejzkSS9ukiKy5XgezArD9xnDFcjrX
+Матч ТВ,vstc://channel/6307?native_id=6307&source=tvbus%3A%2F%2F38m8YK4BSoBwuJg9oLPm8XvGfe9d4M115tKNE6TkrXLdsVi5ji
+МАТЧ! БОЕЦ,vstc://channel/6734?native_id=6734&source=tvbus%3A%2F%2F3EDayBcKM6Etfyx1MTPxMLmxCK8Et6TvMsK6SLRTDSWhSGnCsq
+МАТЧ! ИГРА,vstc://channel/6735?native_id=6735&source=tvbus%3A%2F%2F4i5mKWGC6Xh2HqNZK8FffhufZJ9G33d6ULT8uqi5us45X8mtyE
+МАТЧ! АРЕНА,vstc://channel/6736?native_id=6736&source=tvbus%3A%2F%2F2ydSCAEfjjNz2VWqHF2B8Afpig69euCRjTNZmAexLtfLPBfMwT
+МАТЧ! СТРАНА,vstc://channel/6737?native_id=6737&source=tvbus%3A%2F%2F4oQLJhk2XcTkQ769eT5mb7wPn6qMy55Gu59fAkYTQ11VJuYvYd
+МАТЧ! ФУТБОЛ 1,vstc://channel/6738?native_id=6738&source=tvbus%3A%2F%2F4coGJXcHTuCRjfVHTbMmz2gb3mJzXwsUi8MWLACbZKs9dWz1S3
+МАТЧ! ФУТБОЛ 2,vstc://channel/6739?native_id=6739&source=tvbus%3A%2F%2F3n31TvAek2zUskzUScUQ6X1bmJC5NZPQ82XGiLvwykQMSw8sh3
+МАТЧ! ФУТБОЛ 3,vstc://channel/6740?native_id=6740&source=tvbus%3A%2F%2F3fwhnWE5dYm6pkkpZTTjYC8N5uK2pqUiT8wCMkL3PtHou7p4sR
+
+新加坡频道,#genre#
+CM+(多音轨),vstc://channel/6431?native_id=6431&source=tvbus%3A%2F%2F4mMnoGSweQ3hbGznwk72VYzL89ZdEqTBTQyYR9noS4c5HYS2rt
+E乐(多音轨),vstc://channel/6432?native_id=6432&source=tvbus%3A%2F%2F4acABogbujY3Zw1L29GUCnZPVE9N8vewoPHU4BMvjc21AZQA9s
+佳乐(多音轨),vstc://channel/6646?native_id=6646&source=tvbus%3A%2F%2F4aTnUYhiSe91ZNvJRBrFFkrjQbgtK6ErvC5BncQDn8zzKbcG2J
+CNA,vstc://channel/6453?native_id=6453&source=tvbus%3A%2F%2F2zw3Gd7t6su67T75KfKe2mHCS6KDHjPdvfFGpRfzxrCe3jGfuX
+Suria,vstc://channel/6454?native_id=6454&source=tvbus%3A%2F%2F2zjisaUpKfyvKfxv97cpQnX96AzeP3MmJwYssBJzJRZW747JP6
+SPOTV,vstc://channel/6419?native_id=6419&source=tvbus%3A%2F%2F3WNEkAxNKMMu6vZpz4FDVLqhYBb5w5aKHLSuyGXMRXkq3E3inS
+SPOTV2,vstc://channel/6420?native_id=6420&source=tvbus%3A%2F%2F3n4VUig7S6qHrU21iqVTu6bxS12wasP5BRKBXTHax5UQ4ry7GC
+Now Jelli,vstc://channel/6647?native_id=6647&source=tvbus%3A%2F%2F3oSKwAAUu9LZdTXqosvqikVuTWULKk867KtWarP6f6G2rXrnk6
+HITS,vstc://channel/6430?native_id=6430&source=tvbus%3A%2F%2F3UTxu65EgzUoffLGH44XGe1d9WYJUUirbvJs3CNGj1E1wR3GgE
+NOW 70s,vstc://channel/6725?native_id=6725&source=tvbus%3A%2F%2F3EbZmw5254gnMKEf1jK2Xqe9TfL8dnQt5h62zp8LBorsAgoxyd
+NOW 80s,vstc://channel/6726?native_id=6726&source=tvbus%3A%2F%2F3JeHWaMv4PEFg1DBYkJHwr75qTV6rqttYZPGU8KPpirg59XDac
+W-Sport,vstc://channel/6727?native_id=6727&source=tvbus%3A%2F%2F3u2h3LzfSX7ajy4GqGn4iCJc8ZR4kfiRsCKrxRqLfF6rwsSg3M
+NOW ROCK,vstc://channel/6652?native_id=6652&source=tvbus%3A%2F%2F379p3CLppZaYbGSE2q8JFBht8ukKwah44JFxjvirfydPXuRkYf
+HITS now,vstc://channel/6648?native_id=6648&source=tvbus%3A%2F%2F2wvVFWtUwRvJvTNdNws77Qzi1GxcRoyE7ZpbkohXDmsE7ok7zv
+HitsMovies,vstc://channel/6429?native_id=6429&source=tvbus%3A%2F%2F4NiVSf6dijdpZin1pLrQuF1A7dW7uyLrcAGi38E4PBjJtvPLpW
+Vasantham,vstc://channel/6455?native_id=6455&source=tvbus%3A%2F%2F4BMdH9hWg5U13upPcg95xyskLppVdyHzcM3h8Yq9YRMZs1YoKf
+Channel5,vstc://channel/6450?native_id=6450&source=tvbus%3A%2F%2F3yURdt2LTWFsCPWFcPcSzZNEtVyQV5JifHcmmYsS5rSPcuMrRU
+Channel8,vstc://channel/6451?native_id=6451&source=tvbus%3A%2F%2F3kQ67qt7JbKE19rCuzWRFw2V385eEftTuRKiCgJko6DTLwwLrf
+ChannelU,vstc://channel/6452?native_id=6452&source=tvbus%3A%2F%2F3ttNy3HjYS1ixNiHmvr44HAnoXd7QBAiacMrdXcaBXdJ4hG8ob
+天映频道(SG),vstc://channel/6410?native_id=6410&source=tvbus%3A%2F%2F3C2fh9YJYhw6vLit3rPuFRvs5UixKZR9eGSaC8sdxyNYkM12bY
+HUB 都会台,vstc://channel/6403?native_id=6403&source=tvbus%3A%2F%2F3XLJWWnrB5MYyhttpozMP3Bda5SnZoWFCXdmNRdNLPwy2ncUu6
+HUB 娱家台,vstc://channel/6409?native_id=6409&source=tvbus%3A%2F%2F4MoHyAFsbXNhePAbJX8iVsqky9u4GRsoFKMpXZAnbC5RauZGsL
+HUB 如意台,vstc://channel/6677?native_id=6677&source=tvbus%3A%2F%2F4Tn5aqQXjsfGcNfwnfs9CQxkjw1VyxexTpJa7b24d8XHjdG5LU
+HubPremier1,vstc://channel/6411?native_id=6411&source=tvbus%3A%2F%2F4FNahYgGRNE4QR1PCB762duA85PV5XFYZS6GhCtUJCqGagaDuo
+HubPremier2,vstc://channel/6412?native_id=6412&source=tvbus%3A%2F%2F3xfoxx2wuMWYXQTWPip3PdachxH2XkrJQtdhwLA5a6ndv7F49C
+HubSports_1,vstc://channel/6404?native_id=6404&source=tvbus%3A%2F%2F3PxKH1amnQnMC3xGjkrsKU426A3qtuv38ugSwhPxi1qvHwJnyS
+HubSports_2,vstc://channel/6405?native_id=6405&source=tvbus%3A%2F%2F3nC9sw9qgYPz6cjkDeT82i9iKxdMTJ465tj8F1g1vbVpcuavwL
+HubSports_3,vstc://channel/6406?native_id=6406&source=tvbus%3A%2F%2F35aguiXn4Bg8XtRNYHAfyEG6XuBEAqE3GfSQR3mTCAwcofiRfo
+HubSports_4,vstc://channel/6407?native_id=6407&source=tvbus%3A%2F%2F31ZhTxPryyTV3UAi38fti4fvXoRmso1pnccvHLqbw5smqgaFwU
+HubSports_5,vstc://channel/6408?native_id=6408&source=tvbus%3A%2F%2F3CB8532qAugvBDLuQJapbyzFxKto9TxrFBQCNQJcPeDeaT1ug3
+HubSports_6,vstc://channel/6426?native_id=6426&source=tvbus%3A%2F%2F4CYYsJTuPUJGrD6on9M3PEqRJL5NSZFe1f2VLdNwQHTw4wZ3Vw
+HubSports_7,vstc://channel/6427?native_id=6427&source=tvbus%3A%2F%2F31WMpdtVEetoffxHE1tBzHeSXjgzgSd3xbb87W48tYmHW9rkGL
+HubSports_8,vstc://channel/6428?native_id=6428&source=tvbus%3A%2F%2F37x3h1h61UDCo8xecqFJW4qVDrqHv88tMUbxqGCG7kE6HfnS3j
+Fight Sports,vstc://channel/6688?native_id=6688&source=tvbus%3A%2F%2F4GLHcZHdCBo1pRca4kt7pDiaiPA5LnBnSrmDS9py13D6CjeSRu
+Beinsports 1,vstc://channel/6421?native_id=6421&source=tvbus%3A%2F%2F3yUodWaLyUwNLnkmoP9YZoyPxZKdBN8buWgoM3LQDNzsMNtCyK
+Beinsports 2,vstc://channel/6422?native_id=6422&source=tvbus%3A%2F%2F4KNraHNhDcnN74Fc4k47bANMqSkxyyaZccdm6hx7BV19fvvJJD
+Beinsports 3,vstc://channel/6423?native_id=6423&source=tvbus%3A%2F%2F4PrMPMhS4wCxvWpL3RkqsYCncuqXN4FRvSTHu2jgy9TaWB3C5V
+
+成人频道,#genre#
+XXL,vstc://channel/6531?native_id=6531&source=tvbus%3A%2F%2F4AAnXbiR6w4U63PB2D4JjMrYLcc2M1W3d3MqPBV9MouNujYLQK
+OX-AX,vstc://channel/6533?native_id=6533&source=tvbus%3A%2F%2F31XLvfkQqzzszdf9PV5QVr9RvvJMgRtGsT774SziAfDUkdWeJE
+XY Mix,vstc://channel/6534?native_id=6534&source=tvbus%3A%2F%2F391MujWkLYRH26BQaF186JffNsohJFiCTuYMu8DABt93Z39ouu
+Shalun,vstc://channel/6535?native_id=6535&source=tvbus%3A%2F%2F3jvKsgMgphPF5PZmSrsgrnrwTLBZjsnhjnzdKVkEvr5mzhAzi1
+XY Plus,vstc://channel/6536?native_id=6536&source=tvbus%3A%2F%2F3751ZZrEQP7fZauYhVwAqk6EpoKW3vntrk6BWJXRShdsoj5USi
+Erox HD,vstc://channel/6537?native_id=6537&source=tvbus%3A%2F%2F3RAebvoMdv2R1WZKZp5fUCBAbxKc2uezBLZdAf8GAJLAyVrasF
+KinoXXX,vstc://channel/6538?native_id=6538&source=tvbus%3A%2F%2F32DeJ35PkJY3TNc3uzPJnLmwDU1HW5wXDfKQJ5i1UJmqPEvKeJ
+O-la-la,vstc://channel/6539?native_id=6539&source=tvbus%3A%2F%2F3xgRRHxj8yGuEfsNRUWAbxmWWoKfGcv3UXbKArhhFQavTJAunX
+Babes TV,vstc://channel/6540?native_id=6540&source=tvbus%3A%2F%2F3j62v89u9Q2oRqtopjXVekansrbAbTYyRb6q5LMQozoe29zYdz
+FAP TV 2,vstc://channel/6541?native_id=6541&source=tvbus%3A%2F%2F4Y65JkzhjcbcvjpsDQS8iLrZQxBBPs95HpRLZwEPPbmsyGcEAe
+FAP TV 3,vstc://channel/6542?native_id=6542&source=tvbus%3A%2F%2F4ft1cMemFdYXpHQCHEhEc3WhrVzcLZfDcdDJu4JcMF7SsRv3kZ
+FAP TV 4,vstc://channel/6543?native_id=6543&source=tvbus%3A%2F%2F4htSfhepQp5hVPVzmWDPbcuvANb7YRVqXsjVPZAUU3fKrkaHcj
+Red Lips,vstc://channel/6544?native_id=6544&source=tvbus%3A%2F%2F3Xk7M4mJcCgoxE1xxm5vJvW5V8A3sw9xWstLe8kdMDvXXFNwjG
+Dorcel TV,vstc://channel/6548?native_id=6548&source=tvbus%3A%2F%2F4iVWkgqZnj6D8moffy2Gv6cdbYUJHSaDJ2KRjmzfygRSrxx5RV
+Playboy TV,vstc://channel/6549?native_id=6549&source=tvbus%3A%2F%2F4Q8TnkSAQTFBfTSeuw2wAKGtTre3MR53stH75RAY4b6mLe4Xvp
+Private TV,vstc://channel/6550?native_id=6550&source=tvbus%3A%2F%2F4QhqWBNQ9cFU7XGPp2qEES6AVghDZXDEe1iJL4yk9jMNphTPBf
+Hustler HD,vstc://channel/6551?native_id=6551&source=tvbus%3A%2F%2F3eAmKHkqp2DoQcRsUXVXuncnSCLQFA8GUhgApAWytah68cnaFX
+FAP TV BBW,vstc://channel/6552?native_id=6552&source=tvbus%3A%2F%2F3tpMDvpg68wZ4m8G4rV85SZzaHMkhy1zffW8csa14uos44zwsX
+FAP TV Anal,vstc://channel/6553?native_id=6553&source=tvbus%3A%2F%2F3cErZdzKDGyhU5B1q6r9HusHu2qYw4pegEyiUtX8YhNmEkaEWk
+Blue Hustler,vstc://channel/6555?native_id=6555&source=tvbus%3A%2F%2F4nCQqyHLRUgq6EP6MuDVNVtNStGj5mceR2vMPdd4za7SBJbtjm
+Russkaia Noch,vstc://channel/6557?native_id=6557&source=tvbus%3A%2F%2F4E9VXfFC1RuWduSV4BPBDdQZx8n1BxYhBoPXXwsDhRNdRR5pcq
+FAP TV Parody,vstc://channel/6558?native_id=6558&source=tvbus%3A%2F%2F34CdFM1sAaBvnaxweZ9MCLaaWvAYkzyg7t1pUjC84FwTan5pDr
+Penthouse Gold,vstc://channel/6560?native_id=6560&source=tvbus%3A%2F%2F4AggSf2ccwHB1ShBjwCcv91dDrRLTX3EAkG1rtLPYya99RvFAg
+French Lover TV,vstc://channel/6562?native_id=6562&source=tvbus%3A%2F%2F3FK7LYBSbPP8REUWj8YqUcHNn8sDsEHNNuFT6sQeVNSAwXpGSG
+FAP TV Compilation,vstc://channel/6563?native_id=6563&source=tvbus%3A%2F%2F4UG99b9pvLyM2TPgQ5wGKoseKiY1YmBNkFoeMfZtZdCs5QhjKW
+Brazzers TV Europe,vstc://channel/6564?native_id=6564&source=tvbus%3A%2F%2F4mA5hS4HDNAsFec2gxcvQnHgPCz7Hgm5vhZ42CRhXorPWp983y
+Penthouse Quickies,vstc://channel/6565?native_id=6565&source=tvbus%3A%2F%2F4nKDzDnrMbLzz8okMPoJoZBjnsR1ty4FA68pTYa7rcpqLGoJeg
+HOT,vstc://channel/6580?native_id=6580&source=tvbus%3A%2F%2F3oJpCLq7Vxa3Yg5hLEWU35RMkEYbiZc8ZuRH6H8bKTRxbjr8zt
+HAPPY,vstc://channel/6578?native_id=6578&source=tvbus%3A%2F%2F4rBFPCrZbyuCfft7MQ5cr8qdEc8BeywPzLU3scXXpHSab7Qkrh
+Hiplay,vstc://channel/6581?native_id=6581&source=tvbus%3A%2F%2F3cbUv9bG7JYNhzcL51rMyZAoEvg1JwLWVitXB4srJycBv5efGp
+松视1台,vstc://channel/6566?native_id=6566&source=tvbus%3A%2F%2F3M8VyLdfUJ5ogUzVfXD6ZCSjrnF7uyUphzgwW7hpqgAmQFkers
+松视2台,vstc://channel/6567?native_id=6567&source=tvbus%3A%2F%2F414gi19G6FKtKUUjeJUKpZwWcKYBsEZv9PSJ6xRz4jnrueVMiq
+松视3台,vstc://channel/6568?native_id=6568&source=tvbus%3A%2F%2F4hkS3ho9wCHGSKNAGuvMPWN2wcMKmoj1jW3onkFiDaEsv1jpjC
+松视4台,vstc://channel/6441?native_id=6441&source=tvbus%3A%2F%2F4oy65YZg4W86ztpcgYkhwNhBGM1A1U1bEKW2ngntCZQ9BghypS
+彩虹E台,vstc://channel/6575?native_id=6575&source=tvbus%3A%2F%2F4omVUEHLUeoVnR197rinUzH8dEZiiQmqEDDtWznP8pGzEePt8H
+彩虹电影,vstc://channel/6573?native_id=6573&source=tvbus%3A%2F%2F4n9ZJDWTC1jvJRkgfUVXGxsy9ukxqU71Hde55k9EqVHc8eSMEE
+乐活频道,vstc://channel/6574?native_id=6574&source=tvbus%3A%2F%2F3NuSeQJX3maGpoZhhuZBmfyRwpuK1ajsNTbTjJHYfdy6U4ynMU
+香蕉台HD,vstc://channel/6571?native_id=6571&source=tvbus%3A%2F%2F42WyYSpfig9Pi68jSXxqJZ7euvbZc5nPUgNvgdj7KgwzJLyB1W
+惊艳台HD,vstc://channel/6570?native_id=6570&source=tvbus%3A%2F%2F4Uz6XzbDM4WAhzWqQ5uSVcQCwjDGw618ZushF1PnYNYwAKQmAR
+彩虹K频道,vstc://channel/6579?native_id=6579&source=tvbus%3A%2F%2F4Dk8oH1vW3vArFfVhWXPdoZ6AxsHUUwvvg7R7urPhY67YnA8dE
+潘朵啦玩美台,vstc://channel/6569?native_id=6569&source=tvbus%3A%2F%2F4Q6AhX2jNYe6wyrVDW74Kq832Q9P47GJnGAvYpFxHHzDc4i8bN
+潘朵啦粉红台,vstc://channel/6576?native_id=6576&source=tvbus%3A%2F%2F3eVDiPhLxxBDCw1W4ThvHXXa19nF6bRAYYN9fRAqNJksYbqEq3
+极限电影台,vstc://channel/6577?native_id=6577&source=tvbus%3A%2F%2F3ZhpdgUvWh9aeEiWrTHkpbHRyYSpTwbpu1Yn4BhCXpcoQncU6o
